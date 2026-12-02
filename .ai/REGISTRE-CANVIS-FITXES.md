@@ -521,3 +521,13 @@ l'espai de la foto abans que carregui (menys salts de pàgina) i en priorititzen
 - **Resultat:** aplicat
 - **Aprovació:** automàtic — regla aprovada per Joan 17/11/2026
 - **Commit del robot:** el commit `auto:` que porta aquesta mateixa entrada
+
+
+### 2026-12-02 18:09 — renom de fitxa «Edifici d’oficines, ronda Universitat» → «Edifici d’oficines»
+
+- **Autor del desament:** xaviglobus (commit `ebbd195`)
+- **Tipus:** fitxa
+- **Adreça antiga → nova:** `/elements/edifici-doficines-ronda-universitat/` → `/elements/edifici-doficines-ronda-universitat-9/`
+- **Resultat:** aplicat
+- **Aprovació:** automàtic — regla aprovada per Joan 17/11/2026
+- **Commit del robot:** el commit `auto:` que porta aquesta mateixa entrada

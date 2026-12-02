@@ -1,6 +1,7 @@
 ---
 aliases:
   - /moderna-1950-1975/edifici-doficines-ronda-universitat/
+  - /elements/edifici-doficines-ronda-universitat/
 title: Edifici d’oficines
 draft: false
 foto: ''
