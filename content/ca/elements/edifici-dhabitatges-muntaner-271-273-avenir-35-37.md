@@ -1,6 +1,7 @@
 ---
 aliases:
   - /moderna-1950-1975/edifici-dhabitatges-carrer-muntaner/
+  - /elements/edifici-dhabitatges-carrer-muntaner/
 title: Edifici d’habitatges
 draft: false
 foto: ''

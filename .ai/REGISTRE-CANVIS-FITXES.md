@@ -541,3 +541,13 @@ l'espai de la foto abans que carregui (menys salts de pàgina) i en priorititzen
 - **Resultat:** aplicat
 - **Aprovació:** automàtic — regla aprovada per Joan 17/11/2026
 - **Commit del robot:** el commit `auto:` que porta aquesta mateixa entrada
+
+
+### 2026-12-02 18:11 — renom de fitxa «Edifici d’habitatges, carrer Muntaner» → «Edifici d’habitatges»
+
+- **Autor del desament:** xaviglobus (commit `a2497af`)
+- **Tipus:** fitxa
+- **Adreça antiga → nova:** `/elements/edifici-dhabitatges-carrer-muntaner/` → `/elements/edifici-dhabitatges-muntaner-271-273-avenir-35-37/`
+- **Resultat:** aplicat
+- **Aprovació:** automàtic — regla aprovada per Joan 17/11/2026
+- **Commit del robot:** el commit `auto:` que porta aquesta mateixa entrada
