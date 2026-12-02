@@ -1,7 +1,7 @@
 ---
 aliases:
   - /moderna-1950-1975/edifici-dhabitatges-carrer-calatrava/
-title: Edifici d’habitatges, carrer Calatrava
+title: Edifici d’habitatges
 draft: false
 foto: ''
 foto_autoria: El Globus Vermell
@@ -26,6 +26,7 @@ intervencions:
     any: '1968'
     descripcio: ''
 premis: []
+web: ''
 lat: 41.3981966
 long: 2.1318253
 descripcio: ''
