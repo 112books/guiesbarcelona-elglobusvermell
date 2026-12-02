@@ -1,7 +1,7 @@
 ---
 aliases:
   - /moderna-1950-1975/edifici-dhabitatges-via-augusta/
-title: Edifici d’habitatges, via Augusta
+title: Edifici d’habitatges
 draft: false
 foto: ''
 foto_autoria: El Globus Vermell
@@ -26,6 +26,7 @@ intervencions:
     any: '1970'
     descripcio: ''
 premis: []
+web: ''
 lat: 41.4007309
 long: 2.1457368
 descripcio: ''
