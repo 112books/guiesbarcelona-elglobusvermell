@@ -1,7 +1,7 @@
 ---
 aliases:
   - /moderna-1950-1975/edifici-dhabitatges-carrer-roger-de-flor/
-title: Edifici d’habitatges, carrer Roger de Flor
+title: Edifici d’habitatges
 draft: false
 foto: /img/elements/edifici-dhabitatges-carrer-roger-de-flor.jpg
 foto_autoria: El Globus Vermell
@@ -26,6 +26,7 @@ intervencions:
     any: '1958'
     descripcio: ''
 premis: []
+web: ''
 lat: 41.4013494
 long: 2.1689685
 descripcio: ''
