@@ -1,7 +1,7 @@
 ---
 aliases:
   - /moderna-1950-1975/edifici-dhabitatges-avinguda-meridiana-302/
-title: Edifici d’habitatges, avinguda Meridiana 302
+title: Edifici d’habitatges
 draft: false
 foto: /img/elements/edifici-dhabitatges-avinguda-meridiana-302.jpg
 foto_autoria: El Globus Vermell
@@ -26,6 +26,7 @@ intervencions:
     any: '1965'
     descripcio: ''
 premis: []
+web: ''
 lat: 41.4232444
 long: 2.1872712
 descripcio: ''
