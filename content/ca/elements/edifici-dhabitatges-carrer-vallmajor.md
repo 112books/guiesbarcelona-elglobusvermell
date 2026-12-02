@@ -1,7 +1,7 @@
 ---
 aliases:
   - /moderna-1950-1975/edifici-dhabitatges-carrer-vallmajor/
-title: Edifici d’habitatges, carrer Vallmajor
+title: Edifici d’habitatges
 draft: false
 foto: /img/elements/edifici-dhabitatges-carrer-vallmajor.jpg
 foto_autoria: El Globus Vermell
@@ -24,6 +24,7 @@ intervencions:
     any: '1954'
     descripcio: ''
 premis: []
+web: ''
 lat: 41.3996681
 long: 2.1388469
 descripcio: ''
