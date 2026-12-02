@@ -601,3 +601,13 @@ l'espai de la foto abans que carregui (menys salts de pàgina) i en priorititzen
 - **Resultat:** aplicat
 - **Aprovació:** automàtic — regla aprovada per Joan 17/11/2026
 - **Commit del robot:** el commit `auto:` que porta aquesta mateixa entrada
+
+
+### 2026-12-02 18:15 — renom de fitxa «Edifici d’habitatges, avinguda Pedralbes» → «Edifici d’habitatges»
+
+- **Autor del desament:** xaviglobus (commit `370155d`)
+- **Tipus:** fitxa
+- **Adreça antiga → nova:** `/elements/edifici-dhabitatges-avinguda-pedralbes/` → `/elements/edifici-dhabitatges-avinguda-pedralbes-63/`
+- **Resultat:** aplicat
+- **Aprovació:** automàtic — regla aprovada per Joan 17/11/2026
+- **Commit del robot:** el commit `auto:` que porta aquesta mateixa entrada

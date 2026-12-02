@@ -1,6 +1,7 @@
 ---
 aliases:
   - /moderna-1950-1975/edifici-dhabitatges-2/
+  - /elements/edifici-dhabitatges-avinguda-pedralbes/
 title: Edifici d’habitatges
 draft: false
 foto: ''
