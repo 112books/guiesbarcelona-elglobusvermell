@@ -1,7 +1,7 @@
 ---
 aliases:
   - /moderna-1950-1975/edifici-dhabitatges-carrer-bach-28/
-title: Edifici d’habitatges, carrer Bach 28
+title: Edifici d’habitatges
 draft: false
 foto: /img/elements/edifici-dhabitatges-carrer-bach-28.jpg
 foto_autoria: El Globus Vermell
@@ -24,6 +24,7 @@ intervencions:
     any: '1963'
     descripcio: ''
 premis: []
+web: ''
 lat: 41.3964911
 long: 2.1406164
 descripcio: ''
