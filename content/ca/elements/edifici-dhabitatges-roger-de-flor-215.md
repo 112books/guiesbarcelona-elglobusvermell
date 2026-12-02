@@ -1,6 +1,7 @@
 ---
 aliases:
   - /moderna-1950-1975/edifici-dhabitatges-carrer-roger-de-flor/
+  - /elements/edifici-dhabitatges-carrer-roger-de-flor/
 title: Edifici d’habitatges
 draft: false
 foto: /img/elements/edifici-dhabitatges-carrer-roger-de-flor.jpg
