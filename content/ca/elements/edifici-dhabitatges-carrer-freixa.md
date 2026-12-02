@@ -1,7 +1,7 @@
 ---
 aliases:
   - /moderna-1950-1975/edifici-dhabitatges-carrer-freixa/
-title: Edifici d’habitatges, carrer Freixa
+title: Edifici d’habitatges
 draft: false
 foto: ''
 foto_autoria: El Globus Vermell
@@ -24,6 +24,7 @@ intervencions:
     any: '1958'
     descripcio: ''
 premis: []
+web: ''
 lat: 41.3991302
 long: 2.1381474
 descripcio: ''
