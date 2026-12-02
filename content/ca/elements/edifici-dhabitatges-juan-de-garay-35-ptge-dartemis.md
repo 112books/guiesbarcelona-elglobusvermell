@@ -1,6 +1,7 @@
 ---
 aliases:
   - /moderna-1950-1975/edifici-dhabitatges-carrer-juan-de-garay/
+  - /elements/edifici-dhabitatges-carrer-juan-de-garay/
 title: Edifici d’habitatges
 draft: false
 foto: ''
