@@ -1,7 +1,7 @@
 ---
 aliases:
   - /moderna-1950-1975/edifici-dhabitatges-carrer-pallar/
-title: Edifici d’habitatges, carrer Pallars
+title: Edifici d’habitatges
 draft: false
 foto: /img/elements/edifici-dhabitatges-carrer-pallars.jpg
 foto_autoria: El Globus Vermell
@@ -26,6 +26,7 @@ intervencions:
     any: '1959'
     descripcio: ''
 premis: []
+web: ''
 lat: 41.4053504
 long: 2.2030692
 descripcio: ''
