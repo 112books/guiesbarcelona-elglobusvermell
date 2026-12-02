@@ -1,7 +1,7 @@
 ---
 aliases:
   - /moderna-1950-1975/conjunt-residencial-gran-via/
-title: Conjunt residencial Gran Via
+title: Conjunt residencial
 draft: false
 foto: ''
 foto_autoria: El Globus Vermell
@@ -28,6 +28,7 @@ intervencions:
     any: '1971'
     descripcio: ''
 premis: []
+web: ''
 lat: 41.3654545
 long: 2.1371067
 descripcio: ''
