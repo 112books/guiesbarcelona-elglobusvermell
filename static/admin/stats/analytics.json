@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-01T14:04:10.468220Z",
+  "generated": "2026-12-02T14:51:37.293585Z",
   "period": {
-    "start": "2025-12-01",
-    "end": "2026-12-01"
+    "start": "2025-12-02",
+    "end": "2026-12-02"
   },
-  "total": 1616,
+  "total": 1618,
   "total_unique": 0,
   "hits_by_day": [
     {
@@ -390,12 +390,16 @@
     {
       "date": "2026-11-27",
       "count": 4
+    },
+    {
+      "date": "2026-12-01",
+      "count": 2
     }
   ],
   "hits": [
     {
       "path": "/guiesbarcelona-elglobusvermell",
-      "count": 173
+      "count": 174
     },
     {
       "path": "/guiesbarcelona-elglobusvermell/mapa",
@@ -415,7 +419,7 @@
     },
     {
       "path": "/guiesbarcelona-elglobusvermell/publicacions/50-75",
-      "count": 44
+      "count": 45
     },
     {
       "path": "/mapa-filtre-pub/50-75",
@@ -515,7 +519,7 @@
     }
   ],
   "by_section": {
-    "guiesbarcelona-elglobusvermell": 1155,
+    "guiesbarcelona-elglobusvermell": 1157,
     "mapa-filtre-pub": 286,
     "mapa-info-pub": 57,
     "mapa-filtre-tema": 53,
@@ -599,7 +603,8 @@
       "2026-11-20": 2,
       "2026-11-23": 1,
       "2026-11-24": 1,
-      "2026-11-25": 1
+      "2026-11-25": 1,
+      "2026-12-01": 1
     },
     "/guiesbarcelona-elglobusvermell/mapa": {
       "2026-08-07": 5,
@@ -832,7 +837,8 @@
       "2026-11-19": 3,
       "2026-11-20": 3,
       "2026-11-25": 1,
-      "2026-11-27": 2
+      "2026-11-27": 2,
+      "2026-12-01": 1
     },
     "/mapa-filtre-pub/50-75": {
       "2026-07-19": 2,
@@ -1996,7 +2002,8 @@
       "2026-11-24": 4,
       "2026-11-25": 2,
       "2026-11-26": 1,
-      "2026-11-27": 4
+      "2026-11-27": 4,
+      "2026-12-01": 2
     },
     "mapa-filtre-pub": {
       "2026-07-19": 14,
@@ -2119,24 +2126,24 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 2434
+      "count": 2436
     },
     {
       "name": "Safari",
       "id": "Safari",
-      "count": 784
+      "count": 787
     }
   ],
   "systems": [
     {
       "name": "Windows",
       "id": "Windows",
-      "count": 1601
+      "count": 1602
     },
     {
       "name": "macOS",
       "id": "macOS",
-      "count": 1313
+      "count": 1314
     },
     {
       "name": "Android",
@@ -2146,14 +2153,14 @@
     {
       "name": "iOS",
       "id": "iOS",
-      "count": 71
+      "count": 74
     }
   ],
   "sizes": [
     {
       "name": "desktop",
       "id": "desktop",
-      "count": 2308
+      "count": 2310
     },
     {
       "name": "desktophd",
@@ -2163,7 +2170,7 @@
     {
       "name": "phone",
       "id": "phone",
-      "count": 302
+      "count": 305
     },
     {
       "name": "tablet",
@@ -2175,7 +2182,7 @@
     {
       "name": "Spain",
       "id": "ES",
-      "count": 3185
+      "count": 3190
     },
     {
       "name": "United States",
@@ -2197,7 +2204,7 @@
     {
       "name": "112books.github.io/guiesbarcelona-elglobusvermell/mapa",
       "id": "112books.github.io/guiesbarcelona-elglobusvermell/mapa",
-      "count": 409
+      "count": 410
     },
     {
       "name": "112books.github.io/guiesbarcelona-elglobusvermell/arquitectes",
@@ -2267,7 +2274,7 @@
     {
       "name": "112books.github.io/guiesbarcelona-elglobusvermell/publicacions/50-75",
       "id": "112books.github.io/guiesbarcelona-elglobusvermell/publicacions/50-75",
-      "count": 24
+      "count": 25
     },
     {
       "name": "112books.github.io/guiesbarcelona-elglobusvermell/admin/revisio",
