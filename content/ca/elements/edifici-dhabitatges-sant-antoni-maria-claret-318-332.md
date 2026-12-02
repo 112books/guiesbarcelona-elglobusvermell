@@ -1,6 +1,7 @@
 ---
 aliases:
   - /moderna-1950-1975/edifici-dhabitatges-carrer-sant-antoni-i-maria-claret/
+  - /elements/edifici-dhabitatges-carrer-sant-antoni-i-maria-claret/
 title: Edifici d’habitatges
 draft: false
 foto: ''
