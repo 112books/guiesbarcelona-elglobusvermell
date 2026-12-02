@@ -511,3 +511,13 @@ l'espai de la foto abans que carregui (menys salts de pàgina) i en priorititzen
 - **Font de dades:** els títols de la col·lecció `content/ca/arquitectes/` del propi web.
 - **Aprovació:** Joan, 19/11/2026 (punt «arquitectes fantasma» del correu d'en Xavi del 19/11).
 - **Commit:** el d'aquests canvis a la branca `main`.
+
+
+### 2026-12-02 18:09 — renom de fitxa «Edifici d’habitatges, carrer Monterols» → «Edifici d’habitatges»
+
+- **Autor del desament:** xaviglobus (commit `50ba140`)
+- **Tipus:** fitxa
+- **Adreça antiga → nova:** `/elements/edifici-dhabitatges-carrer-monterols/` → `/elements/edifici-dhabitatges-monterols-6-8/`
+- **Resultat:** aplicat
+- **Aprovació:** automàtic — regla aprovada per Joan 17/11/2026
+- **Commit del robot:** el commit `auto:` que porta aquesta mateixa entrada

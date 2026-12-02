@@ -1,6 +1,7 @@
 ---
 aliases:
   - /moderna-1950-1975/edifici-dhabitatges-carrer-monterols/
+  - /elements/edifici-dhabitatges-carrer-monterols/
 title: Edifici d’habitatges
 draft: false
 foto: ''
