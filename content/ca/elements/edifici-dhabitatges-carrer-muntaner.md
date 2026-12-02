@@ -1,7 +1,7 @@
 ---
 aliases:
   - /moderna-1950-1975/edifici-dhabitatges-carrer-muntaner/
-title: Edifici d’habitatges, carrer Muntaner
+title: Edifici d’habitatges
 draft: false
 foto: ''
 foto_autoria: El Globus Vermell
@@ -26,6 +26,7 @@ intervencions:
     any: '1966'
     descripcio: ''
 premis: []
+web: ''
 lat: 41.3957595
 long: 2.1471273
 descripcio: ''
