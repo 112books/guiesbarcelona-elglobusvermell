@@ -1,7 +1,7 @@
 ---
 aliases:
   - /moderna-1950-1975/edifici-dhabitatges-carrer-monterols/
-title: Edifici d’habitatges, carrer Monterols
+title: Edifici d’habitatges
 draft: false
 foto: ''
 foto_autoria: El Globus Vermell
@@ -24,6 +24,7 @@ intervencions:
     any: '1971'
     descripcio: ''
 premis: []
+web: ''
 lat: 41.3968162
 long: 2.1218213
 descripcio: ''
