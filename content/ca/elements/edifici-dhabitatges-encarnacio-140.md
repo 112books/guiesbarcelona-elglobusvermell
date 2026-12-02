@@ -1,6 +1,7 @@
 ---
 aliases:
   - /moderna-1950-1975/edifici-dhabitatges-carrer-encarnacio/
+  - /elements/edifici-dhabitatges-carrer-encarnacio/
 title: Edifici d’habitatges
 draft: false
 foto: ''
