@@ -3067,6 +3067,20 @@
           "url": "https://112books.github.io/guiesbarcelona-elglobusvermell/admin/galeria/"
         }
       ]
+    },
+    {
+      "id": "bio-arran",
+      "ref": "19/11 · Arquitectes",
+      "estat": "fet",
+      "titol": "La biografia de l'arquitecte, arran del títol",
+      "context": "El text de la biografia no quedava alineat a l'esquerra amb el títol.",
+      "resultat": "Fet (2/12): li quedava el marge de quan la biografia anava dins d'una caixa amb una línia vertical (retirada el 16/11). Ara el text comença a la mateixa vertical que el títol.",
+      "enllacos": [
+        {
+          "label": "Josep Lluís Sert",
+          "url": "https://112books.github.io/guiesbarcelona-elglobusvermell/arquitectes/josep-lluis-sert-i-lopez/"
+        }
+      ]
     }
   ],
   "decisions_nostres": [

@@ -599,7 +599,9 @@ main {
 
 .arquitecte-bio {
   margin: var(--space-md) 0;
-  padding: var(--space-sm) var(--space-md);
+  /* Sense marge lateral: el text arran del títol (Xavi, 19/11). El padding
+     venia de la caixa amb línia vertical, retirada el 16/11. */
+  padding: var(--space-sm) 0;
   color: var(--color-text);
 }
 
