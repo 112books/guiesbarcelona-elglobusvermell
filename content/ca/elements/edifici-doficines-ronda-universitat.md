@@ -1,7 +1,7 @@
 ---
 aliases:
   - /moderna-1950-1975/edifici-doficines-ronda-universitat/
-title: Edifici d’oficines, ronda Universitat
+title: Edifici d’oficines
 draft: false
 foto: ''
 foto_autoria: El Globus Vermell
@@ -28,6 +28,7 @@ intervencions:
     any: '1971'
     descripcio: ''
 premis: []
+web: ''
 lat: 41.3864592
 long: 2.1653989
 descripcio: ''
