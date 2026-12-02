@@ -1533,7 +1533,12 @@
   // (els <h2> del text); a la dreta el mapa i tots els textos desplegats.
   // Només per comparar: sense el paràmetre la pàgina no canvia.
   (function provaDuesColumnes() {
-    if (new URLSearchParams(window.location.search).get('columnes') !== '1') return;
+    // ?columnes=1 → proposta A (índex estret, 1:3); ?columnes=2 → proposta B
+    // (columna esquerra més ampla, portada més gran, 1:2). Retocs de Xavi
+    // (19/11): sense barra de desplaçament, sense línies entre temes i lletra
+    // més petita, a totes dues.
+    var variant = new URLSearchParams(window.location.search).get('columnes');
+    if (variant !== '1' && variant !== '2') return;
     var art = document.querySelector('article.publicacio');
     if (!art) return;
 
@@ -1581,13 +1586,16 @@
     aside.appendChild(nav);
 
     art.classList.add('pub2c');
+    if (variant === '2') art.classList.add('pub2c-b');
     art.appendChild(aside);
     art.appendChild(principal);
     if (window.dispatchEvent) window.dispatchEvent(new Event('resize'));
 
     var b = document.createElement('div');
     b.className = 'ample-badge';
-    b.innerHTML = 'Prova: plànol en dues columnes · <a href="?">veure com és ara</a>';
+    b.innerHTML = 'Prova: dues columnes, proposta <strong>' + (variant === '2' ? 'B' : 'A') + '</strong> · ' +
+      (variant === '2' ? '<a href="?columnes=1">veure la A</a>' : '<a href="?columnes=2">veure la B</a>') +
+      ' · <a href="?">veure com és ara</a>';
     document.body.appendChild(b);
   })();
 })();

@@ -1171,18 +1171,18 @@
       "id": "dues-columnes",
       "ref": "NOU · En paper",
       "titol": "«En paper»: tria la presentació en dues columnes",
-      "context": "La prova ja estava feta. Et prepararem dues propostes (A i B) amb els teus retocs: sense barra de desplaçament, sense línies entre temes i la lletra una mica més petita. El 21/10 ens vas dir que t'agradava amb dues columnes i que canviaríeu només la imatge de portada del plànol, retallant-ne la part de dalt.",
-      "descripcio": "Quan estiguin penjades, aquí hi trobaràs els dos enllaços per comparar-les i triar.",
+      "context": "El 21/10 ens vas dir que t'agradava amb dues columnes i que canviaríeu només la imatge de portada del plànol, retallant-ne la part de dalt. Ja hi ha les dues propostes amb els teus retocs (2/12): sense barra de desplaçament, sense línies entre temes i la lletra més petita.",
+      "descripcio": "Les dues són iguals de contingut; només canvia l'amplada de la columna de l'esquerra (la de la portada i l'índex). A dalt de cada pàgina de prova hi ha un enllaç per passar d'una a l'altra.",
       "opcions": [
         {
           "id": "a",
           "label": "Proposta A",
-          "detall": ""
+          "detall": "Columna de l'esquerra estreta (una quarta part): més espai per al mapa i els textos."
         },
         {
           "id": "b",
           "label": "Proposta B",
-          "detall": ""
+          "detall": "Columna de l'esquerra més ampla (un terç): la portada es veu més gran."
         },
         {
           "id": "altra",
@@ -1192,16 +1192,20 @@
       ],
       "enllacos": [
         {
-          "label": "Avantguarda en dues columnes",
+          "label": "Avantguarda · proposta A",
           "url": "https://112books.github.io/guiesbarcelona-elglobusvermell/publicacions/gatcpac/?columnes=1"
         },
         {
-          "label": "Mercats en dues columnes",
+          "label": "Avantguarda · proposta B",
+          "url": "https://112books.github.io/guiesbarcelona-elglobusvermell/publicacions/gatcpac/?columnes=2"
+        },
+        {
+          "label": "Mercats · proposta A",
           "url": "https://112books.github.io/guiesbarcelona-elglobusvermell/publicacions/mercats/?columnes=1"
         },
         {
-          "label": "Masies en dues columnes",
-          "url": "https://112books.github.io/guiesbarcelona-elglobusvermell/publicacions/masies/?columnes=1"
+          "label": "Mercats · proposta B",
+          "url": "https://112books.github.io/guiesbarcelona-elglobusvermell/publicacions/mercats/?columnes=2"
         },
         {
           "label": "Avantguarda com és ara",
@@ -3047,6 +3051,20 @@
         {
           "label": "Biblioteques",
           "url": "https://112books.github.io/guiesbarcelona-elglobusvermell/publicacions/biblioteques/"
+        }
+      ]
+    },
+    {
+      "id": "galeria-al-dia",
+      "ref": "2/12 · Galeria",
+      "estat": "fet",
+      "titol": "La galeria de fotos ja ensenya el que hi ha a les fitxes",
+      "context": "La galeria mostrava fotos que ja no eren a les fitxes, i n'hi faltaven de noves.",
+      "resultat": "Fet (2/12): la galeria no s'actualitzava sola i ensenyava les fotos de l'estiu (30/7). Ara es refà cada cop que es publica un canvi, a partir de les fitxes. Hi surten les 658 fitxes; 346 tenen foto (abans en sortien 209). Si una fitxa apunta a una foto que no existeix, la galeria ho diu («Foto trencada»). Ja la pots fer servir per veure quines fotos falten: botó «Sense foto».",
+      "enllacos": [
+        {
+          "label": "Galeria de fotos",
+          "url": "https://112books.github.io/guiesbarcelona-elglobusvermell/admin/galeria/"
         }
       ]
     }
