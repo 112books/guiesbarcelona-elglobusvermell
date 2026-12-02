@@ -1,6 +1,7 @@
 ---
 aliases:
   - /moderna-1950-1975/edifici-dhabitatges-carrer-bach-7/
+  - /elements/edifici-dhabitatges-carrer-bach-7/
 title: Edifici d’habitatges
 draft: false
 foto: ''

@@ -561,3 +561,13 @@ l'espai de la foto abans que carregui (menys salts de pàgina) i en priorititzen
 - **Resultat:** aplicat
 - **Aprovació:** automàtic — regla aprovada per Joan 17/11/2026
 - **Commit del robot:** el commit `auto:` que porta aquesta mateixa entrada
+
+
+### 2026-12-02 18:12 — renom de fitxa «Edifici d’habitatges, carrer Bach 7» → «Edifici d’habitatges»
+
+- **Autor del desament:** xaviglobus (commit `34c049d`)
+- **Tipus:** fitxa
+- **Adreça antiga → nova:** `/elements/edifici-dhabitatges-carrer-bach-7/` → `/elements/edifici-dhabitatges-bach-7/`
+- **Resultat:** aplicat
+- **Aprovació:** automàtic — regla aprovada per Joan 17/11/2026
+- **Commit del robot:** el commit `auto:` que porta aquesta mateixa entrada
