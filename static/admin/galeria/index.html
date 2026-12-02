@@ -251,7 +251,7 @@
           <div class="g-thumb">
             ${item.foto
               ? `<img src="${urlFoto(item.foto)}" alt="${item.title}" loading="lazy">`
-              : `<span class="g-no-photo">Sense foto</span>`}
+              : `<span class="g-no-photo">${item.foto_trencada ? 'Foto trencada (el fitxer no hi és)' : 'Sense foto'}</span>`}
           </div>
           <div class="g-label">${item.title}</div>
         </a>
