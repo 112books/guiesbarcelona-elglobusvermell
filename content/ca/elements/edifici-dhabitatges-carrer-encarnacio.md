@@ -1,7 +1,7 @@
 ---
 aliases:
   - /moderna-1950-1975/edifici-dhabitatges-carrer-encarnacio/
-title: Edifici d’habitatges, carrer Encarnació
+title: Edifici d’habitatges
 draft: false
 foto: ''
 foto_autoria: El Globus Vermell
@@ -24,6 +24,7 @@ intervencions:
     any: '1966'
     descripcio: ''
 premis: []
+web: ''
 lat: 41.4089911
 long: 2.1644582
 descripcio: ''
