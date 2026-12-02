@@ -1,7 +1,7 @@
 ---
 aliases:
   - /moderna-1950-1975/edifici-dhabitatges-carrer-juan-de-garay/
-title: Edifici d’habitatges, carrer Juan de Garay
+title: Edifici d’habitatges
 draft: false
 foto: ''
 foto_autoria: El Globus Vermell
@@ -24,6 +24,7 @@ intervencions:
     any: '1967'
     descripcio: ''
 premis: []
+web: ''
 lat: 41.4192724
 long: 2.1826539
 descripcio: ''
