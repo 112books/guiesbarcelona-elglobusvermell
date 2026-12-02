@@ -1,7 +1,7 @@
 ---
 aliases:
   - /moderna-1950-1975/edifici-dhabitatges-carrer-bach-7/
-title: Edifici d’habitatges, carrer Bach 7
+title: Edifici d’habitatges
 draft: false
 foto: ''
 foto_autoria: El Globus Vermell
@@ -26,6 +26,7 @@ intervencions:
     any: '1961'
     descripcio: ''
 premis: []
+web: ''
 lat: 41.3956567
 long: 2.1387753
 descripcio: ''
