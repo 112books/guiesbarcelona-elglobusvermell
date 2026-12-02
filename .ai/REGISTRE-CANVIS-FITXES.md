@@ -591,3 +591,13 @@ l'espai de la foto abans que carregui (menys salts de pàgina) i en priorititzen
 - **Resultat:** aplicat
 - **Aprovació:** automàtic — regla aprovada per Joan 17/11/2026
 - **Commit del robot:** el commit `auto:` que porta aquesta mateixa entrada
+
+
+### 2026-12-02 18:14 — renom de fitxa «Edifici d’habitatges, carrer Mallorca» → «Edifici d’habitatges»
+
+- **Autor del desament:** xaviglobus (commit `decca73`)
+- **Tipus:** fitxa
+- **Adreça antiga → nova:** `/elements/edifici-dhabitatges-carrer-mallorca/` → `/elements/edifici-dhabitatges-mallorca-213-enric-granados-42/`
+- **Resultat:** aplicat
+- **Aprovació:** automàtic — regla aprovada per Joan 17/11/2026
+- **Commit del robot:** el commit `auto:` que porta aquesta mateixa entrada

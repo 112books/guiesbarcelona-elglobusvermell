@@ -1,6 +1,7 @@
 ---
 aliases:
   - /moderna-1950-1975/edifici-dhabitatges-carrer-mallorca/
+  - /elements/edifici-dhabitatges-carrer-mallorca/
 title: Edifici d’habitatges
 draft: false
 foto: ''
