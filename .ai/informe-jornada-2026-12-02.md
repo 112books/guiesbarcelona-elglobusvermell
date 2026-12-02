@@ -2,7 +2,7 @@
 
 **Data:** 2/12/2026
 **Autoria:** Joan (LinuxBCN) amb assistència d'IA
-**Context:** una sessió al vespre (18:37–19:15). En Xavi reprèn el fil després d'una baixa amb un correu (18:30) de quatre punts generals i un comentari entre línies a la resposta del 19/11. A la tarda havia editat ~25 fitxes des de l'editor.
+**Context:** una sessió al vespre (18:37–19:09). En Xavi reprèn el fil després d'una baixa amb un correu (18:30) de quatre punts generals i un comentari entre línies a la resposta del 19/11. A la tarda havia editat ~25 fitxes des de l'editor.
 **Commits (repo públic):** `55e9b504` (galeria), `a76d88ef` (dues columnes A/B), `6e465299` (biografia), `bd0635a6` (enllaç del tauler).
 
 ---
