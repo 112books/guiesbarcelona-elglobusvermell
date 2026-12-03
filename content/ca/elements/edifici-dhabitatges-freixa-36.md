@@ -1,6 +1,7 @@
 ---
 aliases:
   - /moderna-1950-1975/edifici-dhabitatges-carrer-freixa/
+  - /elements/edifici-dhabitatges-carrer-freixa/
 title: Edifici d’habitatges
 draft: false
 foto: ''
