@@ -1,6 +1,7 @@
 ---
 aliases:
   - /moderna-1950-1975/edifici-dhabitatges-carrer-tavern/
+  - /elements/edifici-dhabitatges-carrer-tavern/
 title: Edifici d’habitatges
 draft: false
 foto: ''

@@ -631,3 +631,13 @@ l'espai de la foto abans que carregui (menys salts de pàgina) i en priorititzen
 - **Resultat:** aplicat
 - **Aprovació:** automàtic — regla aprovada per Joan 17/11/2026
 - **Commit del robot:** el commit `auto:` que porta aquesta mateixa entrada
+
+
+### 2026-12-03 20:18 — renom de fitxa «Edifici d’habitatges, carrer Tavern» → «Edifici d’habitatges»
+
+- **Autor del desament:** xaviglobus (commit `25355a5`)
+- **Tipus:** fitxa
+- **Adreça antiga → nova:** `/elements/edifici-dhabitatges-carrer-tavern/` → `/elements/edifici-dhabitatges-tavern-34-rector-ubach/`
+- **Resultat:** aplicat
+- **Aprovació:** automàtic — regla aprovada per Joan 17/11/2026
+- **Commit del robot:** el commit `auto:` que porta aquesta mateixa entrada
