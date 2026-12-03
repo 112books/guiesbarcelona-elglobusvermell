@@ -1,6 +1,7 @@
 ---
 aliases:
   - /moderna-1950-1975/edifici-dhabitatges-carrer-vallmajor/
+  - /elements/edifici-dhabitatges-carrer-vallmajor/
 title: Edifici d’habitatges
 draft: false
 foto: /img/elements/edifici-dhabitatges-carrer-vallmajor.jpg
