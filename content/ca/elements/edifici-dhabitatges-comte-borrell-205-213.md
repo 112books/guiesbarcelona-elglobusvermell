@@ -1,6 +1,7 @@
 ---
 aliases:
   - /moderna-1950-1975/edifici-dhabitatges-carrer-compte-borrell/
+  - /elements/edifici-dhabitatges-carrer-compte-borrell/
 title: Edifici d’habitatges
 draft: false
 foto: ''
