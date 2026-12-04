@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-03T19:17:53.262946Z",
+  "generated": "2026-12-04T12:48:59.958564Z",
   "period": {
-    "start": "2025-12-03",
-    "end": "2026-12-03"
+    "start": "2025-12-04",
+    "end": "2026-12-04"
   },
-  "total": 1637,
+  "total": 1641,
   "total_unique": 0,
   "hits_by_day": [
     {
@@ -398,6 +398,10 @@
     {
       "date": "2026-12-02",
       "count": 21
+    },
+    {
+      "date": "2026-12-03",
+      "count": 4
     }
   ],
   "hits": [
@@ -426,12 +430,12 @@
       "count": 48
     },
     {
-      "path": "/mapa-filtre-pub/50-75",
-      "count": 40
+      "path": "/guiesbarcelona-elglobusvermell/publicacions/gatcpac",
+      "count": 42
     },
     {
-      "path": "/guiesbarcelona-elglobusvermell/publicacions/gatcpac",
-      "count": 38
+      "path": "/mapa-filtre-pub/50-75",
+      "count": 40
     },
     {
       "path": "/mapa-filtre-pub/09-25",
@@ -523,7 +527,7 @@
     }
   ],
   "by_section": {
-    "guiesbarcelona-elglobusvermell": 1174,
+    "guiesbarcelona-elglobusvermell": 1178,
     "mapa-filtre-pub": 288,
     "mapa-info-pub": 57,
     "mapa-filtre-tema": 53,
@@ -847,35 +851,6 @@
       "2026-12-01": 1,
       "2026-12-02": 3
     },
-    "/mapa-filtre-pub/50-75": {
-      "2026-07-19": 2,
-      "2026-07-23": 1,
-      "2026-07-24": 1,
-      "2026-07-28": 3,
-      "2026-07-29": 2,
-      "2026-08-03": 1,
-      "2026-08-04": 3,
-      "2026-08-05": 1,
-      "2026-08-07": 1,
-      "2026-08-17": 1,
-      "2026-08-18": 2,
-      "2026-08-19": 1,
-      "2026-08-22": 1,
-      "2026-08-31": 2,
-      "2026-09-02": 1,
-      "2026-09-23": 1,
-      "2026-09-29": 2,
-      "2026-09-30": 3,
-      "2026-10-01": 1,
-      "2026-10-05": 1,
-      "2026-10-09": 1,
-      "2026-10-13": 1,
-      "2026-10-15": 1,
-      "2026-10-21": 1,
-      "2026-11-06": 3,
-      "2026-11-19": 1,
-      "2026-12-02": 1
-    },
     "/guiesbarcelona-elglobusvermell/publicacions/gatcpac": {
       "2026-07-22": 1,
       "2026-07-28": 2,
@@ -904,7 +879,37 @@
       "2026-11-17": 1,
       "2026-11-19": 1,
       "2026-11-20": 2,
-      "2026-11-23": 1
+      "2026-11-23": 1,
+      "2026-12-03": 4
+    },
+    "/mapa-filtre-pub/50-75": {
+      "2026-07-19": 2,
+      "2026-07-23": 1,
+      "2026-07-24": 1,
+      "2026-07-28": 3,
+      "2026-07-29": 2,
+      "2026-08-03": 1,
+      "2026-08-04": 3,
+      "2026-08-05": 1,
+      "2026-08-07": 1,
+      "2026-08-17": 1,
+      "2026-08-18": 2,
+      "2026-08-19": 1,
+      "2026-08-22": 1,
+      "2026-08-31": 2,
+      "2026-09-02": 1,
+      "2026-09-23": 1,
+      "2026-09-29": 2,
+      "2026-09-30": 3,
+      "2026-10-01": 1,
+      "2026-10-05": 1,
+      "2026-10-09": 1,
+      "2026-10-13": 1,
+      "2026-10-15": 1,
+      "2026-10-21": 1,
+      "2026-11-06": 3,
+      "2026-11-19": 1,
+      "2026-12-02": 1
     },
     "/mapa-filtre-pub/09-25": {
       "2026-07-19": 2,
@@ -2017,7 +2022,8 @@
       "2026-11-26": 1,
       "2026-11-27": 4,
       "2026-12-01": 2,
-      "2026-12-02": 19
+      "2026-12-02": 19,
+      "2026-12-03": 4
     },
     "mapa-filtre-pub": {
       "2026-07-19": 14,
@@ -2141,7 +2147,7 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 2459
+      "count": 2473
     },
     {
       "name": "Safari",
@@ -2153,7 +2159,7 @@
     {
       "name": "Windows",
       "id": "Windows",
-      "count": 1618
+      "count": 1631
     },
     {
       "name": "macOS",
@@ -2163,7 +2169,7 @@
     {
       "name": "Android",
       "id": "Android",
-      "count": 233
+      "count": 234
     },
     {
       "name": "iOS",
@@ -2180,7 +2186,7 @@
     {
       "name": "desktop",
       "id": "desktop",
-      "count": 2332
+      "count": 2345
     },
     {
       "name": "desktophd",
@@ -2190,7 +2196,7 @@
     {
       "name": "phone",
       "id": "phone",
-      "count": 305
+      "count": 306
     },
     {
       "name": "tablet",
@@ -2202,12 +2208,12 @@
     {
       "name": "Spain",
       "id": "ES",
-      "count": 3203
+      "count": 3215
     },
     {
       "name": "United States",
       "id": "US",
-      "count": 43
+      "count": 45
     }
   ],
   "refs": [
@@ -2219,7 +2225,7 @@
     {
       "name": "Desconegut",
       "id": "Desconegut",
-      "count": 585
+      "count": 588
     },
     {
       "name": "112books.github.io/guiesbarcelona-elglobusvermell/mapa",
@@ -2267,6 +2273,11 @@
       "count": 36
     },
     {
+      "name": "Email",
+      "id": "Email",
+      "count": 32
+    },
+    {
       "name": "112books.github.io/guiesbarcelona-elglobusvermell/publicacions/gatcpac",
       "id": "112books.github.io/guiesbarcelona-elglobusvermell/publicacions/gatcpac",
       "count": 32
@@ -2275,11 +2286,6 @@
       "name": "112books.github.io/guiesbarcelona-elglobusvermell/contacte",
       "id": "112books.github.io/guiesbarcelona-elglobusvermell/contacte",
       "count": 32
-    },
-    {
-      "name": "Email",
-      "id": "Email",
-      "count": 31
     },
     {
       "name": "112books.github.io/guiesbarcelona-elglobusvermell/publicacions/50-75",
