@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-05T23:47:24.355615Z",
+  "generated": "2026-12-06T05:39:22.698856Z",
   "period": {
-    "start": "2025-12-05",
-    "end": "2026-12-05"
+    "start": "2025-12-06",
+    "end": "2026-12-06"
   },
-  "total": 1654,
+  "total": 1663,
   "total_unique": 0,
   "hits_by_day": [
     {
@@ -406,6 +406,10 @@
     {
       "date": "2026-12-04",
       "count": 13
+    },
+    {
+      "date": "2026-12-05",
+      "count": 9
     }
   ],
   "hits": [
@@ -415,11 +419,11 @@
     },
     {
       "path": "/guiesbarcelona-elglobusvermell/mapa",
-      "count": 123
+      "count": 124
     },
     {
       "path": "/guiesbarcelona-elglobusvermell/en-paper",
-      "count": 79
+      "count": 80
     },
     {
       "path": "/guiesbarcelona-elglobusvermell/arquitectes",
@@ -427,7 +431,7 @@
     },
     {
       "path": "/guiesbarcelona-elglobusvermell/presentacio",
-      "count": 63
+      "count": 64
     },
     {
       "path": "/guiesbarcelona-elglobusvermell/publicacions/50-75",
@@ -439,26 +443,26 @@
     },
     {
       "path": "/mapa-filtre-pub/50-75",
-      "count": 41
+      "count": 42
     },
     {
       "path": "/mapa-filtre-pub/09-25",
-      "count": 38
+      "count": 39
     },
     {
       "path": "/guiesbarcelona-elglobusvermell/contacte",
-      "count": 32
+      "count": 33
     },
     {
       "path": "/guiesbarcelona-elglobusvermell/publicacions/poblenou",
       "count": 30
     },
     {
-      "path": "/guiesbarcelona-elglobusvermell/publicacions/mercats",
-      "count": 29
+      "path": "/mapa-filtre-pub/76-08",
+      "count": 30
     },
     {
-      "path": "/mapa-filtre-pub/76-08",
+      "path": "/guiesbarcelona-elglobusvermell/publicacions/mercats",
       "count": 29
     },
     {
@@ -482,6 +486,10 @@
       "count": 23
     },
     {
+      "path": "/guiesbarcelona-elglobusvermell/publicacions/biblioteques",
+      "count": 22
+    },
+    {
       "path": "/mapa-filtre-pub/mercats",
       "count": 22
     },
@@ -492,10 +500,6 @@
     {
       "path": "/mapa-filtre-pub/interiors-illa",
       "count": 22
-    },
-    {
-      "path": "/guiesbarcelona-elglobusvermell/publicacions/biblioteques",
-      "count": 21
     },
     {
       "path": "/mapa-filtre-pub/biblioteques",
@@ -531,8 +535,8 @@
     }
   ],
   "by_section": {
-    "guiesbarcelona-elglobusvermell": 1189,
-    "mapa-filtre-pub": 289,
+    "guiesbarcelona-elglobusvermell": 1195,
+    "mapa-filtre-pub": 292,
     "mapa-info-pub": 58,
     "mapa-filtre-tema": 53,
     "mapa-clickhttps:": 65
@@ -683,7 +687,8 @@
       "2026-11-20": 1,
       "2026-11-24": 1,
       "2026-12-02": 2,
-      "2026-12-04": 2
+      "2026-12-04": 2,
+      "2026-12-05": 1
     },
     "/guiesbarcelona-elglobusvermell/en-paper": {
       "2026-07-19": 2,
@@ -735,7 +740,8 @@
       "2026-11-17": 1,
       "2026-11-19": 2,
       "2026-11-20": 1,
-      "2026-12-04": 1
+      "2026-12-04": 1,
+      "2026-12-05": 1
     },
     "/guiesbarcelona-elglobusvermell/arquitectes": {
       "2026-08-04": 3,
@@ -822,7 +828,8 @@
       "2026-11-16": 1,
       "2026-11-18": 1,
       "2026-11-19": 2,
-      "2026-12-04": 1
+      "2026-12-04": 1,
+      "2026-12-05": 1
     },
     "/guiesbarcelona-elglobusvermell/publicacions/50-75": {
       "2026-07-27": 1,
@@ -921,7 +928,8 @@
       "2026-11-06": 3,
       "2026-11-19": 1,
       "2026-12-02": 1,
-      "2026-12-04": 1
+      "2026-12-04": 1,
+      "2026-12-05": 1
     },
     "/mapa-filtre-pub/09-25": {
       "2026-07-19": 2,
@@ -949,7 +957,8 @@
       "2026-10-23": 1,
       "2026-11-06": 2,
       "2026-11-16": 2,
-      "2026-11-19": 1
+      "2026-11-19": 1,
+      "2026-12-05": 1
     },
     "/guiesbarcelona-elglobusvermell/contacte": {
       "2026-08-07": 2,
@@ -975,7 +984,8 @@
       "2026-11-05": 1,
       "2026-11-06": 1,
       "2026-11-16": 1,
-      "2026-11-19": 1
+      "2026-11-19": 1,
+      "2026-12-05": 1
     },
     "/guiesbarcelona-elglobusvermell/publicacions/poblenou": {
       "2026-08-05": 1,
@@ -1004,30 +1014,6 @@
       "2026-11-24": 1,
       "2026-12-04": 1
     },
-    "/guiesbarcelona-elglobusvermell/publicacions/mercats": {
-      "2026-08-07": 1,
-      "2026-08-17": 1,
-      "2026-08-18": 1,
-      "2026-08-19": 1,
-      "2026-08-21": 1,
-      "2026-08-24": 1,
-      "2026-08-27": 1,
-      "2026-08-28": 3,
-      "2026-08-31": 2,
-      "2026-09-02": 1,
-      "2026-09-18": 1,
-      "2026-09-25": 1,
-      "2026-10-15": 2,
-      "2026-10-16": 4,
-      "2026-10-21": 1,
-      "2026-10-23": 1,
-      "2026-10-26": 1,
-      "2026-11-06": 1,
-      "2026-11-12": 1,
-      "2026-11-16": 1,
-      "2026-11-17": 1,
-      "2026-11-19": 1
-    },
     "/mapa-filtre-pub/76-08": {
       "2026-07-19": 1,
       "2026-07-20": 1,
@@ -1050,6 +1036,31 @@
       "2026-10-21": 1,
       "2026-10-22": 1,
       "2026-11-06": 1,
+      "2026-11-19": 1,
+      "2026-12-05": 1
+    },
+    "/guiesbarcelona-elglobusvermell/publicacions/mercats": {
+      "2026-08-07": 1,
+      "2026-08-17": 1,
+      "2026-08-18": 1,
+      "2026-08-19": 1,
+      "2026-08-21": 1,
+      "2026-08-24": 1,
+      "2026-08-27": 1,
+      "2026-08-28": 3,
+      "2026-08-31": 2,
+      "2026-09-02": 1,
+      "2026-09-18": 1,
+      "2026-09-25": 1,
+      "2026-10-15": 2,
+      "2026-10-16": 4,
+      "2026-10-21": 1,
+      "2026-10-23": 1,
+      "2026-10-26": 1,
+      "2026-11-06": 1,
+      "2026-11-12": 1,
+      "2026-11-16": 1,
+      "2026-11-17": 1,
       "2026-11-19": 1
     },
     "/guiesbarcelona-elglobusvermell/publicacions/masies": {
@@ -1165,6 +1176,28 @@
       "2026-11-19": 1,
       "2026-12-02": 1
     },
+    "/guiesbarcelona-elglobusvermell/publicacions/biblioteques": {
+      "2026-08-07": 1,
+      "2026-08-18": 1,
+      "2026-08-21": 2,
+      "2026-08-24": 1,
+      "2026-08-28": 1,
+      "2026-08-31": 1,
+      "2026-09-01": 1,
+      "2026-09-21": 1,
+      "2026-09-23": 1,
+      "2026-09-28": 1,
+      "2026-09-29": 1,
+      "2026-10-09": 1,
+      "2026-10-15": 1,
+      "2026-10-22": 1,
+      "2026-11-03": 1,
+      "2026-11-10": 1,
+      "2026-11-17": 2,
+      "2026-11-19": 1,
+      "2026-12-02": 1,
+      "2026-12-05": 1
+    },
     "/mapa-filtre-pub/mercats": {
       "2026-07-23": 1,
       "2026-07-24": 1,
@@ -1224,27 +1257,6 @@
       "2026-10-05": 1,
       "2026-10-21": 1,
       "2026-11-06": 1
-    },
-    "/guiesbarcelona-elglobusvermell/publicacions/biblioteques": {
-      "2026-08-07": 1,
-      "2026-08-18": 1,
-      "2026-08-21": 2,
-      "2026-08-24": 1,
-      "2026-08-28": 1,
-      "2026-08-31": 1,
-      "2026-09-01": 1,
-      "2026-09-21": 1,
-      "2026-09-23": 1,
-      "2026-09-28": 1,
-      "2026-09-29": 1,
-      "2026-10-09": 1,
-      "2026-10-15": 1,
-      "2026-10-22": 1,
-      "2026-11-03": 1,
-      "2026-11-10": 1,
-      "2026-11-17": 2,
-      "2026-11-19": 1,
-      "2026-12-02": 1
     },
     "/mapa-filtre-pub/biblioteques": {
       "2026-07-19": 1,
@@ -1584,6 +1596,15 @@
       "2026-09-01": 1,
       "2026-09-29": 1
     },
+    "/guiesbarcelona-elglobusvermell/elements/edifici-collage-centre-cultural-teresa-pamies": {
+      "2026-08-07": 1,
+      "2026-08-18": 1,
+      "2026-08-19": 1,
+      "2026-08-21": 1,
+      "2026-10-23": 2,
+      "2026-11-16": 1,
+      "2026-12-05": 1
+    },
     "/mapa-clickhttps://112books.github.io/guiesbarcelona-elglobusvermell/elements/fundacio-joan-miro": {
       "2026-07-28": 1,
       "2026-08-31": 1,
@@ -1618,14 +1639,6 @@
       "2026-09-30": 1,
       "2026-11-16": 1,
       "2026-11-19": 1
-    },
-    "/guiesbarcelona-elglobusvermell/elements/edifici-collage-centre-cultural-teresa-pamies": {
-      "2026-08-07": 1,
-      "2026-08-18": 1,
-      "2026-08-19": 1,
-      "2026-08-21": 1,
-      "2026-10-23": 2,
-      "2026-11-16": 1
     },
     "/guiesbarcelona-elglobusvermell/publicacions/new-babylon": {
       "2026-08-04": 1,
@@ -2038,7 +2051,8 @@
       "2026-12-01": 2,
       "2026-12-02": 19,
       "2026-12-03": 4,
-      "2026-12-04": 11
+      "2026-12-04": 11,
+      "2026-12-05": 6
     },
     "mapa-filtre-pub": {
       "2026-07-19": 14,
@@ -2081,7 +2095,8 @@
       "2026-11-17": 1,
       "2026-11-19": 6,
       "2026-12-02": 2,
-      "2026-12-04": 1
+      "2026-12-04": 1,
+      "2026-12-05": 3
     },
     "mapa-clickhttps:": {
       "2026-07-19": 2,
@@ -2237,17 +2252,17 @@
     {
       "name": "112books.github.io/guiesbarcelona-elglobusvermell",
       "id": "112books.github.io/guiesbarcelona-elglobusvermell",
-      "count": 687
+      "count": 692
     },
     {
       "name": "Desconegut",
       "id": "Desconegut",
-      "count": 592
+      "count": 593
     },
     {
       "name": "112books.github.io/guiesbarcelona-elglobusvermell/mapa",
       "id": "112books.github.io/guiesbarcelona-elglobusvermell/mapa",
-      "count": 411
+      "count": 414
     },
     {
       "name": "112books.github.io/guiesbarcelona-elglobusvermell/arquitectes",
@@ -2277,7 +2292,7 @@
     {
       "name": "112books.github.io/guiesbarcelona-elglobusvermell/publicacions/biblioteques",
       "id": "112books.github.io/guiesbarcelona-elglobusvermell/publicacions/biblioteques",
-      "count": 37
+      "count": 38
     },
     {
       "name": "112books.github.io/guiesbarcelona-elglobusvermell/publicacions/interiors-illa",
@@ -2295,13 +2310,13 @@
       "count": 35
     },
     {
-      "name": "Email",
-      "id": "Email",
-      "count": 32
-    },
-    {
       "name": "112books.github.io/guiesbarcelona-elglobusvermell/contacte",
       "id": "112books.github.io/guiesbarcelona-elglobusvermell/contacte",
+      "count": 33
+    },
+    {
+      "name": "Email",
+      "id": "Email",
       "count": 32
     },
     {
