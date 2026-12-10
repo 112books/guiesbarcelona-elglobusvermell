@@ -1,6 +1,6 @@
 # Verificació diària dels números del web
 
-**Execució:** 09/12/2026 21:28 UTC · **Font pública:** https://112books.github.io/guiesbarcelona-elglobusvermell/
+**Execució:** 10/12/2026 23:15 UTC · **Font pública:** https://112books.github.io/guiesbarcelona-elglobusvermell/
 
 ## Resultat: ✅ tot coincideix
 
@@ -28,7 +28,6 @@
 
 | Data | Edificis | Guies | Arquitectes | Anys |
 |---|---|---|---|---|
-| 2026-11-25 | 653 | 13 | 284 | 1928–2026 |
 | 2026-11-26 | 653 | 13 | 284 | 1928–2026 |
 | 2026-11-27 | 653 | 13 | 284 | 1928–2026 |
 | 2026-11-28 | 653 | 13 | 284 | 1928–2026 |
@@ -42,6 +41,7 @@
 | 2026-12-07 | 653 | 13 | 284 | 1928–2026 |
 | 2026-12-08 | 653 | 13 | 284 | 1928–2026 |
 | 2026-12-09 | 653 | 13 | 284 | 1928–2026 |
+| 2026-12-10 | 653 | 13 | 284 | 1928–2026 |
 
 ---
 
