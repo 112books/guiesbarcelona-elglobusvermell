@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-12T09:08:31.996968Z",
+  "generated": "2026-12-13T03:52:07.877415Z",
   "period": {
-    "start": "2025-12-12",
-    "end": "2026-12-12"
+    "start": "2025-12-13",
+    "end": "2026-12-13"
   },
-  "total": 1676,
+  "total": 1677,
   "total_unique": 0,
   "hits_by_day": [
     {
@@ -418,6 +418,10 @@
     {
       "date": "2026-12-10",
       "count": 12
+    },
+    {
+      "date": "2026-12-12",
+      "count": 1
     }
   ],
   "hits": [
@@ -543,7 +547,7 @@
     }
   ],
   "by_section": {
-    "guiesbarcelona-elglobusvermell": 1208,
+    "guiesbarcelona-elglobusvermell": 1209,
     "mapa-filtre-pub": 292,
     "mapa-info-pub": 58,
     "mapa-filtre-tema": 53,
@@ -1645,6 +1649,16 @@
       "2026-09-03": 1,
       "2026-10-15": 1
     },
+    "/guiesbarcelona-elglobusvermell/elements/biblioteca-collserola-josep-miracle": {
+      "2026-07-24": 1,
+      "2026-11-10": 1,
+      "2026-11-12": 1,
+      "2026-11-16": 1,
+      "2026-11-17": 1,
+      "2026-12-02": 1,
+      "2026-12-10": 1,
+      "2026-12-12": 1
+    },
     "/mapa-info-pub/76-08": {
       "2026-08-18": 1,
       "2026-08-19": 1,
@@ -1678,15 +1692,6 @@
       "2026-10-21": 1,
       "2026-10-22": 1,
       "2026-10-26": 1
-    },
-    "/guiesbarcelona-elglobusvermell/elements/biblioteca-collserola-josep-miracle": {
-      "2026-07-24": 1,
-      "2026-11-10": 1,
-      "2026-11-12": 1,
-      "2026-11-16": 1,
-      "2026-11-17": 1,
-      "2026-12-02": 1,
-      "2026-12-10": 1
     },
     "/guiesbarcelona-elglobusvermell/elements/biblioteca-crai-de-la-ciutadella-diposit-de-les-aigues-universitat-pompeu-fabra": {
       "2026-07-24": 1,
@@ -2069,7 +2074,8 @@
       "2026-12-04": 11,
       "2026-12-05": 6,
       "2026-12-09": 1,
-      "2026-12-10": 12
+      "2026-12-10": 12,
+      "2026-12-12": 1
     },
     "mapa-filtre-pub": {
       "2026-07-19": 14,
@@ -2279,7 +2285,7 @@
     {
       "name": "112books.github.io/guiesbarcelona-elglobusvermell/mapa",
       "id": "112books.github.io/guiesbarcelona-elglobusvermell/mapa",
-      "count": 415
+      "count": 416
     },
     {
       "name": "112books.github.io/guiesbarcelona-elglobusvermell/arquitectes",
