@@ -98,25 +98,25 @@ Algunes de les seves obres més representatives:
 
 ### 
 
-### [Josep Torres i Clavé](/arquitectes/josep-torres-clavé/)
+#### [Josep Torres i Clavé](/arquitectes/josep-torres-clavé/)
 
 (Barcelona, 1906 – Els Omellons, Lleida, 1939)
 
-Neix en el sí d’una família benestant, fundadora del Foment d’Obres i Construccions. Des de jove mostra un gran domini del dibuix i la pintura
+Neix en el si d’una família benestant, fundadora del Foment d’Obres i Construccions. Des de jove mostra un gran domini del dibuix i la pintura.
 
-1914 El seu pare, Raimon Torres Grau, mor prematurament. Jaume Torres Grau, oncle seu i arquitecte noucentista, tutela la seva formació i més endavant l’incorpora al seu estudi
+##### **1914** El seu pare, Raimon Torres Grau, mor prematurament. Jaume Torres Grau, oncle seu i arquitecte noucentista, tutela la seva formació i més endavant l’incorpora al seu estudi
 
-1926-1927 Estudia Arquitectura i coneix Josep Lluís Sert i Sixte Illescas. Amb ells, viatja a Itàlia per estudiar els mestres de la pintura
+##### 1926-1927 Estudia Arquitectura i coneix Josep Lluís Sert i Sixte Illescas. Amb ells, viatja a Itàlia per estudiar els mestres de la pintura
 
-1929 Acaba els estudis d’Arquitectura. Participa amb Josep Lluís Sert en l’exposició de les Galeries Dalmau Arquitectura Nova amb el projecte “Ordenació d’un poble de la costa”, un conjunt d’habitatges basat en conceptes renovats
+##### 1929 Acaba els estudis d’Arquitectura. Participa amb Josep Lluís Sert en l’exposició de les Galeries Dalmau Arquitectura Nova amb el projecte “Ordenació d’un poble de la costa”, un conjunt d’habitatges basat en conceptes renovats
 
-1930 Participa en la fundació del GATEPAC i de la revista AC, de la qual serà director. S’associa amb J.L. Sert i J.B. Subirana
+##### 1930 Participa en la fundació del GATEPAC i de la revista AC, de la qual serà director. S’associa amb J.L. Sert i J.B. Subirana
 
-1931 Comença la seva participació en projectes que esdevindran obres mestres del racionalisme arquitectònic català: el Pla Macià de Barcelona, la Casa Bloc, el Dispensari Antituberculós i la Ciutat de Repòs i de Vacances
+##### 1931 Comença la seva participació en projectes que esdevindran obres mestres del racionalisme arquitectònic català: el Pla Macià de Barcelona, la Casa Bloc, el Dispensari Antituberculós i la Ciutat de Repòs i de Vacances
 
-1936-1937 S’intensifica la seva tasca per aplicar les idees progressistes a l’urbanisme i l’arquitectura. Com a fundador del Sindicat d’Arquitectes de Catalunya, reorganitza els serveis tècnics de l’Ajuntament de Barcelona i, com a director de l’Escola d’Arquitectura, renova la vella estructura acadèmica
+##### 1936-1937 S’intensifica la seva tasca per aplicar les idees progressistes a l’urbanisme i l’arquitectura. Com a fundador del Sindicat d’Arquitectes de Catalunya, reorganitza els serveis tècnics de l’Ajuntament de Barcelona i, com a director de l’Escola d’Arquitectura, renova la vella estructura acadèmica
 
-1938-1939 S’incorpora al front on mor en plena retirada de l’exèrcit republicà.
+##### 1938-1939 S’incorpora al front on mor en plena retirada de l’exèrcit republicà.
 
 ### [Joan Baptista Subirana Subirana](/arquitectes/joan-baptista-subirana/)
 
@@ -124,21 +124,21 @@ Neix en el sí d’una família benestant, fundadora del Foment d’Obres i Cons
 
 És un dels pocs membres del GATCPAC d’origen humil
 
-1926 Es llicencia en Matemàtiques
+###### 1926 Es llicencia en Matemàtiques
 
-1930 Es titula en Arquitectura després d’haver cursat estudis a Barcelona, Madrid i Berlín. També esdevé doctor en Ciències Exactes. Enceta la carrera professional guanyant un concurs per la construcció d’un grup de cases barates a València, així com grups escolars a Madrid i Valladolid
+###### 1930 Es titula en Arquitectura després d’haver cursat estudis a Barcelona, Madrid i Berlín. També esdevé doctor en Ciències Exactes. Enceta la carrera professional guanyant un concurs per la construcció d’un grup de cases barates a València, així com grups escolars a Madrid i Valladolid
 
-1931 Durant la seva estada a Berlin, treballa amb Walter Gropius
+###### 1931 Durant la seva estada a Berlin, treballa amb Walter Gropius
 
-1932-1938 És membre actiu i soci director del GATCPAC. Col·labora amb Josep Lluís Sert i Josep Torres Clavé fins a l’esclat de la Guerra Civil
+###### 1932-1938 És membre actiu i soci director del GATCPAC. Col·labora amb Josep Lluís Sert i Josep Torres Clavé fins a l’esclat de la Guerra Civil
 
-1931-1932 Amb Fernando García Mercadal organitza l’Exposició Internacional d’Escoles Modernes
+###### 1931-1932 Amb Fernando García Mercadal organitza l’Exposició Internacional d’Escoles Modernes
 
-1933 També amb Garcia Mercadal realitza el projecte de platges populars de Jarama, a Madrid, inspirat en el de la Ciutat de Repòs i de Vacances
+###### 1933 També amb Garcia Mercadal realitza el projecte de platges populars de Jarama, a Madrid, inspirat en el de la Ciutat de Repòs i de Vacances
 
-1934 Participa en la política d’organització hospitalària comarcal de Catalunya i fa projectes de reforma i ampliació de diversos hospitals, alguns en col·laboració amb Josep Torres Clavé
+###### 1934 Participa en la política d’organització hospitalària comarcal de Catalunya i fa projectes de reforma i ampliació de diversos hospitals, alguns en col·laboració amb Josep Torres Clavé
 
-1939 Després de la Guerra Civil es queda a Barcelona, acaba els projectes interromputs del GATCPAC i reprèn la seva carrera professional malgrat les dues ordres d’expulsió que pesen sobre ell per col·laboració amb el Govern de la República.
+###### 1939 Després de la Guerra Civil es queda a Barcelona, acaba els projectes interromputs del GATCPAC i reprèn la seva carrera professional malgrat les dues ordres d’expulsió que pesen sobre ell per col·laboració amb el Govern de la República.
 
 ### [Luis Lacasa Navarro](/arquitectes/luis-lacasa/)
 
