@@ -244,7 +244,7 @@ Quan s’apropa la Guerra Civil, les definicions polítiques s’accentuen i es 
 
 ### [Antoni Bonet Castellana](/arquitectes/antoni-bonet-castellana/)
 
-(Barcelona, 1913 – 1989)
+`(Barcelona, 1913 – 1989)`
 
 De molt jove ja col·labora en projectes com el Pla Macià i la Ciutat de Repòs i de Vacances de Castelldefels.
 
