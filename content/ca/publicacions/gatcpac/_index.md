@@ -36,7 +36,7 @@ Després de la Guerra Civil, el debat i la investigació sobre l'arquitectura va
 
 ## [Josep Lluís Sert i López](/arquitectes/josep-lluís-sert/)
 
-_(Barcelona, 1902 – Barcelona, 1983)_
+###### _(Barcelona, 1902 – Barcelona, 1983)_
 
 Fill d'una família de l'alta burgesia catalana relacionada amb el món de l'art (el pintor Josep Maria Sert és oncle seu) i els ambients intel·lectuals, al llarg de la seva vida seguirà cultivant aquestes relacions i, entre molts d'altres, Joan Miró, Alexander Calder i Pablo Picasso seran grans amics seus.
 
