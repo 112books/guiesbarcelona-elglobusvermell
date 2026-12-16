@@ -5,7 +5,7 @@
   {{ if eq .slug $slug }}{{ $pub = . }}{{ end }}
 {{ end }}
 
-<article class="publicacio"{{ with $pub.color }} style="--pub-color: {{ . }}"{{ end }}{{ with .Params.foto }} data-portada="{{ . | strings.TrimPrefix "/" | relURL }}"{{ end }}>
+<article class="publicacio"{{ with $pub.color }} style="--pub-color: {{ . }}"{{ end }}{{ with (.Params.portada_paper | default .Params.foto) }} data-portada="{{ . | strings.TrimPrefix "/" | relURL }}"{{ end }}>
 
   <header class="publicacio-cap">
     <h1>{{ .Title }}</h1>
