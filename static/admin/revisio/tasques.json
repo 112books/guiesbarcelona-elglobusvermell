@@ -1,5 +1,5 @@
 {
-  "actualitzat": "2026-12-16T13:50",
+  "actualitzat": "2026-12-16T14:30",
   "intro": "17/11/2026: el renom automàtic ja és a producció i les pàgines d'arquitecte amb «&» al nom ja surten sempre amb els seus edificis. · Darrera sessió: 16/11/2026 — (1) el tauler torna a obrir-se sencer (una fitxa sense opcions n'aturava el pintat) i la dels 92 noms d'arquitecte ja porta a la llista per validar; (2) aplicats els canvis de disseny de la reunió: fora les línies verticals (biografia i llistat), fora la franja de color dels plànols, portada sense «la seva»; (3) el peu de la fitxa ja retalla els títols llargs amb punts suspensius i es passa d'un element a l'anterior/següent amb les fletxes del teclat; (4) el llistat d'elements ha tornat a les pàgines de plànol i de tema, que quedaven buides des del 6/11. A sota, a «Decisions», hi ha els dubtes que et volem preguntar per correu.",
   "decisions": [
     {
@@ -3088,6 +3088,20 @@
         {
           "label": "Galeria",
           "url": "https://112books.github.io/guiesbarcelona-elglobusvermell/admin/galeria/"
+        }
+      ]
+    },
+    {
+      "id": "arquitectes-sense-accents",
+      "ref": "15/12 · Arquitectes",
+      "estat": "fet",
+      "titol": "Les adreces d'arquitecte sense accents ja funcionen",
+      "context": "La versió sense accents d'una adreça d'arquitecte (p. ex. josep-lluis-sert-i-lopez) donava error 404.",
+      "resultat": "Fet (16/12): 109 arquitectes amb accents al nom ja redirigeixen des de l'adreça sense accents a la bona. No s'ha tocat cap altra dada.",
+      "enllacos": [
+        {
+          "label": "Sense accents → Josep Lluís Sert",
+          "url": "https://112books.github.io/guiesbarcelona-elglobusvermell/arquitectes/josep-lluis-sert-i-lopez/"
         }
       ]
     }
