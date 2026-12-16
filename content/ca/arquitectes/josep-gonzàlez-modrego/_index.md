@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/josep-gonzàlez/
+  - /arquitectes/josep-gonzalez-modrego/
 title: Josep Gonzàlez Modrego
 cognom: Gonzàlez Modrego
 descripcio: ''

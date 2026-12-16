@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/bernardo-de-solá/
+  - /arquitectes/bernardo-de-sola-susperregui/
 title: Bernardo de Solá Susperregui
 cognom: Solá Susperregui
 descripcio: ''

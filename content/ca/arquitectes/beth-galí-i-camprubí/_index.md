@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/beth-galí/
+  - /arquitectes/beth-gali-i-camprubi/
 title: Beth Galí i Camprubí
 cognom: Galí i Camprubí
 descripcio: ''

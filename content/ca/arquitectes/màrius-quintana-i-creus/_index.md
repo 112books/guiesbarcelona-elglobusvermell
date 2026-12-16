@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/màrius-quintana/
+  - /arquitectes/marius-quintana-i-creus/
 title: Màrius Quintana i Creus
 cognom: Quintana i Creus
 descripcio: ''

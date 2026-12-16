@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/carles-enrich/
+  - /arquitectes/carles-enrich-gimenez/
 title: Carles Enrich Giménez
 cognom: Enrich Giménez
 descripcio: ''

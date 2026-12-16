@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/manuel-ruisánchez/
+  - /arquitectes/manuel-ruisanchez-i-capelastegui/
 title: Manuel Ruisánchez i Capelastegui
 cognom: Ruisánchez i Capelastegui
 descripcio: ''

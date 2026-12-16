@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/enric-tous/
+  - /arquitectes/enric-tous-i-carbo/
 title: Enric Tous i Carbó
 cognom: Tous i Carbó
 descripcio: ''

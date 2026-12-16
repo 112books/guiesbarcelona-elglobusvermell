@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/lluís-clotet/
+  - /arquitectes/lluis-clotet-i-ballus/
 title: Lluís Clotet i Ballús
 cognom: Clotet i Ballús
 descripcio: ''

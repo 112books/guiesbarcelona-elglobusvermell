@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/alfonso-milà/
+  - /arquitectes/alfonso-mila-sagnier/
 title: Alfonso Milà Sagnier
 cognom: Milà Sagnier
 descripcio: ''

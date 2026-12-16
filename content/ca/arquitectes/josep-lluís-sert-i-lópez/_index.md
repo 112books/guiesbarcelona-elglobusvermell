@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/josep-lluís-sert/
+  - /arquitectes/josep-lluis-sert-i-lopez/
 title: Josep Lluís Sert i López
 cognom: Sert i López
 tipus: ''

@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/roger-méndez/
+  - /arquitectes/roger-mendez-badias/
 title: Roger Méndez Badias
 cognom: Méndez Badias
 descripcio: ''

@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/òscar-tusquets/
+  - /arquitectes/oscar-tusquets-blanca/
 title: Òscar Tusquets Blanca
 cognom: Tusquets Blanca
 descripcio: ''

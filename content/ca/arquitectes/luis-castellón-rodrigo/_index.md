@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/luis-castellón/
+  - /arquitectes/luis-castellon-rodrigo/
 title: Luis Castellón Rodrigo
 cognom: Castellón Rodrigo
 descripcio: ''

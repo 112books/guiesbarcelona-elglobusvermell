@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/miguel-jiménez/
+  - /arquitectes/miguel-jimenez-eroles/
 title: Miguel Jiménez Eroles
 cognom: Jiménez Eroles
 descripcio: ''

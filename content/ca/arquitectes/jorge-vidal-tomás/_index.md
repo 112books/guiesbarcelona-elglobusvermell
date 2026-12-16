@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/jorge-vidal/
+  - /arquitectes/jorge-vidal-tomas/
 title: Jorge Vidal Tomás
 cognom: Vidal Tomás
 descripcio: ''

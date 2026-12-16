@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/víctor-rahola/
+  - /arquitectes/victor-rahola-i-aguade/
 title: Víctor Rahola i Aguadé
 cognom: Rahola i Aguadé
 tipus: ''

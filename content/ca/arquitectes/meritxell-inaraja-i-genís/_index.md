@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/meritxell-inaraja/
+  - /arquitectes/meritxell-inaraja-i-genis/
 title: Meritxell Inaraja i Genís
 cognom: Inaraja i Genís
 descripcio: ''

@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/josep-masdeu/
+  - /arquitectes/josep-masdeu-i-puigdemasa/
 title: Josep Masdéu i Puigdemasa
 cognom: Masdéu i Puigdemasa
 descripcio: ''

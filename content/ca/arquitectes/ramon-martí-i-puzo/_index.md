@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/ramon-martí/
+  - /arquitectes/ramon-marti-i-puzo/
 title: Ramon Martí i Puzo
 cognom: Martí i Puzo
 descripcio: ''

@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/núria-salvadó/
+  - /arquitectes/nuria-salvado-aragones/
 title: Núria Salvadó Aragonès
 cognom: Salvadó Aragonès
 descripcio: ''

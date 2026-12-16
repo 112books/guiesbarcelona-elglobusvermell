@@ -5,4 +5,6 @@ descripcio: ''
 link_coac: ''
 link_wikipedia: ''
 link_web: ''
+aliases:
+  - /arquitectes/e.-i-j.-rey-fabregas/
 ---

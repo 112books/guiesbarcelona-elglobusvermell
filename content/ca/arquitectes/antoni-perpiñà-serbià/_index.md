@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/antoni-perpiñà/
+  - /arquitectes/antoni-perpina-serbia/
 title: Antoni Perpiñà Serbià
 cognom: Perpiñà Serbià
 descripcio: ''

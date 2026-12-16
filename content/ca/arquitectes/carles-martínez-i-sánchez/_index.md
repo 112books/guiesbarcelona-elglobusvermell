@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/carles-martínez/
+  - /arquitectes/carles-martinez-i-sanchez/
 title: Carles Martínez i Sánchez
 cognom: Martínez i Sánchez
 descripcio: ''

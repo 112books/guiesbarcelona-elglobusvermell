@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/josep-lluís-mateo/
+  - /arquitectes/josep-lluis-mateo-i-martinez/
 title: Josep Lluís Mateo i Martínez
 cognom: Mateo i Martínez
 descripcio: ''

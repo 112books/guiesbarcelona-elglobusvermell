@@ -651,3 +651,13 @@ l'espai de la foto abans que carregui (menys salts de pàgina) i en priorititzen
 - **Resultat:** aplicat
 - **Aprovació:** automàtic — regla aprovada per Joan 17/11/2026
 - **Commit del robot:** el commit `auto:` que porta aquesta mateixa entrada
+
+
+### 2026-12-16 — redireccions de 109 arquitectes: adreça sense accents → adreça amb accents
+
+- **Autor:** Claude, a petició de Joan
+- **Tipus:** pàgines d'arquitecte (no són punts dels mapes)
+- **Canvi exacte:** s'afegeix `aliases: [/arquitectes/<nom-sense-accents>/]` al front matter de 109 `content/ca/arquitectes/*/_index.md` (els 110 amb accents/diacrítics a l'URL, menys 1 que ja l'tenia). Només insercions: no s'esborra ni es modifica cap altre camp ni text.
+- **Motiu:** la versió sense accents (p. ex. `/arquitectes/josep-lluis-sert-i-lopez/`) donava 404 i només funcionava amb l'accent codificat. Ara redirigeix a l'adreça bona.
+- **Font de dades:** els noms de les carpetes de `content/ca/arquitectes/`. Cap col·lisió en treure els accents.
+- **Aprovació:** Joan, 16/12/2026 («ok»)

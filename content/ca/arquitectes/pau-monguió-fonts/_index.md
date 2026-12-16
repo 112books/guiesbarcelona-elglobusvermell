@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/pau-monguió/
+  - /arquitectes/pau-monguio-fonts/
 title: Pau Monguió Fonts
 cognom: Monguió Fonts
 descripcio: ''

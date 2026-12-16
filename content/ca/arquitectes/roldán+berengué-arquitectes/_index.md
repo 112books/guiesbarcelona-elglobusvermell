@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/roldán+berengué/
+  - /arquitectes/roldan+berengue-arquitectes/
 title: Roldán+Berengué Arquitectes
 cognom: ''
 tipus: estudi

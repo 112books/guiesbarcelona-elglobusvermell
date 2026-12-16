@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/lorenzo-garcía-barbón/
+  - /arquitectes/llorenc-garcia-barbon-fernandez-de-henestrosa/
 title: Llorenç García-Barbón Fernández de Henestrosa
 cognom: García-Barbón Fernández de Henestrosa
 tipus: ''

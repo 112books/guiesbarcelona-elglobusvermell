@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/rafael-moneo/
+  - /arquitectes/jose-rafael-moneo-valles/
 title: José Rafael Moneo Vallés
 cognom: Moneo Vallés
 descripcio: ''

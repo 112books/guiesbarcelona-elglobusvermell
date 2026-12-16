@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/miquel-mariné/
+  - /arquitectes/miquel-marine-nunez/
 title: Miquel Mariné Núñez
 cognom: Mariné Núñez
 descripcio: ''

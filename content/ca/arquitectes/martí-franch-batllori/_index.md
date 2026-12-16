@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/martí-franch/
+  - /arquitectes/marti-franch-batllori/
 title: Martí Franch Batllori
 cognom: Franch Batllori
 descripcio: ''

@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/juli-m.-fossas-i-martínez/
+  - /arquitectes/juli-maria-fossas-i-martinez/
 title: Juli Maria Fossas i Martínez
 cognom: Fossas i Martínez
 descripcio: ''

@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/marta-cervelló/
+  - /arquitectes/marta-cervello-casanova/
 title: Marta Cervelló Casanova
 cognom: Cervelló Casanova
 descripcio: ''

@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/francesc-perales/
+  - /arquitectes/francesc-perales-mascaro/
 title: Francesc Perales Mascaró
 cognom: Perales Mascaró
 descripcio: ''

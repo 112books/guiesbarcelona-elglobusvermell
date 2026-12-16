@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/josep-anglada/
+  - /arquitectes/josep-anglada-rossello/
 title: Josep Anglada Rosselló
 cognom: Anglada Rosselló
 descripcio: ''

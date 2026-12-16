@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/sv60-cordón-&-liñán-arquitectos/
+  - /arquitectes/sv60-cordon--linan-arquitectos/
 title: SV60 Cordón & Liñán Arquitectos
 cognom: ''
 tipus: estudi

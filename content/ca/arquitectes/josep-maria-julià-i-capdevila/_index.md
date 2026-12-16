@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/josep-maria-julià/
+  - /arquitectes/josep-maria-julia-i-capdevila/
 title: Josep Maria Julià i Capdevila
 cognom: Julià i Capdevila
 descripcio: ''

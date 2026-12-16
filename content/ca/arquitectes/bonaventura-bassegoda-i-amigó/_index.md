@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/bonaventura-bassegoda/
+  - /arquitectes/bonaventura-bassegoda-i-amigo/
 title: Bonaventura Bassegoda i Amigó
 cognom: Bassegoda i Amigó
 tipus: ''

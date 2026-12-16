@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/toyo-ito-associates/
+  - /arquitectes/toyo-ito/
 title: Toyō Itō
 cognom: Itō
 tipus: ''

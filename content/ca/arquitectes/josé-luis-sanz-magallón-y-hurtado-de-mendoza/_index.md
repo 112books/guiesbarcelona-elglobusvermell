@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/josé-luis-sanz-magallón/
+  - /arquitectes/jose-luis-sanz-magallon-y-hurtado-de-mendoza/
 title: José Luis Sanz-Magallón y Hurtado de Mendoza
 cognom: Sanz-Magallón y Hurtado de Mendoza
 descripcio: ''

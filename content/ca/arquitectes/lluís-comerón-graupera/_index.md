@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/lluís-comerón/
+  - /arquitectes/lluis-comeron-graupera/
 title: Lluís Comerón Graupera
 cognom: Comerón Graupera
 descripcio: ''

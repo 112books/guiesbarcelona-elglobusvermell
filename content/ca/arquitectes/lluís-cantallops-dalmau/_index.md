@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/lluís-cantallops/
+  - /arquitectes/lluis-cantallops-dalmau/
 title: Lluís Cantallops Dalmau
 cognom: Cantallops Dalmau
 descripcio: ''

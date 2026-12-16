@@ -1,6 +1,7 @@
 ---
 aliases:
   - /arquitectes/lola-domènech/
+  - /arquitectes/lola-domenech-i-oliva/
 title: Lola Domènech i Oliva
 cognom: Domènech i Oliva
 descripcio: ''
