@@ -1,6 +1,6 @@
 # Verificació diària dels números del web
 
-**Execució:** 16/12/2026 02:30 UTC · **Font pública:** https://112books.github.io/guiesbarcelona-elglobusvermell/
+**Execució:** 16/12/2026 17:27 UTC · **Font pública:** https://112books.github.io/guiesbarcelona-elglobusvermell/
 
 ## Resultat: ✅ tot coincideix
 
