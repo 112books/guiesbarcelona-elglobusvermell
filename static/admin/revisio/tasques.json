@@ -1,5 +1,5 @@
 {
-  "actualitzat": "2026-11-17T17:44",
+  "actualitzat": "2026-12-16T13:30",
   "intro": "17/11/2026: el renom automàtic ja és a producció i les pàgines d'arquitecte amb «&» al nom ja surten sempre amb els seus edificis. · Darrera sessió: 16/11/2026 — (1) el tauler torna a obrir-se sencer (una fitxa sense opcions n'aturava el pintat) i la dels 92 noms d'arquitecte ja porta a la llista per validar; (2) aplicats els canvis de disseny de la reunió: fora les línies verticals (biografia i llistat), fora la franja de color dels plànols, portada sense «la seva»; (3) el peu de la fitxa ja retalla els títols llargs amb punts suspensius i es passa d'un element a l'anterior/següent amb les fletxes del teclat; (4) el llistat d'elements ha tornat a les pàgines de plànol i de tema, que quedaven buides des del 6/11. A sota, a «Decisions», hi ha els dubtes que et volem preguntar per correu.",
   "decisions": [
     {
@@ -1164,52 +1164,6 @@
           "id": "veure",
           "label": "Ensenya'm les dues fitxes i decideixo",
           "detall": ""
-        }
-      ]
-    },
-    {
-      "id": "dues-columnes",
-      "ref": "NOU · En paper",
-      "titol": "«En paper»: tria la presentació en dues columnes",
-      "context": "El 21/10 ens vas dir que t'agradava amb dues columnes i que canviaríeu només la imatge de portada del plànol, retallant-ne la part de dalt. Ja hi ha les dues propostes amb els teus retocs (2/12): sense barra de desplaçament, sense línies entre temes i la lletra més petita.",
-      "descripcio": "Les dues són iguals de contingut; només canvia l'amplada de la columna de l'esquerra (la de la portada i l'índex). A dalt de cada pàgina de prova hi ha un enllaç per passar d'una a l'altra.",
-      "opcions": [
-        {
-          "id": "a",
-          "label": "Proposta A",
-          "detall": "Columna de l'esquerra estreta (una quarta part): més espai per al mapa i els textos."
-        },
-        {
-          "id": "b",
-          "label": "Proposta B",
-          "detall": "Columna de l'esquerra més ampla (un terç): la portada es veu més gran."
-        },
-        {
-          "id": "altra",
-          "label": "Cap de les dues: en vull una altra",
-          "detall": "Deixa el comentari amb què canviaries."
-        }
-      ],
-      "enllacos": [
-        {
-          "label": "Avantguarda · proposta A",
-          "url": "https://112books.github.io/guiesbarcelona-elglobusvermell/publicacions/gatcpac/?columnes=1"
-        },
-        {
-          "label": "Avantguarda · proposta B",
-          "url": "https://112books.github.io/guiesbarcelona-elglobusvermell/publicacions/gatcpac/?columnes=2"
-        },
-        {
-          "label": "Mercats · proposta A",
-          "url": "https://112books.github.io/guiesbarcelona-elglobusvermell/publicacions/mercats/?columnes=1"
-        },
-        {
-          "label": "Mercats · proposta B",
-          "url": "https://112books.github.io/guiesbarcelona-elglobusvermell/publicacions/mercats/?columnes=2"
-        },
-        {
-          "label": "Avantguarda com és ara",
-          "url": "https://112books.github.io/guiesbarcelona-elglobusvermell/publicacions/gatcpac/"
         }
       ]
     },
@@ -3079,6 +3033,38 @@
         {
           "label": "Josep Lluís Sert",
           "url": "https://112books.github.io/guiesbarcelona-elglobusvermell/arquitectes/josep-llu%C3%ADs-sert-i-l%C3%B3pez/"
+        }
+      ]
+    },
+    {
+      "id": "dues-columnes-a",
+      "ref": "15/12 · En paper",
+      "estat": "fet",
+      "titol": "«En paper» en dues columnes: opció A",
+      "context": "El 15/12 Xavi va triar la proposta A (columna de l'esquerra estreta).",
+      "resultat": "Fet (16/12): totes les pàgines de plànol en paper es mostren ja en dues columnes amb la proposta A, sense haver d'afegir res a l'adreça. S'han retirat la proposta B i l'avís de prova. Els textos no s'han tocat: els revisareu en un altre mail.",
+      "enllacos": [
+        {
+          "label": "Avantguarda",
+          "url": "https://112books.github.io/guiesbarcelona-elglobusvermell/publicacions/gatcpac/"
+        },
+        {
+          "label": "Mercats",
+          "url": "https://112books.github.io/guiesbarcelona-elglobusvermell/publicacions/mercats/"
+        }
+      ]
+    },
+    {
+      "id": "galeria-portada-foto",
+      "ref": "15/12 · Galeria",
+      "estat": "fet",
+      "titol": "Galeria: fitxes que tenien la portada del plànol com a foto",
+      "context": "Xavi va veure fitxes de biblioteques que a la galeria semblava que tenien foto i en realitat només hi havia la portada del plànol.",
+      "resultat": "Fet (16/12): hem trobat 4 fitxes amb la portada de Biblioteques com a «foto» (Biblioteca de Catalunya, El Carmel – Juan Marsé, El Clot – Josep Benet i Francesc Candel). La galeria ja les mostra com a «Sense foto». No s'ha tocat cap fitxa: quan tingueu la foto real de cadascuna, la canviem.",
+      "enllacos": [
+        {
+          "label": "Galeria",
+          "url": "https://112books.github.io/guiesbarcelona-elglobusvermell/admin/galeria/"
         }
       ]
     }
