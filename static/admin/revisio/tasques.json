@@ -1,6 +1,6 @@
 {
-  "actualitzat": "2026-12-16T14:30",
-  "intro": "17/11/2026: el renom automàtic ja és a producció i les pàgines d'arquitecte amb «&» al nom ja surten sempre amb els seus edificis. · Darrera sessió: 16/11/2026 — (1) el tauler torna a obrir-se sencer (una fitxa sense opcions n'aturava el pintat) i la dels 92 noms d'arquitecte ja porta a la llista per validar; (2) aplicats els canvis de disseny de la reunió: fora les línies verticals (biografia i llistat), fora la franja de color dels plànols, portada sense «la seva»; (3) el peu de la fitxa ja retalla els títols llargs amb punts suspensius i es passa d'un element a l'anterior/següent amb les fletxes del teclat; (4) el llistat d'elements ha tornat a les pàgines de plànol i de tema, que quedaven buides des del 6/11. A sota, a «Decisions», hi ha els dubtes que et volem preguntar per correu.",
+  "actualitzat": "2026-12-17T09:50",
+  "intro": "17/12/2026: Xavi aclareix per correu els dubtes del 16/12 sobre els plànols nous. Confirma que Arq. 2010-2025 ↔ «09-25» i Arq. 1975-2008 ↔ «76-08» són els mateixos, i que Barceloneta, Mercats, Tàpies i La Marina no s'han reeditat (mantenim PDF i portada actuals). També aclareix que la fletxa de l'índex en paper no cal posar-la encara: el problema real és un altre (l'índex lateral queda tallat per la portada en plànols amb molts temes, p. ex. 75-08). S'ha obert una decisió nova. · 17/11/2026: el renom automàtic ja és a producció i les pàgines d'arquitecte amb «&» al nom ja surten sempre amb els seus edificis. · 16/11/2026: (1) el tauler torna a obrir-se sencer i la dels 92 noms d'arquitecte ja porta a la llista per validar; (2) aplicats els canvis de disseny de la reunió: fora les línies verticals, fora la franja de color dels plànols, portada sense «la seva»; (3) el peu de la fitxa ja retalla els títols llargs i es passa amb les fletxes del teclat; (4) el llistat d'elements ha tornat a les pàgines de plànol i de tema. A sota, a «Decisions», hi ha els dubtes que et volem preguntar per correu.",
   "decisions": [
     {
       "id": "b2-edifici-original",
@@ -1230,14 +1230,27 @@
       "titol": "Peu de pàgina: concreteu com el voleu",
       "cita": "El veiem desordenat i caòtic.",
       "context": "Per fer-lo bé a la primera necessitem el criteri concret, no més proves. Ara té: logo, llicència CC, crèdits, contacte, copyright de fotografies, enllaços legals i «Powered by LinuxBCN». A més, cal afegir «Projecte cofinançat per» i el logo de l'Ajuntament (subvenció).",
-      "descripcio": "Digueu-nos: (1) quins elements, en quin ordre i si en sobra o en falta algun; (2) si van en una franja o en columnes amb títol; (3) la llicència correcta (la icona diu CC BY-SA 4.0 i el text CC BY-NC 4.0); (4) si es manté «Powered by LinuxBCN»; (5) colors i fons; (6) l'ordre al mòbil; (7) el cofinançament: logo oficial (SVG), text exacte, condicions d'ús de les bases i on va."
+      "descripcio": "Digueu-nos: (1) quins elements, en quin ordre i si en sobra o en falta algun; (2) si van en una franja o en columnes amb títol; (3) la llicència correcta (la icona diu CC BY-SA 4.0 i el text CC BY-NC 4.0); (4) si es manté «Powered by LinuxBCN»; (5) colors i fons; (6) l'ordre al mòbil; (7) el cofinançament: logo oficial (SVG), text exacte, condicions d'ús de les bases i on va.",
+      "resposta": {
+        "data": "2026-12-17",
+        "opcio_xavi": "",
+        "text": "Això ho he traslladat a l'equip, ja que són els que estan més disgustats amb el peu de pàgina actual. Ara tenen tota la informació. Si passes per la Bostik, com que l'exemple que et vaig enviar el van proposar ells, també et sabran explicar què els agradava d'aquell exemple.",
+        "nostra_accio": "Pendent de la resposta de l'equip d'El Globus Vermell."
+      }
     },
     {
       "id": "plans-nous-relacio",
       "ref": "15/12 · Plànols",
+      "estat": "fet",
       "titol": "Plànols, portades i retalls nous: confirmeu la relació",
       "context": "Abans de substituir res cal confirmar quin fitxer nou correspon a quin plànol del web.",
-      "descripcio": "Clars: Biblioteques, GATCPAC + Sert, Masies, New Babylon i La Marina. Dubtes: (a) Arq. 1950-1975 només té PDF en anglès i la portada `75_eng` és apaïsada: és la correcta? hi ha CAT/ESP?; (b) Arq. 2010-2025 ↔ «09-25» i Arq. 1975-2008 ↔ «76-08»: són els mateixos?; (c) Barceloneta, Mercats, Tàpies i La Marina no tenen PDF nou: es mantenen els actuals?; (d) La Marina: una única portada serveix per a tots els idiomes?"
+      "descripcio": "Clars: Biblioteques, GATCPAC + Sert, Masies, New Babylon i La Marina. Dubtes: (a) Arq. 1950-1975 només té PDF en anglès i la portada `75_eng` és apaïsada: és la correcta? hi ha CAT/ESP?; (b) Arq. 2010-2025 ↔ «09-25» i Arq. 1975-2008 ↔ «76-08»: són els mateixos?; (c) Barceloneta, Mercats, Tàpies i La Marina no tenen PDF nou: es mantenen els actuals?; (d) La Marina: una única portada serveix per a tots els idiomes?",
+      "resposta": {
+        "data": "2026-12-17",
+        "opcio_xavi": "",
+        "text": "Arq. 2010-2025 i Arq. 1975-2008: al web la informació és correcta, posa 2010-2025 i 1975-2008, així que sí, són els mateixos. Barceloneta, Mercats i Tàpies: no els hem reeditat, per això no hi ha ni PDF ni portades noves. La Marina: no l'hem reeditat, només està en català. Interiors d'illa i Poblenou: exacte, no hi ha retall perquè la portada és diferent i s'hi continua veient la portada sencera. Arq. 1950-1975: només hem fet segona edició en anglès, per això només te'l passo en anglès. La portada sí que diu 50-75 i, error meu, no l'he girada. Igualment, la portada no cal canviar-la, ja que no l'hem modificada.",
+        "nostra_accio": "Confirmat tot. Mantenim els PDF i portades actuals a Barceloneta, Mercats, Tàpies, La Marina (només CAT), Interiors d'illa, Poblenou i Arq. 1950-1975. Equivalències de noms de carpeta (2010-2025 / 1975-2008) i de plànol web (09-25 / 76-08) confirmades."
+      }
     },
     {
       "id": "fletxa-index",
@@ -1245,7 +1258,21 @@
       "titol": "Fletxa dels índexs laterals: sempre o només si hi ha més?",
       "cita": "aplicar el mateix element «fletxa» a tota la web (coberta, carrusel i menús laterals).",
       "context": "Farem servir el cercle blanc translúcid amb la fletxa a sobre, com als carrusels.",
-      "descripcio": "Només cal decidir si l'índex lateral mostra la fletxa sempre, o només quan hi ha més temes per veure (i s'amaga en arribar al final)."
+      "descripcio": "Només cal decidir si l'índex lateral mostra la fletxa sempre, o només quan hi ha més temes per veure (i s'amaga en arribar al final).",
+      "resposta": {
+        "data": "2026-12-17",
+        "opcio_xavi": "",
+        "text": "Sí, mateixa fletxa a tot arreu, cercle blanc translúcid. Però pel que fa a l'índex de l'apartat en paper, no la posis encara. El motiu per demanar-la era que en plànols amb molts temes, l'índex estava estàtic i no es veia sencer. Ara he vist que el problema és un altre (vegeu la decisió «index-scroll-portada»).",
+        "nostra_accio": "Unifiquem fletxes a tota la web (portada, carrusel i menús laterals) amb el cercle blanc translúcid. La fletxa a l'índex del paper, de moment, no es posa. S'ha obert una decisió nova per al problema real de l'índex (queda tallat per la portada en plànols llargs)."
+      }
+    },
+    {
+      "id": "index-scroll-portada",
+      "ref": "17/12 · Índex lateral",
+      "titol": "L'índex lateral queda tallat per la portada en plànols amb molts temes",
+      "cita": "Es pot fer que la portada no sigui limitant, i que es pugui seguir fent scroll a l'índex?",
+      "context": "A plànols amb índex llarg (per exemple, Arq. 1975-2008, al web «76-08»), quan comences a fer scroll l'índex es mou una mica, però té com a sostre la part superior de la portada. Si l'índex és llarg, mai s'arriba a veure sencer. Joan, amb iPhone SE simulat a Safari, no reprodueix el problema.",
+      "descripcio": "Pendent que Xavi digui amb quin dispositiu / mida de finestra reprodueix el tall de l'índex (ha enviat captures que no confirmen la mida/dispositiu). Un cop reproduït, cal revisar el sticky/offset de l'índex lateral perquè la portada no limiti l'scroll i l'índex es pugui veure sencer."
     }
   ],
   "canvis": [
