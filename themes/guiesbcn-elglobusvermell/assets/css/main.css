@@ -2934,7 +2934,11 @@ html.fotos-bn .fitxa-carrusel-slide img { filter: grayscale(1); }
 
 /* Plànol «en paper» en dues columnes (opció A triada per Xavi el 15/12/2026). */
 .publicacio.pub2c { display: grid; grid-template-columns: minmax(12rem, 1fr) minmax(0, 3fr); gap: 2.5rem; align-items: start; }
-.pub2c-lateral { position: sticky; top: 6rem; }
+/* Sticky només a l'índex, no a la columna sencera (Xavi, 17/12): així la portada
+   se'n va amunt amb l'scroll i l'índex queda enganxat; max-height evita que es
+   retalli si l'índex per si sol també superés el viewport. */
+.pub2c-lateral { align-self: stretch; min-width: 0; }
+.pub2c-lateral nav { position: sticky; top: 6rem; max-height: calc(100vh - 6rem); overflow-y: auto; }
 .pub2c-portada { display: block; width: 100%; height: auto; margin-bottom: 1.25rem; box-shadow: 0 1px 4px rgba(0,0,0,.15); }
 .pub2c-index { list-style: none; margin: 0; padding: 0; }
 .pub2c-index a { display: block; padding: 0.3rem 0; font-size: 0.85rem; line-height: 1.35; text-decoration: none; color: inherit; }
@@ -2950,5 +2954,6 @@ html.fotos-bn .fitxa-carrusel-slide img { filter: grayscale(1); }
 @media (max-width: 860px) {
   .publicacio.pub2c { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
   .pub2c-lateral { position: static; max-height: none; display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: 1rem; align-items: start; min-width: 0; }
+  .pub2c-lateral nav { position: static; max-height: none; overflow: visible; }
   .pub2c-portada { margin-bottom: 0; }
 }
