@@ -1,6 +1,6 @@
 # Verificació diària dels números del web
 
-**Execució:** 16/12/2026 17:27 UTC · **Font pública:** https://112books.github.io/guiesbarcelona-elglobusvermell/
+**Execució:** 17/12/2026 13:35 UTC · **Font pública:** https://112books.github.io/guiesbarcelona-elglobusvermell/
 
 ## Resultat: ✅ tot coincideix
 
@@ -8,7 +8,7 @@
 |---|---|---|---|
 | Edificis documentats | 653 | 653 | ✓ |
 | Guies de camp | 13 | 13 | ✓ |
-| Arquitectes i estudis | 284 | 284 | ✓ |
+| Arquitectes i estudis | 288 | 288 | ✓ |
 | Anys d'arquitectura | 1928–2026 | 1928–2026 | ✓ |
 
 ## Què vol dir cada xifra
@@ -22,13 +22,17 @@
 
 - Fitxes d'element: **654** (amb publicacions: 654; esborranys: 4)
 - Amb coordenades: **653** — sense: 1 (flors-de-la-rambla.md)
-- Noms d'arquitecte a les fitxes: **284** · pàgines de publicació creades: 13
+- Noms d'arquitecte a les fitxes: **288** · pàgines de publicació creades: 13
+
+## Canvis respecte l'última verificació
+
+- Arquitectes: la xifra publicada ha canviat (284 → 288) — confirmar que el canvi és intencionat.
+- Arquitectes: el contingut del repo ha canviat (284 → 288) des d'ahir.
 
 ## Històric (últims 14 dies)
 
 | Data | Edificis | Guies | Arquitectes | Anys |
 |---|---|---|---|---|
-| 2026-12-02 | 653 | 13 | 284 | 1928–2026 |
 | 2026-12-03 | 653 | 13 | 284 | 1928–2026 |
 | 2026-12-04 | 653 | 13 | 284 | 1928–2026 |
 | 2026-12-05 | 653 | 13 | 284 | 1928–2026 |
@@ -42,6 +46,7 @@
 | 2026-12-13 | 653 | 13 | 284 | 1928–2026 |
 | 2026-12-15 | 653 | 13 | 284 | 1928–2026 |
 | 2026-12-16 | 653 | 13 | 284 | 1928–2026 |
+| 2026-12-17 | 653 | 13 | 288 | 1928–2026 |
 
 ---
 
