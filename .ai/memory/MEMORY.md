@@ -11,7 +11,7 @@
 - [Sense emojis](feedback_no_emojis.md) — L'usuari no vol emojis en cap context, mai.
 - [To missatges Xavi](feedback_to_xavi.md) — Tracte proper, salutació sempre, acabar amb "Seguim!"
 - [Commits i deploys](feedback_commits.md) — Commits individuals per tasca, deploys agrupats per tasques similars
-- [Retalls «en paper» pendents](project_retalls_en_paper_pendents.md) — 11 portades `_en-paper` rebudes de Xavi (15/12) no aplicades; espera OK del mail del 17/12 per executar `aplica-plans-nous.py --origen ~/Downloads/'Plànols APP'`
+- [Portades retallades «en paper»](project_portades_retallades_en_paper.md) — 11 retalls sense logo ni «CAT» aplicats a la columna esquerra dels plànols (17/12), amb versió de 560 px, i títol del plànol a dalt de l'índex lateral
 
 ## INICI DE SESSIÓ — llegeix sempre primer
 
