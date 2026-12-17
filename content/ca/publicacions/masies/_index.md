@@ -14,6 +14,7 @@ fotos_paper:
     peu: ''
 description: 'Masies de Barcelona: el patrimoni rural i agrícola que ha sobreviscut dins la ciutat. Plànol-guia en preparació.'
 foto: /img/publicacions/masies.jpg
+portada_paper: /img/publicacions/portada-paper/masies.jpg
 ---
 
 *Les masies de Barcelona: testimonis d’un passat rural en transformació*

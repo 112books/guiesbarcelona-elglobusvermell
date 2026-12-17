@@ -12,6 +12,7 @@ fotos_paper:
     peu: ''
 description: "La Barcelona de Tàpies: itinerari per l'obra de l'artista i la seva relació amb la ciutat."
 foto: /img/publicacions/tapies.jpg
+portada_paper: /img/publicacions/portada-paper/tapies.jpg
 ---
 
 ## Introducció

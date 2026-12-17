@@ -5,6 +5,7 @@ title: La revolució tranquil·la. 2010-2025
 edicio: '2026'
 description: "La revolució tranquil·la. 2010-2025: l'arquitectura recent de Barcelona. Plànol-guia en preparació."
 foto: /img/publicacions/09-25.jpg
+portada_paper: /img/publicacions/portada-paper/09-25.jpg
 ---
 
 ## Introducció

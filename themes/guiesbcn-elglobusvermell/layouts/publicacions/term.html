@@ -5,7 +5,12 @@
   {{ if eq .slug $slug }}{{ $pub = . }}{{ end }}
 {{ end }}
 
-<article class="publicacio"{{ with $pub.color }} style="--pub-color: {{ . }}"{{ end }}{{ with (.Params.portada_paper | default .Params.foto) }} data-portada="{{ . | strings.TrimPrefix "/" | relURL }}"{{ end }}>
+{{/* Portada de la columna esquerra: el retall «en paper» (portada_paper) si n'hi ha; si no,
+     la portada sencera (foto). A 264 px no cal servir la imatge gran: si existeix la versió
+     mitjana de 560 px (scripts/genera-portades-mitjanes.py), es fa servir aquesta. */}}
+{{ $portada := .Params.portada_paper | default .Params.foto }}
+{{ with $portada }}{{ $mitjana := replace . ".jpg" "-560.jpg" }}{{ if fileExists (printf "static%s" $mitjana) }}{{ $portada = $mitjana }}{{ end }}{{ end }}
+<article class="publicacio"{{ with $pub.color }} style="--pub-color: {{ . }}"{{ end }}{{ with $portada }} data-portada="{{ . | strings.TrimPrefix "/" | relURL }}"{{ end }}>
 
   <header class="publicacio-cap">
     <h1>{{ .Title }}</h1>

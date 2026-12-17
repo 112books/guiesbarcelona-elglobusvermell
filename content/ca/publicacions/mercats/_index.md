@@ -14,6 +14,7 @@ fotos_paper:
     peu: ''
 description: 'Els mercats de Barcelona: la xarxa de mercats municipals i no alimentaris de la ciutat, de la Boqueria als encants.'
 foto: /img/publicacions/mercats.jpg
+portada_paper: /img/publicacions/portada-paper/mercats.jpg
 ---
 
 *L’evolució urbana de Barcelona i el creixement de la xarxa de mercats*

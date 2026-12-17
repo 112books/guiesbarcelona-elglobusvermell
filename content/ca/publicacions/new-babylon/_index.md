@@ -3,6 +3,7 @@ title: New Babylon Barcelona
 edicio: '2026'
 description: "New Babylon Barcelona: plànol-guia d'art i urbanisme. En preparació."
 foto: /img/publicacions/new-babylon.jpg
+portada_paper: /img/publicacions/portada-paper/new-babylon.jpg
 ---
 
 ## Introducció

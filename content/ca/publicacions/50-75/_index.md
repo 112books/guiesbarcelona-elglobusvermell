@@ -14,6 +14,7 @@ fotos_paper:
     peu: ''
 description: 'Arquitectura Moderna a Barcelona, 1950-1975: els edificis del creixement de la ciutat entre el Moviment Modern i el desenvolupisme.'
 foto: /img/publicacions/50-75.jpg
+portada_paper: /img/publicacions/portada-paper/50-75.jpg
 ---
 
 ## Introducció

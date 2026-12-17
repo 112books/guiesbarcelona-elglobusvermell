@@ -14,6 +14,7 @@ fotos_paper:
     peu: ''
 description: 'La Marina del Port i del Prat Vermell: el passat industrial i la transformació urbana del sud de Barcelona.'
 foto: /img/publicacions/marina.jpg
+portada_paper: /img/publicacions/portada-paper/marina.jpg
 ---
 
 ## Evolució històrica

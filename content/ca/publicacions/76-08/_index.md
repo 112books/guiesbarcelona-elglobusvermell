@@ -5,6 +5,7 @@ title: De l'esperança a la crisi. 1975-2008
 edicio: '2026'
 description: "De l'esperança a la crisi. 1975-2008: l'arquitectura de la Barcelona de la democràcia. Plànol-guia en preparació."
 foto: /img/publicacions/76-08.jpg
+portada_paper: /img/publicacions/portada-paper/76-08.jpg
 ---
 
 ## Model Barcelona: èxit exportable o relat esgotat?

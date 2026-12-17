@@ -14,6 +14,7 @@ fotos_paper:
     peu: ''
 description: 'Biblioteques de Barcelona: de les biblioteques populars de la Mancomunitat als nous equipaments de lectura. Plànol-guia en preparació.'
 foto: /img/publicacions/biblioteques.jpg
+portada_paper: /img/publicacions/portada-paper/biblioteques.jpg
 ---
 
 ## Introducció

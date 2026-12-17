@@ -6,6 +6,7 @@ edicio: '2026'
 fotos_paper: []
 description: "Plànol-guia de l'arquitectura d'avantguarda a Barcelona (1928-1939): el GATCPAC i el racionalisme, amb els edificis més representatius del període."
 foto: /img/publicacions/gatcpac.jpg
+portada_paper: /img/publicacions/portada-paper/gatcpac.jpg
 ---
 
 La Generalitat de Catalunya de la primera meitat dels anys trenta és un govern compromès amb les necessitats socials. En aquell moment, les ciutats com Barcelona presenten, en les zones més humils, greus problemes d'higiene i salubritat, i el Govern de la República creu necessari i urgent fer èmfasi en les polítiques socials i de millora urbana. Encarrega diversos projectes al GATCPAC, el grup d'arquitectes que introdueix els criteris de l'arquitectura moderna al país, i es mostra obert a propostes innovadores per fer de les ciutats i els habitatges llocs on viure amb dignitat, pensant sobretot en la classe treballadora.
