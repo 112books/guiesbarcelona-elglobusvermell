@@ -14,7 +14,6 @@ temes_transversals:
 adreca: La Rambla, 89
 any: '1914'
 arquitectes:
-  - Clotet, Paricio & Associats
   - Lluís Clotet i Ballús
   - Òscar Tusquets Blanca
   - Carme Pinós i Desplat
@@ -36,7 +35,6 @@ intervencions:
     descripcio: Arc d'entrada de la Rambla i coberta metàl·lica
   - tipus: Reforma
     autors:
-      - Clotet, Paricio & Associats
       - Lluís Clotet i Ballús
       - Òscar Tusquets Blanca
     any: '2001'
