@@ -1,20 +1,37 @@
 ---
-aliases: ["/1975-2008/habitatges-diagonal-mar-illa-de-la-llum/"]
+aliases:
+  - /1975-2008/habitatges-diagonal-mar-illa-de-la-llum/
+title: Habitatges Diagonal Mar / Illa de la Llum
+draft: false
+foto: /img/elements/habitatges-diagonal-mar-illa-de-la-llum.jpg
+foto_autoria: El Globus Vermell
+foto_peu: ''
+fotos_addicionals: []
+publicacions:
+  - 76-08
+temes_transversals: []
 adreca: Selva de Mar, 2
 any: '2005'
 arquitectes:
-- Clotet-Paricio
-draft: false
+  - Clotet-Paricio
+  - Clotet, Paricio & Associats
+  - Lluís Clotet i Ballús
+  - Ignacio Paricio i Ansuategui
+tipologia: ''
+proteccio: ''
+superficie: null
 intervencions:
-- any: '2005'
-  autors:
-    - 'Clotet-Paricio'
-  descripcio: ''
-  tipus: Projecte
+  - tipus: Projecte
+    autors:
+      - Clotet, Paricio & Associats
+      - Lluís Clotet i Ballús
+      - Ignacio Paricio i Ansuategui
+    any: '2005'
+    descripcio: ''
+premis: []
+web: ''
 lat: 41.4050966
 long: 2.215183
-publicacions:
-- 76-08
-title: Habitatges Diagonal Mar / Illa de la Llum
-foto: /img/elements/habitatges-diagonal-mar-illa-de-la-llum.jpg
+descripcio: ''
+descripcio_nomenclator: ''
 ---
