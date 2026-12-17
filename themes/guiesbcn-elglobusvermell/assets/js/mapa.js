@@ -1558,13 +1558,27 @@
     aside.className = 'pub2c-lateral';
     aside.setAttribute('aria-label', 'Índex del plànol-guia');
     var portada = art.getAttribute('data-portada');
+    var img = null;
     if (portada) {
-      var img = document.createElement('img');
+      img = document.createElement('img');
       img.src = portada; img.alt = 'Portada del plànol-guia en paper';
       img.className = 'pub2c-portada';
       aside.appendChild(img);
     }
     var nav = document.createElement('nav');
+    // Títol del plànol-guia a dalt de l'índex (Xavi, 17/12/2026): així es té
+    // present mentre es navega. Va dins del nav perquè acompanya l'índex
+    // quan aquest queda enganxat en fer scroll (position: sticky).
+    // És un <p> i no un <h2> perquè el títol de la pàgina ja és l'<h1> del
+    // capçal i no volem duplicar encapçalaments.
+    var titol = null;
+    var capcal = principal.querySelector('.publicacio-cap h1');
+    if (capcal && capcal.textContent.trim()) {
+      titol = document.createElement('p');
+      titol.className = 'pub2c-titol';
+      titol.textContent = capcal.textContent.trim();
+      nav.appendChild(titol);
+    }
     var ul = document.createElement('ol');
     ul.className = 'pub2c-index';
     var mapaSec = principal.querySelector('.publicacio-edificis');
@@ -1579,6 +1593,19 @@
     });
     nav.appendChild(ul);
     aside.appendChild(nav);
+
+    // El títol només surt quan la portada ja ha sortit de la pantalla (Joan,
+    // 17/12/2026): mentre es veu la portada, el títol ja és a la columna de la
+    // dreta i no cal repetir-lo. Si no hi ha portada, es mostra sempre.
+    if (titol) {
+      if (img && 'IntersectionObserver' in window) {
+        new IntersectionObserver(function (entrades) {
+          aside.classList.toggle('pub2c-titol-visible', !entrades[0].isIntersecting);
+        }, { threshold: 0 }).observe(img);
+      } else {
+        aside.classList.add('pub2c-titol-visible');
+      }
+    }
 
     art.classList.add('pub2c');
     art.appendChild(aside);

@@ -2940,6 +2940,13 @@ html.fotos-bn .fitxa-carrusel-slide img { filter: grayscale(1); }
 .pub2c-lateral { align-self: stretch; min-width: 0; }
 .pub2c-lateral nav { position: sticky; top: 6rem; max-height: calc(100vh - 6rem); overflow-y: auto; }
 .pub2c-portada { display: block; width: 100%; height: auto; margin-bottom: 1.25rem; box-shadow: 0 1px 4px rgba(0,0,0,.15); }
+/* Títol del plànol-guia a dalt de l'índex (Xavi, 17/12/2026; retoc de Joan).
+   Viatja amb el nav enganxat i només es mostra quan la portada ja no és a la
+   vista (la classe la posa mapa.js amb un IntersectionObserver): mentre es veu
+   la portada, el títol ja és a la columna de la dreta i no cal repetir-lo.
+   Es diferencia de l'índex només pel pes i la mida, dins el to del web. */
+.pub2c-titol { display: none; margin: 0 0 0.75rem; font-size: 1rem; font-weight: 700; line-height: 1.25; }
+.pub2c-titol-visible .pub2c-titol { display: block; }
 .pub2c-index { list-style: none; margin: 0; padding: 0; }
 .pub2c-index a { display: block; padding: 0.3rem 0; font-size: 0.85rem; line-height: 1.35; text-decoration: none; color: inherit; }
 .pub2c-index a:hover, .pub2c-index a:focus-visible { text-decoration: underline; }
