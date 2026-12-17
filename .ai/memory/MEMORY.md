@@ -11,6 +11,7 @@
 - [Sense emojis](feedback_no_emojis.md) — L'usuari no vol emojis en cap context, mai.
 - [To missatges Xavi](feedback_to_xavi.md) — Tracte proper, salutació sempre, acabar amb "Seguim!"
 - [Commits i deploys](feedback_commits.md) — Commits individuals per tasca, deploys agrupats per tasques similars
+- [Retalls «en paper» pendents](project_retalls_en_paper_pendents.md) — 11 portades `_en-paper` rebudes de Xavi (15/12) no aplicades; espera OK del mail del 17/12 per executar `aplica-plans-nous.py --origen ~/Downloads/'Plànols APP'`
 
 ## INICI DE SESSIÓ — llegeix sempre primer
 
