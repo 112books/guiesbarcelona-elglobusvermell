@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Fer un canvi al web — Guies Barcelona</title>
+  <style>
+    :root {
+      --bg:      #f5f4f0;
+      --ink:     #111110;
+      --ink2:    #444440;
+      --ink3:    #6b6b66;
+      --border:  #ddddd8;
+      --surface: #eeede9;
+      --red:     #c81e1e;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 0.92rem;
+      line-height: 1.65;
+    }
+
+    /* ── Capçalera ─────────────────────────────────────────────── */
+    .g-header {
+      text-align: center;
+      padding: 2.5rem 1rem 1.75rem;
+      border-bottom: 1px solid var(--border);
+      background: #fff;
+    }
+    .g-header a { display: inline-block; }
+    .g-header img { height: 3.5rem; width: auto; }
+    .g-header h1 {
+      margin-top: 0.85rem;
+      font-size: 0.75rem;
+      font-weight: 400;
+      color: var(--ink3);
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    /* ── Layout ────────────────────────────────────────────────── */
+    .g-wrap { max-width: 820px; margin: 0 auto; padding: 2.5rem 1.5rem 4rem; }
+
+    /* ── Índex ─────────────────────────────────────────────────── */
+    .g-toc {
+      background: #fff;
+      border: 1px solid var(--border);
+      padding: 1.5rem 2rem;
+      margin-bottom: 2.5rem;
+    }
+    .g-toc-title {
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink3);
+      margin-bottom: 0.75rem;
+    }
+    .g-toc ol { padding-left: 1.25rem; display: flex; flex-direction: column; gap: 0.3rem; }
+    .g-toc a { color: var(--red); text-decoration: none; }
+    .g-toc a:hover { text-decoration: underline; }
+
+    /* ── Seccions ──────────────────────────────────────────────── */
+    .g-section { margin-bottom: 3rem; }
+    .g-section h2 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      border-bottom: 2px solid var(--red);
+      padding-bottom: 0.4rem;
+      margin-bottom: 1.25rem;
+      color: var(--ink);
+    }
+    .g-section h3 {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--ink2);
+      margin: 1.25rem 0 0.5rem;
+    }
+    .g-section p { margin-bottom: 0.75rem; color: var(--ink2); }
+    .g-section ul, .g-section ol { padding-left: 1.4rem; margin-bottom: 0.75rem; color: var(--ink2); }
+    .g-section li { margin-bottom: 0.3rem; }
+
+    /* ── Passos ────────────────────────────────────────────────── */
+    .g-steps { list-style: none; padding: 0; counter-reset: step; }
+    .g-steps > li {
+      counter-increment: step;
+      display: flex;
+      gap: 1rem;
+      margin-bottom: 0.75rem;
+      align-items: flex-start;
+      color: var(--ink2);
+    }
+    .g-steps > li::before {
+      content: counter(step);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      width: 1.6rem;
+      height: 1.6rem;
+      background: var(--red);
+      color: #fff;
+      font-size: 0.75rem;
+      font-weight: 700;
+    }
+
+    /* ── Avís ──────────────────────────────────────────────────── */
+    .g-note {
+      background: var(--surface);
+      border-left: 3px solid var(--ink3);
+      padding: 0.75rem 1rem;
+      margin: 1rem 0;
+      font-size: 0.84rem;
+      color: var(--ink2);
+    }
+    .g-warn {
+      background: #fde8e8;
+      border-left: 3px solid var(--red);
+      padding: 0.75rem 1rem;
+      margin: 1rem 0;
+      font-size: 0.84rem;
+      color: var(--ink2);
+    }
+    .g-strong { font-weight: 600; color: var(--ink); }
+
+    /* ── Taules ────────────────────────────────────────────────── */
+    .g-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+      margin: 1rem 0;
+      background: #fff;
+    }
+    .g-table th {
+      background: var(--surface);
+      text-align: left;
+      padding: 0.55rem 0.75rem;
+      font-weight: 600;
+      font-size: 0.78rem;
+      letter-spacing: 0.03em;
+      color: var(--ink);
+      border-bottom: 1px solid var(--border);
+    }
+    .g-table td {
+      padding: 0.55rem 0.75rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      color: var(--ink2);
+    }
+    .g-table tr:last-child td { border-bottom: none; }
+    .g-table td:first-child { color: var(--ink); font-weight: 500; }
+
+    /* ── Diagrama ──────────────────────────────────────────────── */
+    .flow {
+      background: #fff;
+      border: 1px solid var(--border);
+      padding: 1.25rem 1rem 0.75rem;
+      margin: 1.25rem 0 1.5rem;
+      overflow-x: auto;
+    }
+    .flow-svg { display: block; width: 100%; min-width: 720px; height: auto; }
+    .flow-k { font: 700 13px system-ui, sans-serif; fill: var(--ink3); }
+    .flow-k--r { fill: var(--red); }
+    .flow-t { font: 600 14px system-ui, sans-serif; fill: var(--ink); }
+    .flow-s { font: 400 11.5px system-ui, sans-serif; fill: var(--ink2); }
+    .flow-nota { font: 600 10.5px system-ui, sans-serif; fill: var(--red); letter-spacing: 0.02em; }
+    .flow-s--retorn { font-size: 10.5px; fill: var(--ink3); }
+
+    /* ── FAQ ───────────────────────────────────────────────────── */
+    .g-faq { border: 1px solid var(--border); background: #fff; margin-bottom: 0.6rem; }
+    .g-faq summary {
+      padding: 0.75rem 1rem;
+      font-weight: 600;
+      font-size: 0.88rem;
+      color: var(--ink);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .g-faq summary::-webkit-details-marker { display: none; }
+    .g-faq summary::before {
+      content: "+";
+      flex-shrink: 0;
+      width: 1.3rem;
+      height: 1.3rem;
+      border-radius: 50%;
+      background: var(--red);
+      color: #fff;
+      font-size: 0.85rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .g-faq[open] summary::before { content: "–"; }
+    .g-faq summary:hover { background: var(--surface); }
+    .g-faq-body { padding: 0 1rem 1rem 2.9rem; font-size: 0.86rem; color: var(--ink2); }
+    .g-faq-body p { margin-bottom: 0.5rem; }
+    .g-faq-body p:last-child { margin-bottom: 0; }
+
+    /* ── Codi ──────────────────────────────────────────────────── */
+    code {
+      background: var(--surface);
+      padding: 0.1rem 0.35rem;
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.82em;
+      color: var(--ink);
+    }
+
+    /* ── Peu ───────────────────────────────────────────────────── */
+    .g-footer {
+      border-top: 1px solid var(--border);
+      padding: 1.25rem 1rem;
+      text-align: center;
+      font-size: 0.72rem;
+      color: #bbb;
+    }
+    .g-footer a { color: #bbb; text-decoration: none; }
+    .g-footer a:hover { color: var(--red); }
+
+    @media (max-width: 560px) {
+      .g-wrap { padding: 1.5rem 1rem 3rem; }
+      .g-table { font-size: 0.78rem; }
+      .g-table td:first-child { white-space: normal; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="g-header">
+    <a href="../../" aria-label="Inici — Guies de Barcelona">
+      <img src="../../img/Arquitectura-i-urbanisme-de-barcelona.svg"
+           alt="Guies de Barcelona de El Globus Vermell">
+    </a>
+    <h1>Fer un canvi al web: de l'editor a producció</h1>
+  </header>
+
+  <main class="g-wrap">
+
+    <div class="g-warn">
+      <strong>Mentre el web visqui a les proves</strong>, no hi ha segon pas: desar ja ho
+      publica tot al web de proves. El botó «Publica a producció» arriba amb el traspàs
+      del web al servidor de producció.
+    </div>
+
+    <nav class="g-toc" aria-label="Índex">
+      <div class="g-toc-title">Continguts</div>
+      <ol>
+        <li><a href="#recorregut">El recorregut en un cop d'ull</a></li>
+        <li><a href="#passos">Fer un canvi, pas a pas</a></li>
+        <li><a href="#tipus">Què passa amb cada tipus de canvi</a></li>
+        <li><a href="#publicar">Publicar a producció</a></li>
+        <li><a href="#problemes">Si alguna cosa va malament</a></li>
+        <li><a href="#permisos">Permisos i accessos</a></li>
+        <li><a href="#faq">Preguntes freqüents</a></li>
+        <li><a href="#annex">Annex tècnic</a></li>
+      </ol>
+    </nav>
+
+    <section class="g-section" id="recorregut">
+      <h2>1. El recorregut en un cop d'ull</h2>
+
+      <div class="flow">
+<svg class="flow-svg" viewBox="0 0 960 250" role="img" aria-labelledby="flow-titol flow-desc">
+      <title id="flow-titol">El recorregut d'un canvi, de l'editor a producció</title>
+      <desc id="flow-desc">Cinc passos: escrius a l'editor, el canvi queda al repositori, apareix al web de proves en un parell de minuts, tu decideixes quan publiques, i llavors arriba al web públic.</desc>
+      <defs>
+        <marker id="fletxa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M 0 1 L 9 5 L 0 9 z" fill="#b9b9b3"></path>
+        </marker>
+      </defs>
+
+      <!-- 1 -->
+      <rect x="8" y="40" width="168" height="112" fill="#fff" stroke="#ddddd8"></rect>
+      <text x="24" y="68" class="flow-k">1</text>
+      <text x="44" y="68" class="flow-t">Escrius</text>
+      <text x="24" y="92" class="flow-s">/admin/cms</text>
+      <text x="24" y="112" class="flow-s">Desar = desar</text>
+      <text x="24" y="128" class="flow-s">un canvi</text>
+
+      <line x1="180" y1="96" x2="196" y2="96" stroke="#b9b9b3" stroke-width="1.5" marker-end="url(#fletxa)"></line>
+
+      <!-- 2 -->
+      <rect x="200" y="40" width="168" height="112" fill="#fff" stroke="#ddddd8"></rect>
+      <text x="216" y="68" class="flow-k">2</text>
+      <text x="236" y="68" class="flow-t">Repositori</text>
+      <text x="216" y="92" class="flow-s">GitHub · main</text>
+      <text x="216" y="112" class="flow-s">Tot hi queda</text>
+      <text x="216" y="128" class="flow-s">guardat</text>
+
+      <line x1="372" y1="96" x2="388" y2="96" stroke="#b9b9b3" stroke-width="1.5" marker-end="url(#fletxa)"></line>
+
+      <!-- 3 -->
+      <rect x="392" y="40" width="168" height="112" fill="#fff" stroke="#ddddd8"></rect>
+      <text x="408" y="68" class="flow-k">3</text>
+      <text x="428" y="68" class="flow-t">Proves</text>
+      <text x="408" y="92" class="flow-s">Staging</text>
+      <text x="408" y="112" class="flow-s">1-2 min</text>
+      <text x="408" y="128" class="flow-s">(automàtic)</text>
+
+      <line x1="564" y1="96" x2="580" y2="96" stroke="#b9b9b3" stroke-width="1.5" marker-end="url(#fletxa)"></line>
+
+      <!-- 4 -->
+      <rect x="584" y="40" width="168" height="112" fill="#fdf3f3" stroke="#c81e1e" stroke-width="1.5"></rect>
+      <text x="600" y="68" class="flow-k flow-k--r">4</text>
+      <text x="620" y="68" class="flow-t">Tu decideixes</text>
+      <text x="600" y="92" class="flow-s">Botó «Publica</text>
+      <text x="600" y="108" class="flow-s">a producció»</text>
+      <text x="600" y="128" class="flow-s">Quan vulguis</text>
+      <text x="668" y="176" class="flow-nota">l'únic pas que no és automàtic</text>
+
+      <line x1="756" y1="96" x2="772" y2="96" stroke="#b9b9b3" stroke-width="1.5" marker-end="url(#fletxa)"></line>
+
+      <!-- 5 -->
+      <rect x="776" y="40" width="176" height="112" fill="#fff" stroke="#ddddd8"></rect>
+      <text x="792" y="68" class="flow-k">5</text>
+      <text x="812" y="68" class="flow-t">Producció</text>
+      <text x="792" y="92" class="flow-s">El web públic</text>
+      <text x="792" y="112" class="flow-s">1-2 min</text>
+
+      <!-- Retorn: correcció -->
+      <path d="M 660 200 L 660 218 L 100 218 L 100 156" fill="none" stroke="#ddddd8" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#fletxa)"></path>
+      <text x="380" y="236" class="flow-s flow-s--retorn">si alguna cosa no et convenç, tornes a editar i el canvi torna a fer el mateix camí</text>
+    </svg>
+      </div>
+
+      <ol class="g-steps">
+        <li><span><span class="g-strong">Escrius</span> a l'editor (<code>/admin/cms</code>). Desar vol dir desar un canvi.</span></li>
+        <li><span><span class="g-strong">El canvi queda al repositori</span> (GitHub, branca <code>main</code>). El web no es perd mai: tot el que hi ha és aquí i es pot recuperar.</span></li>
+        <li><span><span class="g-strong">Al web de proves</span> apareix tot sol en 1-2 minuts.</span></li>
+        <li><span><span class="g-strong">Tu decideixes</span> si ja està bé: al panell <code>/admin</code> hi ha el botó <em>Publica a producció</em>. Fins que no el prems, el web públic no es mou.</span></li>
+        <li><span><span class="g-strong">Producció</span> (<code>guiesbarcelona.elglobusvermell.org</code>) es refresca amb el que hi havia desat en aquell moment, en 1-2 minuts.</span></li>
+      </ol>
+
+      <div class="g-note">
+        <span class="g-strong">La regla d'or: desar no és publicar.</span> Desar dona el canvi a
+        les proves; publicar el dona a la gent. Els dos passos els fas tu, sense haver
+        d'avisar ningú.
+      </div>
+    </section>
+
+    <section class="g-section" id="passos">
+      <h2>2. Fer un canvi, pas a pas</h2>
+      <ol class="g-steps">
+        <li>Entra a l'editor (<code>/admin/cms</code>).</li>
+        <li>Obre la fitxa o la pàgina que vols canviar.</li>
+        <li>Fes el canvi i clica <span class="g-strong">Save</span>.</li>
+        <li>Espera un parell de minuts i obre el web de proves: <code>112books.github.io/guiesbarcelona-elglobusvermell/</code>.</li>
+        <li>Mira què has canviat: la fitxa, com surt al mapa, a la llista, a la cerca.</li>
+        <li>Si et conveç, ves a <code>/admin</code> i clica <span class="g-strong">Publica a producció</span>.</li>
+        <li>Al cap d'un parell de minuts ja és al web públic. Si no el veus tot seguit, recarrega la pàgina (<code>Cmd+Maj+R</code> o <code>Ctrl+F5</code>).</li>
+      </ol>
+    </section>
+
+    <section class="g-section" id="tipus">
+      <h2>3. Què passa amb cada tipus de canvi</h2>
+      <table class="g-table">
+        <thead>
+          <tr><th>Canvi</th><th>Al web de proves</th><th>Al web públic</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Text, foto o coordenades d'una fitxa</td><td>1-2 min</td><td>quan prems «Publica a producció»</td></tr>
+          <tr><td>Fitxa nova</td><td>1-2 min</td><td>igual</td></tr>
+          <tr><td>Marcar una fitxa com a <strong>Esborrany</strong></td><td>desapareix del web</td><td>desapareix del web (també a producció, en el següent publicat)</td></tr>
+          <tr><td>Canvi de títol d'una fitxa o d'un arquitecte</td><td>1-2 min; el web reordena l'adreça i deixa una redirecció de l'antiga</td><td>igual que a proves</td></tr>
+          <tr><td>Foto nova</td><td>es redueix sola (màx. 1600 px i 400 KB) i es generen les mides petites</td><td>igual</td></tr>
+          <tr><td>Pàgina d'un plànol-guia</td><td>1-2 min</td><td>quan prems «Publica a producció»</td></tr>
+          <tr><td>Esborrar una fitxa</td><td colspan="2"><strong>no es fa mai des de l'editor</strong></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="g-section" id="publicar">
+      <h2>4. Publicar a producció</h2>
+      <ul>
+        <li><span class="g-strong">Qui:</span> qui tingui accés al panell <code>/admin</code>. No cal que ho faci LinuxBCN ni avisar-lo.</li>
+        <li><span class="g-strong">Quan:</span> quan vulguis. No hi ha hores ni finestres tancades.</li>
+        <li><span class="g-strong">Què hi va:</span> tot el que estigui desat en aquell moment, sigui teu o d'un company. Per això val la pena mirar el web de proves abans de prémer.</li>
+      </ul>
+      <h3>Què mirar abans de prémer</h3>
+      <ol class="g-steps">
+        <li>Que el canvi que volies es vegi bé al web de proves.</li>
+        <li>Que no hi hagi res a mitges: si alguna fitxa està en obres, marca-la com a <span class="g-strong">Esborrany</span> abans de publicar.</li>
+        <li>Que el control automàtic d'accessibilitat (a la pestanya <em>Actions</em> de GitHub, «Accessibilitat (pa11y-ci)») hagi sortit bé. Si surt en vermell, avisa'ns abans de publicar.</li>
+      </ol>
+    </section>
+
+    <section class="g-section" id="problemes">
+      <h2>5. Si alguna cosa va malament</h2>
+      <table class="g-table">
+        <thead><tr><th>Què passa</th><th>Què fas</th></tr></thead>
+        <tbody>
+          <tr><td>Has canviat una cosa i no era això</td><td>Torna a editar-la i desa. El canvi dolent queda corregit a les proves i, quan publiquis, a producció.</td></tr>
+          <tr><td>Has publicat alguna cosa que no tocava</td><td>Marca la fitxa com a <strong>Esborrany</strong> (desapareix del web) i avisa LinuxBCN: es pot tornar enrere del tot.</td></tr>
+          <tr><td>El canvi no es veu al cap de 5 minuts</td><td>Recarrega sense memòria cau. Si segueix igual, avisa LinuxBCN amb el nom de la fitxa.</td></tr>
+          <tr><td>L'editor no carrega o el token ha caducat</td><td>El token caduca al cap d'un any; se'n genera un de nou seguint la <a href="../guia/#acces">guia de l'editor</a>.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="g-section" id="permisos">
+      <h2>6. Permisos i accessos</h2>
+      <table class="g-table">
+        <thead><tr><th>Qui</th><th>Què pot fer</th></tr></thead>
+        <tbody>
+          <tr><td>Editors (equip d'El Globus Vermell)</td><td>Editar, desar, veure el web de proves i <strong>publicar a producció</strong>.</td></tr>
+          <tr><td>LinuxBCN</td><td>El mateix, més: el servidor, els automatismes, les còpies de seguretat i la tornada enrere.</td></tr>
+        </tbody>
+      </table>
+      <p>Per editar cal un compte de GitHub convidat al repositori i el token personal (PAT) que descriu la <a href="../guia/#acces">guia de l'editor</a>.</p>
+    </section>
+
+    <section class="g-section" id="faq">
+      <h2>7. Preguntes freqüents</h2>
+
+      <details class="g-faq">
+        <summary>He desat un canvi i no surt al web públic</summary>
+        <div class="g-faq-body"><p>És normal: el has desat a les proves. Ves a <code>/admin</code> i clica «Publica a producció».</p></div>
+      </details>
+
+      <details class="g-faq">
+        <summary>Quant tarda?</summary>
+        <div class="g-faq-body"><p>Al web de proves, 1-2 minuts. A producció, 1-2 minuts des que prems el botó.</p></div>
+      </details>
+
+      <details class="g-faq">
+        <summary>Puc publicar si tinc una fitxa a mitges?</summary>
+        <div class="g-faq-body"><p>Sí, però sortirà tal com la tinguis. Si no la vols publicar encara, marca-la com a <strong>Esborrany</strong> abans de prémer.</p></div>
+      </details>
+
+      <details class="g-faq">
+        <summary>I si un company està editant una altra fitxa?</summary>
+        <div class="g-faq-body"><p>No passa res: cada fitxa es desa pel seu compte i els canvis es sumen. L'últim que desa sobre la mateixa fitxa és el que val.</p></div>
+      </details>
+
+      <details class="g-faq">
+        <summary>Com s'esborra una fitxa?</summary>
+        <div class="g-faq-body"><p>No es fa mai: s'usa <strong>Esborrany</strong>, que la treu del web sense perdre'n les dades.</p></div>
+      </details>
+
+      <details class="g-faq">
+        <summary>Des que publico, ja no s'hi pot tocar?</summary>
+        <div class="g-faq-body"><p>Sí que s'hi pot tocar: cada canvi nou torna a fer el mateix camí (proves → publicar).</p></div>
+      </details>
+    </section>
+
+    <section class="g-section" id="annex">
+      <h2>8. Annex tècnic</h2>
+      <ul>
+        <li><span class="g-strong">Repositori:</span> <code>112books/guiesbarcelona-elglobusvermell</code>, branca <code>main</code>.</li>
+        <li><span class="g-strong">Editor:</span> Sveltia CMS (<code>/admin/cms</code>), que desa fent un <em>commit</em> a <code>main</code>.</li>
+        <li><span class="g-strong">A cada canvi desat</span> (push a <code>main</code>) s'executa sol:
+          <ul>
+            <li>el reordenament de fitxes i arquitectes quan canvia un títol (adreces, redireccions i fitxes; i un avís per correu);</li>
+            <li>l'ajust de les imatges (màx. 1600 px i 400 KB, i les mides petites de portada);</li>
+            <li>la construcció i publicació del web de proves (noindex);</li>
+            <li>el control d'accessibilitat i la verificació de números.</li>
+          </ul>
+        </li>
+        <li><span class="g-strong">Publicació a producció:</span> un automatisme que es dispara amb el botó «Publica a producció» del panell <code>/admin</code>: construeix el web amb la configuració de producció i el copia al servidor.</li>
+        <li><span class="g-strong">Tornada enrere:</span> es conserva l'última versió bona al servidor (dues carpetes i un enllaç simbòlic) i, si cal, es torna a publicar des d'un moment anterior. Els canvis també es poden desfer des del repositori.</li>
+      </ul>
+      <div class="g-note">
+        Pendent de muntar abans del traspàs: l'automatisme «Publica a producció» i el botó
+        al panell <code>/admin</code>. La resta ja funciona avui.
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="g-footer">
+    Guies de Barcelona · El Globus Vermell — eina desenvolupada per
+    <a href="https://linuxbcn.com" target="_blank" rel="noopener">LinuxBCN</a>
+    <br>
+    <a href="../">Tornar a l'administrador</a> · <a href="../guia/">Guia de l'editor</a>
+  </footer>
+
+</body>
+</html>
