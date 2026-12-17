@@ -10,7 +10,11 @@
      mitjana de 560 px (scripts/genera-portades-mitjanes.py), es fa servir aquesta. */}}
 {{ $portada := .Params.portada_paper | default .Params.foto }}
 {{ with $portada }}{{ $mitjana := replace . ".jpg" "-560.jpg" }}{{ if fileExists (printf "static%s" $mitjana) }}{{ $portada = $mitjana }}{{ end }}{{ end }}
-<article class="publicacio"{{ with $pub.color }} style="--pub-color: {{ . }}"{{ end }}{{ with $portada }} data-portada="{{ . | strings.TrimPrefix "/" | relURL }}"{{ end }}>
+{{/* data-planol-guia marca l'article com a plànol-guia: és l'única cosa que fa
+       engegar les dues columnes (.pub2c) des de mapa.js. Els temes transversals
+       i les fitxes d'arquitectes també fan servir article.publicacio, però no
+       duen aquesta marca i, per tant, no s'hi apliquen (Xavi, 17/12/2026). */}}
+<article class="publicacio" data-planol-guia{{ with $pub.color }} style="--pub-color: {{ . }}"{{ end }}{{ with $portada }} data-portada="{{ . | strings.TrimPrefix "/" | relURL }}"{{ end }}>
 
   <header class="publicacio-cap">
     <h1>{{ .Title }}</h1>

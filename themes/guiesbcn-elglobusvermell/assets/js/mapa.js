@@ -1529,12 +1529,16 @@
   }
 
   // ── Plànol «en paper» en dues columnes (Xavi, 15/12/2026: opció A) ─────
+  // Només als plànols-guia: la marca data-planol-guia la posa únicament la
+  // plantilla publicacions/term.html. Els temes transversals i les fitxes
+  // d'arquitectes també són article.publicacio, però no l'han de portar
+  // (Xavi, 17/12/2026: «allà no s'havia d'aplicar»).
   // A l'esquerra la portada i l'índex de temes (els <h2> del text); a la
   // dreta el mapa i tots els textos desplegats. Índex estret (1:3), sense
   // barra de desplaçament, sense línies entre temes i amb lletra més petita
   // (retocs de Xavi, 19/11). Abans era una prova amb ?columnes=1|2.
   (function duesColumnes() {
-    var art = document.querySelector('article.publicacio');
+    var art = document.querySelector('article.publicacio[data-planol-guia]');
     if (!art) return;
 
     var grups = art.querySelectorAll('.publicacio-descripcio > .llistat-grup');
