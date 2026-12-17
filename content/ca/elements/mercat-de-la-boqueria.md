@@ -1,30 +1,58 @@
 ---
-aliases: ["/mercats/boqueria/"]
-adreca: La Rambla, 89
-districte: "Ciutat Vella"
-zona: "Ciutat Vella"
-ordre: 1
+aliases:
+  - /mercats/boqueria/
+title: Mercat de la Boqueria
 draft: false
 foto: /img/elements/mercat-de-la-boqueria.jpg
-fotos_addicionals:
-- url: /img/elements/casa-del-rellotge.webp
-  autoria: El Globus Vermell
-  peu: ''
-- url: /img/elements/far-de-montjuic.webp
-  autoria: El Globus Vermell
-  peu: ''
+foto_autoria: El Globus Vermell
+foto_peu: ''
+fotos_addicionals: []
+publicacions:
+  - mercats
+temes_transversals:
+  - dones-arquitectes
+adreca: La Rambla, 89
+any: '1914'
+arquitectes:
+  - Clotet, Paricio & Associats
+  - Lluís Clotet i Ballús
+  - Òscar Tusquets Blanca
+  - Carme Pinós i Desplat
+  - Antoni Falguera i Sivilla
+  - Josep Mas i Vila
+tipologia: ''
+proteccio: ''
+superficie: null
 intervencions:
-- any: '2001'
-  autors:
-    - 'Lluís Clotet i Ignacio Paricio'
-  descripcio: 'Projecte original: Josep Mas i Vilà / Antoni de Falguera. 1840 / 1914
-    Façana posterior: Carme Pinós. 2015'
-  tipus: Remodelació
+  - tipus: Projecte
+    autors:
+      - Josep Mas i Vila
+    any: '1840'
+    descripcio: Plaça porxada
+  - tipus: Projecte
+    autors:
+      - Antoni Falguera i Sivilla
+    any: '1914'
+    descripcio: Arc d'entrada de la Rambla i coberta metàl·lica
+  - tipus: Reforma
+    autors:
+      - Clotet, Paricio & Associats
+      - Lluís Clotet i Ballús
+      - Òscar Tusquets Blanca
+    any: '2001'
+    descripcio: ''
+  - tipus: Ampliació
+    autors:
+      - Carme Pinós i Desplat
+    any: '2015'
+    descripcio: Façana posterior i plaça de la Gardunya
+premis: []
+web: ''
 lat: 41.38168
 long: 2.17159
-publicacions:
-- mercats
-temes_transversals:
-- dones-arquitectes
-title: Mercat de la Boqueria
+descripcio: ''
+descripcio_nomenclator: ''
+districte: Ciutat Vella
+ordre: 1
+zona: Ciutat Vella
 ---
