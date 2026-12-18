@@ -37,8 +37,10 @@ Després de la Guerra Civil, el debat i la investigació sobre l'arquitectura va
 
 ## Josep Lluís Sert i López
 
-[Josep Lluís Sert i López
-](/arquitectes/josep-lluís-sert/)(Barcelona, 1902 – Barcelona, 1983)
+[Josep Lluís Sert i López](/arquitectes/josep-lluís-sert/)
+
+(Barcelona, 1902 – Barcelona, 1983)
+
 Arquitecte
 
 Fill d'una família de l'alta burgesia catalana relacionada amb el món de l'art (el pintor Josep Maria Sert és oncle seu) i els ambients intel·lectuals, al llarg de la seva vida seguirà cultivant aquestes relacions i, entre molts d'altres, Joan Miró, Alexander Calder i Pablo Picasso seran grans amics seus.
@@ -104,7 +106,9 @@ Fill d'una família de l'alta burgesia catalana relacionada amb el món de l'art
 ### Josep Torres i Clavé
 
 [Josep Torres i Clavé](/arquitectes/josep-torres-clavé/)
+
 _(Barcelona, 1906 – Els Omellons, Lleida, 1939)_
+
 _Arquitecte_
 
 Neix en el si d’una família benestant, fundadora del Foment d’Obres i Construccions. Des de jove mostra un gran domini del dibuix i la pintura.
@@ -126,7 +130,9 @@ Neix en el si d’una família benestant, fundadora del Foment d’Obres i Const
 ### Joan Baptista Subirana
 
 [Joan Baptista Subirana](/arquitectes/joan-baptista-subirana/)
+
 _(Rosario de Santa Fe, Argentina, 1904 – Barcelona, 1978)_
+
 _Arquitecte_
 
 És un dels pocs membres del GATCPAC d’origen humil.
@@ -150,7 +156,9 @@ _Arquitecte_
 ### Luis Lacasa Navarro
 
 [Luis Lacasa Navarro](/arquitectes/luis-lacasa/)
+
 _(Ribadesella, Astúries, 1899 – Moscou, Rússia, 1966)_
+
 _Arquitecte_
 
 Tot i no ser membre del GATCPAC, contribueix en la introducció del moviment racionalista a Espanya i se’l considera membre de l'anomenada Generació del 25.
@@ -170,7 +178,9 @@ Tot i no ser membre del GATCPAC, contribueix en la introducció del moviment rac
 ### Sixte Illescas i Mirosa
 
 [Sixte Illescas i Mirosa](/arquitectes/sixte-illescas/)
+
 _(Barcelona, 1903 – 1986)_
+
 _Arquitecte_
 
 **1922-1928** A la universitat coneix Josep Lluís Sert, Josep Torres Clavé i altres futurs membres del GATCPAC. Treballa amb Josep Goday i Jaume Torres Grau, arquitectes noucentistes. En acabar la universitat crea despatx amb Josep Lluís Sert
@@ -188,7 +198,9 @@ Després de la Guerra Civil, la seva activitat professional minva dràsticament.
 ### Germà Rodríguez Arias
 
 [Germà Rodríguez Arias](/arquitectes/germà-rodríguez-arias/)
+
 _(Barcelona, 1902 – 1987)_
+
 _Arquitecte_
 
 **1929** Intervé en la fundació del GATCPAC. Viatja a Eivissa, es fixa en l’arquitectura rural i introdueix l’interès per l’arquitectura tradicional en els criteris del GATCPAC
@@ -208,7 +220,9 @@ Passa els últims anys a Barcelona.
 ### Ricard de Churruca
 
 [Ricard de Churruca](/arquitectes/ricard-de-churruca/)
+
 (Manila, Filipines, 1900 – Barcelona, 1963)
+
 Arquitecte
 
 Projecta el Gran Hotel Atlántico de Cadis.
@@ -228,7 +242,9 @@ Després de la Guerra Civil es dedica a activitats empresarials.
 ### Raimon Duran i Reynals
 
 [Raimon Duran i Reynals](/arquitectes/raimon-duran-i-reynals/)
+
 (Barcelona, 1895 – 1966)
+
 Arquitecte
 
 Les seves primeres obres com arquitecte són d’estil noucentista.
@@ -244,7 +260,9 @@ Després de la Guerra Civil torna a fer arquitectura d’influència renaixentis
 ### Ricar Ribas i Seva
 
 [Ricard Ribas i Seva](/arquitectes/ricard-ribas/)
+
 (Barcelona, 1907 – 2000)
+
 Arquitecte
 
 **1933** S’afilia al GATCPAC. Amb Francesc Perales, dissenya un prototip de parada de flors per a la Rambla
@@ -264,7 +282,9 @@ Quan s’apropa la Guerra Civil, les definicions polítiques s’accentuen i es 
 ### Antoni Bonet i Castellana
 
 [Antoni Bonet Castellana](/arquitectes/antoni-bonet-castellana/)
+
 (Barcelona, 1913 – 1989)
+
 Arquitecte
 
 De molt jove ja col·labora en projectes com el Pla Macià i la Ciutat de Repòs i de Vacances de Castelldefels.
