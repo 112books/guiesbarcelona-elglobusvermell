@@ -56,7 +56,9 @@ HEADERS = {"Authorization": f"Bearer {GC_TOKEN}"}
 now   = datetime.now(timezone.utc)
 end   = now.strftime("%Y-%m-%d")
 start = (now - timedelta(days=DAYS)).strftime("%Y-%m-%d")
-PARAMS = {"start": start, "end": end, "limit": 200}
+# /stats/total NO accepta limit: es la font del total i de la serie diaria.
+# /stats/hits mai no retorna mes de 100 pagines.
+PARAMS = {"start": start, "end": end}
 
 LANGS = {"ca", "es", "en", "fr", "de", "it", "pt"}
 
@@ -107,7 +109,7 @@ def safe_fetch(endpoint: str) -> list:
 
 # ── Hits per pàgina ───────────────────────────────────────────────────────────
 try:
-    hits_raw = _gc_get("/stats/hits", {**PARAMS, "limit": 200}).get("hits", [])
+    hits_raw = _gc_get("/stats/hits", {**PARAMS, "limit": 100}).get("hits", [])
 except Exception as exc:
     preserve_existing(f"hits fetch fallat: {exc}")
     hits_raw = []
@@ -154,6 +156,27 @@ if total == 0:
     preserve_existing("l'API ha retornat 0 visites")
 
 hits_by_day = [{"date": k, "count": v} for k, v in sorted(hits_by_day_map.items())]
+
+# Total i serie diaria reals de /stats/total: /stats/hits nomes retorna les 100
+# pagines mes visitades i la seva suma queda curta.
+try:
+    total_raw = _gc_get("/stats/total", PARAMS)
+except Exception as exc:
+    print(f"WARN: /stats/total fallat: {exc}", file=sys.stderr)
+    total_raw = {}
+if total_raw.get("total"):
+    total = int(total_raw["total"])
+_tdays = {}
+for _s in (total_raw.get("stats") or []):
+    _d = str(_s.get("day") or "")[:10]
+    if len(_d) == 10:
+        _tdays[_d] = int(_s.get("daily") or 0)
+if _tdays:
+    _first = next((d for d, c in sorted(_tdays.items()) if c > 0), None)
+    hits_by_day = [
+        {"date": d, "count": c} for d, c in sorted(_tdays.items())
+        if _first is None or d >= _first
+    ]
 hits_top    = sorted(
     [{"path": k, "count": v} for k, v in hits_pages.items()],
     key=lambda x: x["count"], reverse=True
