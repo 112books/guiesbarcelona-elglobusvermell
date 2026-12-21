@@ -12,6 +12,10 @@
   {{/* ── Formulari de contacte general ── */}}
   <section class="contacte-seccio" aria-labelledby="form-contacte-titol">
     <h2 id="form-contacte-titol">Formulari de contacte</h2>
+
+    {{/* Avís de resultat: el posa envia.php a la query (?enviat=1 / ?error=...) */}}
+    <p class="form-avis" id="form-avis" role="status" tabindex="-1" hidden></p>
+
     <form
       id="form-contacte"
       class="contacte-form"
@@ -184,6 +188,31 @@
     { id: 'c-missatge',errorId: 'c-missatge-error' },
     { id: 'c-rgpd',    errorId: 'c-rgpd-error'    },
   ]);
+
+  /* Avís de resultat després de l'enviament: envia.php redirigeix cap aquí
+     amb ?enviat=1 o ?error=validacio / ?error=enviament */
+  (function () {
+    const avis = document.getElementById('form-avis');
+    if (!avis) return;
+    const params = new URLSearchParams(window.location.search);
+    let text = '';
+    let tipus = '';
+    if (params.get('enviat') === '1') {
+      text = 'Gràcies! Hem rebut el missatge i us respondrem al més aviat possible.';
+      tipus = 'ok';
+    } else if (params.get('error') === 'validacio') {
+      text = 'Falta alguna dada o no és vàlida. Reviseu el formulari i torneu-lo a enviar.';
+      tipus = 'error';
+    } else if (params.get('error')) {
+      text = "No s'ha pogut enviar el missatge. Torneu-ho a provar d'aquí una estona o escriviu-nos a info@elglobusvermell.org.";
+      tipus = 'error';
+    }
+    if (!text) return;
+    avis.textContent = text;
+    avis.dataset.tipus = tipus;
+    avis.hidden = false;
+    avis.focus();
+  }());
 }());
 </script>
 {{ end }}

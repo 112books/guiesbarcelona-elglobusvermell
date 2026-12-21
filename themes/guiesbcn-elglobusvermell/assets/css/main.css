@@ -2234,6 +2234,28 @@ html.tema-c #mapa-filtres .mapa-filtres { flex-direction: column; }
   color: var(--color-muted);
 }
 
+/* Avís de resultat de l'enviament del formulari (el posa envia.php a la query) */
+.form-avis {
+  margin: 0 0 var(--space-md);
+  padding: 0.75rem 1rem;
+  border-left: 4px solid var(--color-muted);
+  background: color-mix(in srgb, var(--color-muted) 8%, transparent);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+.form-avis[data-tipus="ok"] {
+  border-left-color: #1d6b3a;
+  background: #f1f7f2;
+}
+
+.form-avis[data-tipus="error"] {
+  border-left-color: var(--color-accent);
+  background: color-mix(in srgb, var(--color-accent) 8%, transparent);
+}
+
+.form-avis:focus { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+
 /* ── Estadístiques (GoatCounter dashboard) ──────────────────────────────── */
 .stats-dashboard {
   max-width: 72rem;
