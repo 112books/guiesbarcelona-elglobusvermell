@@ -3429,7 +3429,7 @@
       "estat": "fet",
       "titol": "El formulari de contacte ja té un envia.php propi (no el del WordPress)",
       "context": "El formulari enviava a contacte/envia.php, un fitxer que venia del WordPress antic i que no s'havia auditat mai: no era al repo i, per tant, no se sabia si validava les dades al servidor.",
-      "resultat": "Fet (21/12): escrit static/contacte/envia.php amb validació al servidor (nom, correu, missatge i casella de privacitat), trampa per a robots, límits de longitud i neteja de salts de línia per evitar la injecció de capçaleres. La pàgina de contacte ara també mostra un avís accessible quan el missatge s'ha enviat o quan alguna cosa ha fallat. Pendent de passar-lo per l'intèrpret de PHP i de provar un enviament de debò al servidor: no s'ha pogut fer en local perquè el PHP d'aquesta màquina no arrenca. Tot apuntat a .ai/PLA-MIGRACIO-SERVIDOR.md.",
+      "resultat": "Fet (21/12): escrit servidor/contacte/envia.php (fora de static/, perque no es publiqui com a text a GitHub Pages) amb validació al servidor (nom, correu, missatge i casella de privacitat), trampa per a robots, límits de longitud i neteja de salts de línia per evitar la injecció de capçaleres. La pàgina de contacte ara també mostra un avís accessible quan el missatge s'ha enviat o quan alguna cosa ha fallat. Pendent de passar-lo per l'intèrpret de PHP i de provar un enviament de debò al servidor: no s'ha pogut fer en local perquè el PHP d'aquesta màquina no arrenca. Tot apuntat a .ai/PLA-MIGRACIO-SERVIDOR.md.",
       "enllacos": [
         {
           "label": "Pàgina de contacte (staging)",

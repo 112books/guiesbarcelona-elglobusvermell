@@ -18,7 +18,10 @@
 | Domini | `guiesbarcelona.elglobusvermell.org` → `195.201.2.76` (Hetzner) → **WordPress antic** encara en producció |
 | Servidor | VPS Hetzner (CPX11 + volum 40 GB + backup), Debian amb YunoHost, gestionat per Virtubio.net (Jorge) |
 | Build de producció | `hugo --minify --environment production` → **1320 pàgines, 901 aliases, 989 URLs al sitemap**, sense errors |
-| Formulari de contacte | `static/contacte/envia.php` **nou** (substitueix el del WordPress, que no s'havia auditat mai) |
+| Formulari de contacte | `servidor/contacte/envia.php` **nou** (substitueix el del WordPress, que no s'havia auditat mai) |
+
+> El fitxer viu a `servidor/contacte/envia.php`, **fora de `static/`**, perque Hugo no el publiqui: a GitHub Pages es serviria com a text i el seu codi es cosa del servidor. El dia del desplegament cal copiar-lo a `<document root>/contacte/envia.php`, que es exactament on apunta l'action del formulari.
+
 | Credencials del servidor | 🔴 **pendents de Jorge** (host, usuari, ruta del document root i clau pública instal·lada) |
 
 ---
@@ -76,7 +79,7 @@
 
 1. **Jorge:** credencials (punt 1 i 2 dels bloquejadors). Amb això es desbloqueja tot.
 2. **LinuxBCN:** provar l'accés SSH i confirmar la ruta del document root.
-3. **LinuxBCN:** `php -l static/contacte/envia.php` i prova d'enviament real al servidor.
+3. **LinuxBCN:** `php -l servidor/contacte/envia.php` i prova d'enviament real al servidor.
 4. **LinuxBCN:** `hugo --minify --environment production` i pujar-ho a un directori de proves (o al document root, si el DNS encara apunta al WordPress el web no es veu, però no s'ha de trepitjar el WordPress: cal una ruta o un subdomini de proves).
 5. **Comprovacions en aquell entorn:** portada, mapa amb filtres i col·leccions, una fitxa, un plànol, una pàgina de tema, el 404, el formulari (que el correu arribi), `robots.txt`, `sitemap.xml` i canonicals.
 6. **Joan:** OK explícit. Només llavors es fa el tall (canviar el workflow a `production` i, si és escenari A, el DNS).
@@ -109,7 +112,7 @@
 |---|---|
 | `.github/workflows/deploy-prod.yml` | Build (`staging` → `production`) i destinació del desplegament |
 | `config/production/hugo.toml` | `baseURL` de producció (ja correcte) |
-| `static/contacte/envia.php` | Nou gestor del formulari de contacte |
+| `servidor/contacte/envia.php` | Nou gestor del formulari de contacte |
 | `themes/guiesbcn-elglobusvermell/layouts/contacte/list.html` | Formulari i avís de resultat |
 | `themes/guiesbcn-elglobusvermell/assets/css/main.css` | Estils de l'avís (`.form-avis`) |
 | `layouts/robots.txt` | `robots.txt` per entorn |

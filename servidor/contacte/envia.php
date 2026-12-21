@@ -10,11 +10,17 @@
  * Si el servidor no pot enviar correu, caldrà passar a SMTP autenticat (PHPMailer o
  * semblant) o a un servei extern.
  *
+ * On va: aquest fitxer NO és dins de static/ a posta, perquè Hugo no el publiqui
+ * (a GitHub Pages es serviria com a text). El dia del desplegament cal copiar-lo a
+ * <document root>/contacte/envia.php, que és on apunta l'action del formulari.
+ *
  * ATENCIÓ: aquest fitxer encara NO s'ha pogut passar per l'intèrpret (a la màquina
  * de Joan el PHP local està trencat). Abans de fer-lo servir a producció cal
  *   1) php -l envia.php
  *   2) provar-lo amb un POST de debò i comprovar que el correu arriba
  *   3) comprovar que el servidor té mail() operatiu (o canviar-ho a SMTP)
+ *   4) comprovar que /contacte/ (la redirecció) és al mateix servidor: si el web és a
+ *      GitHub Pages, cal fer l'action absolut cap al servidor
  *
  * Respostes: sempre una redirecció 303 cap a /contacte/ amb un paràmetre a la query,
  * que el formulari converteix en un avís accessible:

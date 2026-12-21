@@ -2,7 +2,7 @@
 
 **Objectiu:** documentar com es faria el desplegament al servidor de producció actual, quines credencials tenim i quines falten, i si el servidor és tècnicament viable. No s'implementa res en aquest informe.
 
-> **Nota (21/12/2026):** l'estat actualitzat és a **`.ai/PLA-MIGRACIO-SERVIDOR.md`**. Novetats respecte d'aquest informe: el `envia.php` ja s'ha escrit (`static/contacte/envia.php`, pendent de passar per `php -l` i de prova real d'enviament), el servidor ja està identificat (VPS Hetzner, Debian + YunoHost, gestionat per Virtubio.net) i el blocatge continua sent el mateix: host, usuari, ruta i clau SSH instal·lada.
+> **Nota (21/12/2026):** l'estat actualitzat és a **`.ai/PLA-MIGRACIO-SERVIDOR.md`**. Novetats respecte d'aquest informe: el `envia.php` ja s'ha escrit (`servidor/contacte/envia.php`, pendent de passar per `php -l` i de prova real d'enviament), el servidor ja està identificat (VPS Hetzner, Debian + YunoHost, gestionat per Virtubio.net) i el blocatge continua sent el mateix: host, usuari, ruta i clau SSH instal·lada.
 
 ---
 
