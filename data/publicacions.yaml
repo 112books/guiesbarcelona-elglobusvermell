@@ -9,7 +9,7 @@
 - slug: gatcpac
   titol: "Arquitectura d'avantguarda. 1928-1939"
   edicio: 2016
-  color: "#eca647" # color extret de la portada (amber/gualda)
+  color: "#adc0c5" # paleta oficial Xavi 2026-12-21
   agrupacions_tematiques: [Etapes]
   camps:
     nom: Sí
@@ -37,7 +37,7 @@
 - slug: interiors-illa
   titol: "Jardins interiors d'illa de l'Eixample. Barcelona"
   edicio: 2018
-  color: "#8fca6a" # color oficial del web actual (categoria eixample-jardins-interiors)
+  color: "#76b82a" # paleta oficial Xavi 2026-12-21
   agrupacions_tematiques: [Usos, Barris]
   camps:
     nom: Sí
@@ -65,7 +65,7 @@
 - slug: poblenou
   titol: "El patrimoni industrial del Poblenou, Barcelona"
   edicio: 2019
-  color: "#dd4b1a" # color oficial del web actual (categoria poblenou-industrial)
+  color: "#5e6f81" # paleta oficial Xavi 2026-12-21
   agrupacions_tematiques: [Usos, Barris]
   camps:
     nom: Sí
@@ -93,7 +93,7 @@
 - slug: "50-75"
   titol: "Arquitectura Moderna. 1950-1975"
   edicio: 2019
-  color: "#050d9e" # color oficial del web actual (categoria moderna-1950-1975)
+  color: "#213b89" # paleta oficial Xavi 2026-12-21
   agrupacions_tematiques: [Etapes]
   camps:
     nom: Sí
@@ -121,7 +121,7 @@
 - slug: mercats
   titol: "Mercats de Barcelona"
   edicio: 2019
-  color: "#880064" # color oficial del web actual (categoria mercats)
+  color: "#861c66" # paleta oficial Xavi 2026-12-21
   agrupacions_tematiques: [Usos]
   camps:
     nom: Sí
@@ -149,7 +149,7 @@
 - slug: barceloneta
   titol: "La Barceloneta. Història, arquitectura i art públic"
   edicio: 2020
-  color: "#f99d1c" # color oficial del web actual (categoria barceloneta)
+  color: "#f59c00" # paleta oficial Xavi 2026-12-21
   agrupacions_tematiques: [Barris, Art]
   camps:
     nom: Sí
@@ -178,7 +178,7 @@
 - slug: marina
   titol: "La Marina del Port i del Prat Vermell. Passat i present"
   edicio: 2023
-  color: "#e9a9a6" # color extret de la portada (rose/rosa)
+  color: "#d1112d" # paleta oficial Xavi 2026-12-21
   agrupacions_tematiques: [Barris]
   camps:
     nom: Sí
@@ -206,7 +206,7 @@
 - slug: tapies
   titol: "La Barcelona de Tàpies / Tàpies a Barcelona"
   edicio: 2024
-  color: "#565658" # color extret de la portada (charcoal/gris fosc)
+  color: "#6f4110" # paleta oficial Xavi 2026-12-21
   agrupacions_tematiques: [Art]
   camps: null # itinerari d'art, no segueix l'esquema d'edifici
   estat_app:
@@ -217,7 +217,7 @@
 - slug: masies
   titol: "Masies de Barcelona"
   edicio: "2025 (pendent)"
-  color: "#5a8577" # color extret de la portada (sage/verd)
+  color: "#f39367" # paleta oficial Xavi 2026-12-21
   agrupacions_tematiques: [Usos]
   camps:
     nom: Sí
@@ -245,7 +245,7 @@
 - slug: biblioteques
   titol: "Biblioteques de Barcelona"
   edicio: "2025 (pendent)"
-  color: "#0797c3" # color extret de la portada (cyan/blau)
+  color: "#2f296c" # paleta oficial Xavi 2026-12-21
   agrupacions_tematiques: [Usos]
   camps:
     nom: Sí
@@ -273,7 +273,7 @@
 - slug: new-babylon
   titol: "New Babylon Barcelona"
   edicio: "2026 (pendent)"
-  color: "#f06961" # color extret de la portada (coral/vermell)
+  color: "#ea504c" # paleta oficial Xavi 2026-12-21
   agrupacions_tematiques: [Art]
   camps: null # itinerari d'art, no segueix l'esquema d'edifici
   estat_app:
@@ -284,7 +284,7 @@
 - slug: "76-08"
   titol: "De l'esperança a la crisi. 1975-2008"
   edicio: "2026 (pendent)"
-  color: "#a7b4bb" # color extret de la portada (blue-gris)
+  color: "#006d6b" # paleta oficial Xavi 2026-12-21
   agrupacions_tematiques: [Etapes]
   camps:
     nom: Sí
@@ -312,7 +312,7 @@
 - slug: "09-25"
   titol: "La revolució tranquil·la. 2010-2025"
   edicio: "2026 (pendent)"
-  color: "#abc268" # color extret de la portada (olive/verd pàl·lid)
+  color: "#b2bc00" # paleta oficial Xavi 2026-12-21
   agrupacions_tematiques: [Etapes]
   camps:
     nom: Sí
