@@ -63,7 +63,7 @@
     edificis_relacionats: 4
 
 - slug: poblenou
-  titol: "El patrimoni industrial del Poblenou, Barcelona"
+  titol: "El patrimoni industrial del Poblenou. Barcelona"
   edicio: 2019
   color: "#5e6f81" # paleta oficial Xavi 2026-12-21
   agrupacions_tematiques: [Usos, Barris]

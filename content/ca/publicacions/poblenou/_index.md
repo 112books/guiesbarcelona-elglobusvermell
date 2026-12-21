@@ -1,7 +1,7 @@
 ---
 aliases:
   - /text/poblenou/
-title: El patrimoni industrial del Poblenou, Barcelona
+title: El patrimoni industrial del Poblenou. Barcelona
 edicio: '2019'
 fotos_paper:
   - url: /img/publicacions/paper/poblenou-ind01.jpg
