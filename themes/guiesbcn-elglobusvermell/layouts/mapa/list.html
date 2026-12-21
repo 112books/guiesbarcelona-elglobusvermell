@@ -45,9 +45,28 @@
   {{ $temesData = $temesData | append (dict "slug" .slug "titol" .titol "color" .color "info" .info "url" $url) }}
 {{ end }}
 
+{{/* Col·leccions de publicacions: derivades de agrupacions_tematiques al YAML.
+     Ordre fix (ordre editorial per decidir amb Xavi); només publicacions a_app. */}}
+{{ $collOrdre := slice "Etapes" "Usos" "Barris" "Art" }}
+{{ $colleccions := slice }}
+{{ range $colTitol := $collOrdre }}
+  {{ $colPubs := slice }}
+  {{ range hugo.Data.publicacions }}
+    {{ if .estat_app.a_app }}
+      {{ if in (.agrupacions_tematiques | default (slice)) $colTitol }}
+        {{ $colPubs = $colPubs | append .slug }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+  {{ if $colPubs }}
+    {{ $colleccions = $colleccions | append (dict "slug" (lower $colTitol) "titol" $colTitol "pubs" $colPubs) }}
+  {{ end }}
+{{ end }}
+
 <script>
-window.MAPA_PUNTS         = {{ $punts    | jsonify | safeJS }};
-window.PUBLICACIONS       = {{ $pubsData | jsonify | safeJS }};
-window.TEMES_TRANSVERSALS = {{ $temesData | jsonify | safeJS }};
+window.MAPA_PUNTS         = {{ $punts        | jsonify | safeJS }};
+window.PUBLICACIONS       = {{ $pubsData     | jsonify | safeJS }};
+window.TEMES_TRANSVERSALS = {{ $temesData    | jsonify | safeJS }};
+window.COLLECCIONS        = {{ $colleccions  | jsonify | safeJS }};
 </script>
 {{ end }}

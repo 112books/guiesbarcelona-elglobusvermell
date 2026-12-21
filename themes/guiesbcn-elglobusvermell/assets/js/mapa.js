@@ -2,6 +2,7 @@
   var punts    = window.MAPA_PUNTS   || [];
   var pubs     = window.PUBLICACIONS  || {};
   var temes    = window.TEMES_TRANSVERSALS || [];
+  var cols     = window.COLLECCIONS   || [];
   var L        = window.L;
 
   // ══════════════════════════════════════════════════════════════════════════
@@ -34,7 +35,8 @@
   // Estat dels filtres de mapa
   var filtresMapa = {
     pub: {},
-    tema: {}
+    tema: {},
+    col: null // col·lecció activa (slug), excloent; null = cap
   };
   // Publicacions: comencen totes desactivades. Els punts es veuen atenuats
   // però no invisibles, perquè es percebi el volum. Activar una publicació
@@ -468,6 +470,14 @@
         btn.classList.toggle('actiu', actiu);
         btn.style.opacity = (!hiHaAlgunTemaActiu || actiu) ? '1' : '0.4';
       });
+
+      // Actualitzar estat dels botons de col·lecció
+      filtreMapa.querySelectorAll('[data-col]').forEach(function (btn) {
+        var slug = btn.getAttribute('data-col');
+        var actiu = filtresMapa.col === slug;
+        btn.classList.toggle('actiu', actiu);
+        btn.style.opacity = (!filtresMapa.col || actiu) ? '1' : '0.4';
+      });
     }
 
     function ajustaCerca(llista) {
@@ -511,6 +521,7 @@
         // Si cap no està activa, activem totes.
         var nouEstat = !algunaActiva;
         Object.keys(filtresMapa.pub).forEach(function (s) { filtresMapa.pub[s] = nouEstat; });
+        filtresMapa.col = null; // surt del mode col·lecció
         filtraMapa();
       });
       pubsBtns.appendChild(btnTots);
@@ -567,6 +578,7 @@
         btn.appendChild(textWrap);
         btn.addEventListener('click', function () {
           filtresMapa.pub[slug] = !filtresMapa.pub[slug];
+          filtresMapa.col = null; // tocar una publicació individual surt del mode col·lecció
           filtraMapa();
           if (window.goatcounter && window.goatcounter.count) {
             window.goatcounter.count({ path: 'mapa-filtre-pub/' + slug, title: 'Filtre pub: ' + slug });
@@ -599,6 +611,56 @@
       });
       pubsGrup.appendChild(pubsBtns);
       filtreMapa.appendChild(pubsGrup);
+
+      // Col·leccions (filtra les publicacions per agrupació temàtica).
+      // Clicar una col·lecció encén les publicacions del grup i apaga la
+      // resta (pubs + temes). Excloent: només una col·lecció activa alhora.
+      if (cols.length > 0) {
+        var colsGrup = document.createElement('div');
+        colsGrup.className = 'filtre-grup';
+        colsGrup.setAttribute('role', 'group');
+        colsGrup.setAttribute('aria-labelledby', 'filtre-col-label');
+        var colsLabel = document.createElement('span');
+        colsLabel.id = 'filtre-col-label';
+        colsLabel.className = 'filtre-grup-label';
+        colsLabel.textContent = 'Filtrar publicacions per col·lecció';
+        colsGrup.appendChild(colsLabel);
+        var colsBtns = document.createElement('div');
+        colsBtns.className = 'filtre-botos';
+        var COL_GRIS = '#5a5a5a';
+        cols.forEach(function (c) {
+          var wrap = document.createElement('span');
+          wrap.className = 'filtre-btn-wrap';
+          var btn = document.createElement('button');
+          btn.setAttribute('data-col', c.slug);
+          btn.className = 'filtre-btn';
+          btn.style.setProperty('--pub-color', COL_GRIS);
+          btn.textContent = c.titol || c.slug;
+          btn.addEventListener('click', function () {
+            if (filtresMapa.col === c.slug) {
+              // Re-clicar la col·lecció activa: sortir del mode col·lecció
+              filtresMapa.col = null;
+              Object.keys(filtresMapa.pub).forEach(function (s) { filtresMapa.pub[s] = false; });
+            } else {
+              // Activar aquesta col·lecció: clear everything + encén les seves pubs
+              filtresMapa.col = c.slug;
+              Object.keys(filtresMapa.pub).forEach(function (s) { filtresMapa.pub[s] = false; });
+              (c.pubs || []).forEach(function (s) {
+                if (filtresMapa.pub.hasOwnProperty(s)) filtresMapa.pub[s] = true;
+              });
+              temes.forEach(function (t) { filtresMapa.tema[t.slug] = false; });
+            }
+            filtraMapa();
+            if (window.goatcounter && window.goatcounter.count) {
+              window.goatcounter.count({ path: 'mapa-filtre-col/' + c.slug, title: 'Filtre col·lecció: ' + c.slug });
+            }
+          });
+          wrap.appendChild(btn);
+          colsBtns.appendChild(wrap);
+        });
+        colsGrup.appendChild(colsBtns);
+        filtreMapa.appendChild(colsGrup);
+      }
 
       // Temes transversals
       if (temes.length > 0) {
