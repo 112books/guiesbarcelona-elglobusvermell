@@ -40,8 +40,6 @@ Amb això ja ens encarreguem nosaltres de tot: crearíem una carpeta nova per al
 
 Si ho prefereixes, també pots fer-ho tu directament i et passem els quatre passos exactes; però com que és poca estona i preferim no fer-te perdre el temps, amb el `sudo` ens en sortim sols.
 
-I si et va bé, digue'ns també com està el tema del traspàs del compte de Hetzner, que ens agradaria deixar-lo tancat aquest mes.
-
 Gràcies per l'ajuda!
 
 Joan (LinuxBCN)

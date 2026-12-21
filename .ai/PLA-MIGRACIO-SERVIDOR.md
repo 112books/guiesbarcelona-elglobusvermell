@@ -57,7 +57,23 @@ ssh -i ~/.ssh/linuxbcn -p 21100 tech@195.201.2.76
 
 **Conclusió:** amb l'accés actual (clau SSH com a `tech`, sense `sudo`) **es pot inspeccionar el servidor, però no s'hi pot desplegar res ni tocar nginx ni YunoHost**. El tall no es pot fer sense una d'aquestes tres coses: la contrasenya de `tech`, una línia a `/etc/sudoers.d/` o un usuari nou amb `sudo`.
 
-**Darrera solució, ja preparada:** esborrany del correu a Jorge a `.ai/MAILS/2026-12-21-correu-jorge-acces-servidor.md` (demana la contrasenya de `tech`, o sudo sense contrasenya, o un usuari amb la nostra clau; i recorda el traspàs del compte de Hetzner).
+### 2.2 Fer-ho nosaltres amb el compte de Hetzner (rescat) — sense Jorge
+
+El compte de Hetzner ja és d'El Globus Vermell (traspàs fet fa unes setmanes, confirmat per Joan el 21/12), així que no cal demanar res a ningú: **Hetzner Cloud té mode rescat**.
+
+1. Entrar a `console.hetzner.cloud` i obrir el servidor (IP `195.201.2.76`, pla CPX11).
+2. Pestanya **Rescue** → *Enable rescue*: imatge `linux64` i la nostra clau pública (`~/.ssh/linuxbcn.pub`).
+3. Reiniciar el servidor (*Reboot*). **Això atura el web i el correu un minut o dos**: fer-ho en una hora tranquil·la.
+4. `ssh -i ~/.ssh/linuxbcn root@195.201.2.76` (el sistema de rescat escolta al port 22; el 21100 és del sistema real).
+5. Muntar el disc del sistema (`lsblk`, normalment `mount /dev/sda1 /mnt`) i fer una de les dues coses:
+   - afegir `/mnt/etc/sudoers.d/linuxbcn` amb `tech ALL=(ALL) NOPASSWD:ALL` i permisos `0440`; o
+   - `chroot /mnt passwd tech` per posar-li contrasenya.
+6. Desactivar el rescat i reiniciar normalment.
+7. Comprovar: `ssh -i ~/.ssh/linuxbcn -p 21100 tech@195.201.2.76 'sudo -n whoami'` → `root`.
+
+Amb això quedem desbloquejats del tot i el correu a Jorge no cal.
+
+**Darrera solució (només si no tenim el compte de Hetzner a mà):** esborrany del correu a Jorge a `.ai/MAILS/2026-12-21-correu-jorge-acces-servidor.md` (demana la contrasenya de `tech`, o sudo sense contrasenya, o un usuari amb la nostra clau).
 
 ---
 
@@ -65,7 +81,7 @@ ssh -i ~/.ssh/linuxbcn -p 21100 tech@195.201.2.76
 
 | # | Què | Qui | Estat |
 |---|---|---|---|
-| 1 | Contrasenya de `tech` per a `sudo` (o sudo sense contrasenya, o un usuari nou amb `sudo`) | Jorge | 🔴 pendent |
+| 1 | `sudo` al servidor: mode rescat de Hetzner (compte ja nostre, §2.2) o, si no, contrasenya de `tech` | LinuxBCN (rescat) / Jorge | 🟡 rescat disponible |
 | 2 | Un directori del servidor per al web nou, diferent del WordPress de producció | Jorge / LinuxBCN amb `sudo` | 🔴 pendent |
 | 3 | Escollir escenari (A o B, vegeu § 4) i el moment del tall | Joan / Xavi | 🔴 pendent |
 | 4 | DNS d'`elglobusvermell.org`: el panell de joker.com el té Joan (només cal si es tria l'escenari A) | Joan | 🟡 quan calgui |

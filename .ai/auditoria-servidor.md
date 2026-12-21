@@ -21,7 +21,7 @@
 | CLI administració | `yunohost help` / `yunohost app list` (doc: https://doc.yunohost.org/en/admin/command_line) |
 | Pla Hetzner | CPX11 + Volum 40 GB + Backup activat |
 | RAM / Disc / CPU | 2 vCPU · 2 GB RAM · 40 GB SSD NVMe + 40 GB volum addicional |
-| Titular compte Hetzner | Jorge Vitoria Rubio (Virtubio.net) — Customer ID K0628817718 · vol traspassar |
+| Titular compte Hetzner | **El Globus Vermell** (traspàs fet; abans era de Jorge Vitoria Rubio, Virtubio.net, Customer ID K0628817718) — confirmat per Joan el 21/12/2026 |
 | Cost mensual VPS | ~9,38 € sense IVA (CPX11 5,49 + volum 2,29 + IPv4 0,50 + backup 1,10) |
 
 ---
