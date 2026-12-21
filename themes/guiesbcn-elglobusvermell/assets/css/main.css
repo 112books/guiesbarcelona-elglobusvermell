@@ -271,211 +271,117 @@ main {
 
 /* ── Footer ────────────────────────────────────────────────────────────── */
 
+/* Peu en tres columnes (Mar, 21/12/2026): a l'esquerra l'entitat amb el logotip
+   i les dades; al mig el títol del projecte, la llicència, els crèdits i les
+   pàgines legals; a la dreta el suport de l'Ajuntament i el «powered by».
+   El text va en el gris que van demanar (#8c9091) però enfosquit fins a
+   #6f7375, que és el més proper que passa el contrast d'accessibilitat
+   (4,79:1 sobre blanc; el #8c9091 es quedava en 3,22:1 i no arriba al 4,5:1
+   exigit). El logotip d'El Globus Vermell va en el seu vermell corporatiu i el
+   de l'Ajuntament en negre, com mana la seva normativa gràfica. */
+:root { --footer-gris: #6f7375; }
+
 .site-footer {
   border-top: 1px solid var(--color-border);
   padding: var(--space-lg) var(--space-md);
-  color: var(--color-muted);
-  font-size: 0.9375rem;
+  color: var(--footer-gris);
+  font-size: 0.7rem;    /* 11,2 px (Joan, 21/12/2026) */
+  line-height: 1.5;
 }
 
-/* Peu en dues files (Joan, 22/10): el logo es queda a l'esquerra i la llicència,
-   els crèdits i el contacte s'alineen a la dreta, amb distància del logotip.
-   A sota, la línia legal i, com a última fila, «Powered by LinuxBCN» a la dreta. */
-.footer-main {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: var(--space-sm) var(--space-lg);
+/* Tots els enllaços del peu, subratllats (Joan, 21/12/2026). El del logotip
+   no es nota perquè és una imatge. */
+.site-footer a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+.site-footer a:hover,
+.site-footer a:focus-visible {
+  color: #5f6465;
+}
+
+.footer-columnes {
   max-width: var(--contenidor-max, 64rem);
   margin: 0 auto;
-  padding: 0 var(--space-md);
-}
-
-.footer-dades {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
+  /* Sense padding propi: el peu ja en porta (var(--space-md)), i així la primera
+     columna guanya amplada perquè l'adreça càpiga en una sola línia
+     (Joan, 21/12/2026). */
+  padding: 0;
+  display: grid;
+  /* La tercera columna ocupa només el que li cal i va enganxada a la dreta;
+     la resta es reparteix 1,3 : 0,8 entre la primera i la segona. */
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.8fr) auto;
   gap: var(--space-md);
-  margin-left: auto;
+  align-items: start;
 }
 
-/* Més espai entre la llicència i «Crèdits del projecte» (Joan, 22/10). */
-.footer-credits-link { margin-left: var(--space-md); }
-.footer-logo { height: 4.5rem; }
+.footer-col p { margin: 0 0 0.2rem; }
+.footer-col p:last-child { margin-bottom: 0; }
 
-/* Última fila de tot, alineada a la dreta (Joan, 22/10). */
-.footer-powered {
-  max-width: var(--contenidor-max, 64rem);
-  margin: var(--space-sm) auto 0;
-  padding: 0 var(--space-md);
-  text-align: right;
+/* Columna 1 — el logotip i les dades de l'entitat, l'un al costat de l'altre. */
+.footer-col-entitat {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--space-md);
+  align-items: start;
 }
 
-.footer-mini {
-  max-width: var(--contenidor-max, 64rem);
-  margin: var(--space-sm) auto 0;
-  padding: 0 var(--space-md);
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem var(--space-md);
-  justify-content: space-between;
-  align-items: center;
-  font-size: 0.75rem;
-}
+.footer-brand { display: block; line-height: 0; }
+.footer-logo { display: block; height: 4.5rem; width: auto; }
+.footer-entitat-nom { font-weight: 600; }
 
-.footer-mini p { margin: 0; }
-.footer-mini a { color: inherit; }
-
-@media (max-width: 48rem) {
-  .footer-main { justify-content: center; text-align: center; }
-  .footer-dades { margin-left: 0; justify-content: center; }
-  .footer-credits-link { margin-left: 0; }
-  .footer-mini { justify-content: center; text-align: center; }
-  .footer-powered { text-align: center; }
-}
-
-.footer-brand {
-  display: flex;
-  align-items: center;
-  text-decoration: none;
-  color: inherit;
-  flex-shrink: 0;
-}
-
-.footer-brand:hover {
-  color: var(--color-accent);
-}
-
-.footer-logo {
-  height: 6rem;
-  width: auto;
-  object-fit: contain;
-  flex-shrink: 0;
-}
-
-.footer-actions {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 0.375rem;
-}
-
-.footer-action-link {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 2.25rem;
-  height: 2.25rem;
-  border-radius: 50%;
-  color: var(--color-muted);
-  transition: color 0.15s, background 0.15s;
-}
-
-.footer-action-link:hover {
-  color: var(--color-accent);
-  background: rgba(0, 0, 0, 0.04);
-}
-
-.footer-action-link svg {
-  width: 18px;
-  height: 18px;
-}
-
-.footer-legal {
-  max-width: var(--contenidor-max, 64rem);
-  margin: var(--space-md) auto 0;
-  padding-top: var(--space-md);
-  border-top: 1px solid var(--color-border);
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-sm);
-  justify-content: space-between;
-  align-items: center;
-}
-
-.footer-legal-left p { margin: 0 0 0.375rem; }
-
+/* Columna 2 — títol del projecte, llicència, crèdits i pàgines legals. */
+.footer-guies-titol { font-weight: 600; }
 .footer-legal-links {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-sm);
+  gap: 0.2rem 0.75rem;
+  margin-top: 0.9rem;
+}
+.footer-legal-links a { white-space: nowrap; }
+
+/* Columna 3 — suport de l'Ajuntament i signatura de LinuxBCN. El bloc va
+   enganxat a la dreta del peu, però el seu contingut alineat a l'esquerra:
+   el logotip comença on comença «Amb el suport de:» (Joan, 21/12/2026). */
+.footer-col-suport { justify-self: end; text-align: left; }
+.footer-suport-etiqueta { margin-bottom: 0.45rem; }
+.footer-ajuntament {
+  display: block;
+  height: 2.3rem;   /* un 30% més que abans (1,75rem) */
+  width: auto;
+  margin-bottom: 0.9rem;
 }
 
-.footer-legal-links a { text-decoration: underline; white-space: nowrap; }
-@media (max-width: 48rem) {
-  .footer-legal-links { justify-content: center; gap: 0.35rem 0.75rem; }
-  .footer-legal-links a:last-child { flex-basis: 100%; text-align: center; }
-}
-
-.footer-powered {
-  text-align: right;
-}
-
-.footer-powered-link {
-  text-decoration: none;
-  font-size: 0.75rem;
-  color: #6b6b6b;
-}
-
+.footer-powered-link { font-size: 0.86em; }
 .footer-powered-link strong { font-weight: 600; }
 
-.footer-powered-link:hover { color: var(--color-accent); }
-
+/* La signatura de LinuxBCN desplega els serveis en passar-hi el ratolí (Joan, 21/12). */
 .footer-powered-services {
   margin: 0.25rem 0 0;
-  font-size: 0.7rem;
-  color: #6b6b6b;
+  font-size: 0.8em;
   max-height: 0;
   opacity: 0;
   overflow: hidden;
   transition: max-height 0.3s ease, opacity 0.3s ease, margin 0.3s ease;
 }
-
 .footer-powered:hover .footer-powered-services {
   max-height: 2rem;
   opacity: 1;
-  margin-top: 0.25rem;
 }
 
-.footer-contact-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  color: var(--color-muted);
-  text-decoration: none;
-  font-size: 0.875rem;
-  transition: color 0.15s;
+@media (max-width: 60rem) {
+  .footer-columnes {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-md);
+  }
+  .footer-col-entitat {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-sm);
+  }
+  .footer-col-suport { justify-self: start; }
+  .footer-logo { height: 3.5rem; }
 }
-
-.footer-contact-link:hover {
-  color: var(--color-accent);
-}
-
-.footer-contact-link svg {
-  flex-shrink: 0;
-}
-
-.footer-credits-link {
-  color: var(--color-muted);
-  text-decoration: none;
-  font-size: 0.875rem;
-  transition: color 0.15s;
-}
-
-.footer-credits-link:hover {
-  color: var(--color-accent);
-}
-
-.footer-cc {
-  display: inline-flex;
-  align-items: center;
-  /* Sense el marge superior: a la fila única ha d'anar alineat amb la resta (Joan, 22/10). */
-  opacity: 0.85;
-  transition: opacity 0.2s;
-}
-.footer-cc svg { display: block; }
-.footer-cc:hover { opacity: 1; }
 
 .arquitecte-links {
   display: flex;
@@ -1772,20 +1678,6 @@ html.tema-c #mapa-filtres .mapa-filtres { flex-direction: column; }
   .filtre-btn-info {
     min-width: 2.75rem;
     padding: 0 0.75rem;
-  }
-
-  .footer-main {
-    flex-direction: column;
-    gap: 1.5rem;
-    text-align: center;
-  }
-
-  .footer-brand {
-    justify-content: center;
-  }
-
-  .footer-actions {
-    justify-content: center;
   }
 
   .filtre-grup {
