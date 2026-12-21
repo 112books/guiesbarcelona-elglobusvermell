@@ -59,11 +59,11 @@ ssh -i ~/.ssh/linuxbcn -p 21100 tech@195.201.2.76
 
 ### 2.2 Fer-ho nosaltres amb el compte de Hetzner (rescat) — sense Jorge
 
-El compte de Hetzner ja és d'El Globus Vermell (traspàs fet fa unes setmanes, confirmat per Joan el 21/12), així que no cal demanar res a ningú: **Hetzner Cloud té mode rescat**.
+El compte de Hetzner ja és d'El Globus Vermell (traspàs fet) i **tenim accés al projecte «web globus» de `console.hetzner.cloud`** (Joan Vitòria ens va convidar; confirmat per Joan el 21/12). A més, **la nostra clau ja és donada d'alta al projecte**: `joan@linuxbcn.com`, fingerprint MD5 `87:fd:58:6c:49:4e:ac:8e:7c:36:0a:ca:9f:ab:fb:7c` (comprovat amb `ssh-keygen -E md5 -lf ~/.ssh/linuxbcn.pub`), que és la mateixa que obre la sessió de `tech`. No cal demanar res a ningú: **Hetzner Cloud té mode rescat** i hi podem posar la nostra pròpia clau.
 
-1. Entrar a `console.hetzner.cloud` i obrir el servidor (IP `195.201.2.76`, pla CPX11).
-2. Pestanya **Rescue** → *Enable rescue*: imatge `linux64` i la nostra clau pública (`~/.ssh/linuxbcn.pub`).
-3. Reiniciar el servidor (*Reboot*). **Això atura el web i el correu un minut o dos**: fer-ho en una hora tranquil·la.
+1. Entrar a `console.hetzner.cloud` → projecte **web globus** → servidor `195.201.2.76` (pla CPX11).
+2. Pestanya **Rescue** → *Enable rescue*: imatge `linux64` i la clau `joan@linuxbcn.com` (87:fd:58:…). No cal afegir cap clau: ja hi és.
+3. Prémer *Enable rescue & power cycle*. **Mentre el servidor és al sistema de rescat, el web i el correu són fora**: el tall de servei és d'un parell de minuts (dos reinicis). Fer-ho en una hora tranquil·la.
 4. `ssh -i ~/.ssh/linuxbcn root@195.201.2.76` (el sistema de rescat escolta al port 22; el 21100 és del sistema real).
 5. Muntar el disc del sistema (`lsblk`, normalment `mount /dev/sda1 /mnt`) i fer una de les dues coses:
    - afegir `/mnt/etc/sudoers.d/linuxbcn` amb `tech ALL=(ALL) NOPASSWD:ALL` i permisos `0440`; o
@@ -73,6 +73,8 @@ El compte de Hetzner ja és d'El Globus Vermell (traspàs fet fa unes setmanes, 
 
 Amb això quedem desbloquejats del tot i el correu a Jorge no cal.
 
+**No cal correu a Jorge:** amb el projecte «web globus» i la nostra clau d'alta, el rescat es fa sol. El correu esborrany queda només com a últim recurs:
+
 **Darrera solució (només si no tenim el compte de Hetzner a mà):** esborrany del correu a Jorge a `.ai/MAILS/2026-12-21-correu-jorge-acces-servidor.md` (demana la contrasenya de `tech`, o sudo sense contrasenya, o un usuari amb la nostra clau).
 
 ---
@@ -81,8 +83,8 @@ Amb això quedem desbloquejats del tot i el correu a Jorge no cal.
 
 | # | Què | Qui | Estat |
 |---|---|---|---|
-| 1 | `sudo` al servidor: mode rescat de Hetzner (compte ja nostre, §2.2) o, si no, contrasenya de `tech` | LinuxBCN (rescat) / Jorge | 🟡 rescat disponible |
-| 2 | Un directori del servidor per al web nou, diferent del WordPress de producció | Jorge / LinuxBCN amb `sudo` | 🔴 pendent |
+| 1 | `sudo` al servidor: mode rescat de Hetzner — tenim el projecte «web globus» i la nostra clau ja hi és d'alta (§2.2) | LinuxBCN | 🟢 a punt, només cal fer-ho |
+| 2 | Un directori del servidor per al web nou, diferent del WordPress de producció | LinuxBCN, amb `sudo` | 🔴 es fa quan tinguem root |
 | 3 | Escollir escenari (A o B, vegeu § 4) i el moment del tall | Joan / Xavi | 🔴 pendent |
 | 4 | DNS d'`elglobusvermell.org`: el panell de joker.com el té Joan (només cal si es tria l'escenari A) | Joan | 🟡 quan calgui |
 | 5 | Confirmar que el servidor envia correu (`mail()` o SMTP) | LinuxBCN, quan hi hagi `sudo` | 🔴 pendent |
