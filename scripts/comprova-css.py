@@ -30,7 +30,7 @@ CRITICS = {
     ".filtre-btn": "filtres del mapa",
     ".mapa-el": "mapa",
     ".pa-stats": "xifres de la portada",
-    ".footer-main": "peu de pàgina",
+    ".footer-columnes": "peu de pàgina",
 }
 
 
