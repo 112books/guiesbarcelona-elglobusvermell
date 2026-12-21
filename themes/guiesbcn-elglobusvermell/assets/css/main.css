@@ -283,7 +283,10 @@ main {
 
 .site-footer {
   border-top: 1px solid var(--color-border);
-  padding: var(--space-lg) var(--space-md);
+  /* El padding lateral va al contenidor de dins (.footer-columnes), amb la
+     mateixa caixa que main, perque la primera i la tercera columna quadrin
+     amb el marge del contingut (Joan, 21/12/2026). */
+  padding: var(--space-lg) 0;
   color: var(--footer-gris);
   font-size: 0.7rem;    /* 11,2 px (Joan, 21/12/2026) */
   line-height: 1.5;
@@ -302,12 +305,10 @@ main {
 }
 
 .footer-columnes {
+  /* Mateixa caixa que main: 64rem amb 1,5rem de marge a cada costat. */
   max-width: var(--contenidor-max, 64rem);
   margin: 0 auto;
-  /* Sense padding propi: el peu ja en porta (var(--space-md)), i així la primera
-     columna guanya amplada perquè l'adreça càpiga en una sola línia
-     (Joan, 21/12/2026). */
-  padding: 0;
+  padding: 0 var(--space-md);
   display: grid;
   /* La tercera columna ocupa només el que li cal i va enganxada a la dreta;
      la resta es reparteix 1,3 : 0,8 entre la primera i la segona. */
