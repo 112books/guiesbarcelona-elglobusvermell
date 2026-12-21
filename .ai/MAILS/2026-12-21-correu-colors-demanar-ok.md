@@ -1,6 +1,6 @@
 **Per:** Xavi Ruiz <xavirg@elglobusvermell.org>
 **Assumpte:** Colors aplicats — ens confirmeu que es veuen bé al mapa?
-**Data esborrany:** 2026-12-21
+**Data enviament:** 2026-12-21 (enviat per Joan; sense el paràgraf que parlava del domini antic)
 
 ---
 
@@ -17,8 +17,6 @@ El podeu mirar aquí:
 https://112books.github.io/guiesbarcelona-elglobusvermell/mapa/
 
 **Important: netegeu la cau abans de valorar-ho.** Si obriu la pàgina i encara veieu els colors d'abans, recarregueu-la forçant la càrrega: Ctrl+Maj+R (Windows) o Cmd+Maj+R (Mac). La pàgina pot quedar en cau fins a deu minuts després de cada canvi, i el navegador és qui la guarda.
-
-També us pot passar si mireu l'adreça antiga, guiesbarcelona.elglobusvermell.org: allà encara hi ha el web vell i, per tant, els colors provisionals. El web nou amb la paleta nova només és a l'adreça de dalt fins que fem el canvi de domini.
 
 Dues coses que us poden estranyar i que són normals: Tàpies i New Babylon no tenen punts al mapa perquè són itineraris d'art, només hi surt l'etiqueta amb el seu color; i els punts que pertoquen a més d'un plànol poden sortir amb el color d'un dels dos.
 
