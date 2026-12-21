@@ -1,6 +1,6 @@
 {
-  "actualitzat": "2026-12-21T09:55",
-  "intro": "21/12/2026: passada la pàgina de crèdits al text de Xavi (fotografies a part dels continguts, col·laboració de l'ITB, servidor Hetzner ja concretat). Hem mantingut la llicència CC BY-SA 4.0 perquè el seu text diu BY-SA-NC i cal aclarir-ho. Obert també el criteri d'ordenació de les etiquetes i com partim «Poblenou». · 21/12/2026: aplicats els 13 colors de la paleta oficial que ens ha enviat Xavi als pins del mapa i a les etiquetes de publicacions, i afegit al mapa un bloc nou per filtrar les publicacions per col·lecció (etapes, usos, barris i art), excloent: només una col·lecció activa alhora. Queden obertes dues preguntes que li hem enviat per correu: amb quin criteri s'ordenen les etiquetes de publicacions i com partim «Poblenou» en dues línies. · 17/12/2026 (tarda): les dues columnes només s'apliquen als plànols-guia; els temes transversals i les fitxes d'arquitectes tornen a la disposició d'abans (ho va fer notar en Xavi). 17/12/2026 (tarda): aplicades les 11 portades retallades a la columna esquerra dels plànols (el carrusel continua amb la portada sencera) i afegit el títol del plànol a dalt de l'índex d'aquesta columna, que ara queda sempre visible mentre es navega. Donat per fet el bug de l'índex lateral, que Xavi ha confirmat. · 17/12/2026: Xavi aclareix per correu els dubtes del 16/12 sobre els plànols nous. Confirma que Arq. 2010-2025 ↔ «09-25» i Arq. 1975-2008 ↔ «76-08» són els mateixos, i que Barceloneta, Mercats, Tàpies i La Marina no s'han reeditat (mantenim PDF i portada actuals). També aclareix que la fletxa de l'índex en paper no cal posar-la encara: el problema real és un altre (l'índex lateral queda tallat per la portada en plànols amb molts temes, p. ex. 75-08). S'ha obert una decisió nova. · 17/11/2026: el renom automàtic ja és a producció i les pàgines d'arquitecte amb «&» al nom ja surten sempre amb els seus edificis. · 16/11/2026: (1) el tauler torna a obrir-se sencer i la dels 92 noms d'arquitecte ja porta a la llista per validar; (2) aplicats els canvis de disseny de la reunió: fora les línies verticals, fora la franja de color dels plànols, portada sense «la seva»; (3) el peu de la fitxa ja retalla els títols llargs i es passa amb les fletxes del teclat; (4) el llistat d'elements ha tornat a les pàgines de plànol i de tema. A sota, a «Decisions», hi ha els dubtes que et volem preguntar per correu.",
+  "actualitzat": "2026-12-21T15:30",
+  "intro": "21/12/2026 (tarda): peu de pàgina nou en tres columnes (amb el suport de l'Ajuntament, llicència CC BY-SA 4.0 i el logotip d'El Globus Vermell), etiquetes del filtre de publicacions ordenades per any d'edició, «Poblenou» en dues línies amb un punt i botons de col·lecció i temes rodons als dos cantons. Queden obertes les miniatures als llistats (proposta d'en Xavi) i els estils de text (per revisar amb la Mar). · 21/12/2026: passada la pàgina de crèdits al text de Xavi (fotografies a part dels continguts, col·laboració de l'ITB, servidor Hetzner ja concretat). Hem mantingut la llicència CC BY-SA 4.0 perquè el seu text diu BY-SA-NC i cal aclarir-ho. Obert també el criteri d'ordenació de les etiquetes i com partim «Poblenou». · 21/12/2026: aplicats els 13 colors de la paleta oficial que ens ha enviat Xavi als pins del mapa i a les etiquetes de publicacions, i afegit al mapa un bloc nou per filtrar les publicacions per col·lecció (etapes, usos, barris i art), excloent: només una col·lecció activa alhora. Queden obertes dues preguntes que li hem enviat per correu: amb quin criteri s'ordenen les etiquetes de publicacions i com partim «Poblenou» en dues línies. · 17/12/2026 (tarda): les dues columnes només s'apliquen als plànols-guia; els temes transversals i les fitxes d'arquitectes tornen a la disposició d'abans (ho va fer notar en Xavi). 17/12/2026 (tarda): aplicades les 11 portades retallades a la columna esquerra dels plànols (el carrusel continua amb la portada sencera) i afegit el títol del plànol a dalt de l'índex d'aquesta columna, que ara queda sempre visible mentre es navega. Donat per fet el bug de l'índex lateral, que Xavi ha confirmat. · 17/12/2026: Xavi aclareix per correu els dubtes del 16/12 sobre els plànols nous. Confirma que Arq. 2010-2025 ↔ «09-25» i Arq. 1975-2008 ↔ «76-08» són els mateixos, i que Barceloneta, Mercats, Tàpies i La Marina no s'han reeditat (mantenim PDF i portada actuals). També aclareix que la fletxa de l'índex en paper no cal posar-la encara: el problema real és un altre (l'índex lateral queda tallat per la portada en plànols amb molts temes, p. ex. 75-08). S'ha obert una decisió nova. · 17/11/2026: el renom automàtic ja és a producció i les pàgines d'arquitecte amb «&» al nom ja surten sempre amb els seus edificis. · 16/11/2026: (1) el tauler torna a obrir-se sencer i la dels 92 noms d'arquitecte ja porta a la llista per validar; (2) aplicats els canvis de disseny de la reunió: fora les línies verticals, fora la franja de color dels plànols, portada sense «la seva»; (3) el peu de la fitxa ja retalla els títols llargs i es passa amb les fletxes del teclat; (4) el llistat d'elements ha tornat a les pàgines de plànol i de tema. A sota, a «Decisions», hi ha els dubtes que et volem preguntar per correu.",
   "decisions": [
     {
       "id": "b2-edifici-original",
@@ -1311,7 +1311,13 @@
           "detall": "Fixem la seqüència exacta al fitxer de configuració, amb la llista que ens passeu. Més control, però cada plànol nou s'ha de col·locar a mà."
         }
       ],
-      "recomanacio": "any"
+      "recomanacio": "any",
+      "resposta": {
+        "data": "2026-12-21",
+        "opcio_xavi": "a) Per any d'edició del plànol",
+        "text": "Optem per opció a) Per any d'edició del plànol.",
+        "nostra_accio": "Aplicat el mateix dia."
+      }
     },
     {
       "id": "poblenou-dues-linies",
@@ -1333,7 +1339,13 @@
           "detall": "El títol general es manté amb coma i només l'etiqueta del filtre es parteix en dues línies. Més feina i un camp més a mantenir."
         }
       ],
-      "recomanacio": "yaml"
+      "recomanacio": "yaml",
+      "resposta": {
+        "data": "2026-12-21",
+        "opcio_xavi": "Amb un punt",
+        "text": "Podem posar un punt, i que salti la línia. No cal mantenir la coma a altres llocs.",
+        "nostra_accio": "Aplicat el mateix dia."
+      }
     },
     {
       "id": "llicencia-credits",
@@ -3331,6 +3343,70 @@
           "url": "https://112books.github.io/guiesbarcelona-elglobusvermell/credits/"
         }
       ]
+    },
+    {
+      "id": "peu-tres-columnes",
+      "ref": "21/12 · Peu de pàgina",
+      "estat": "fet",
+      "titol": "Peu de pàgina nou, en tres columnes, amb el suport de l'Ajuntament",
+      "cita": "el peu de pàgina ho hauria de recollir amb una frase del tipus 'Projecte cofinançat per' i el logo de l'Ajuntament a continuació o a sota.",
+      "context": "El peu antic era una sola fila amb el logo, la llicència, els crèdits, el correu i «Powered by LinuxBCN». Amb la subvenció municipal calia fer-hi constar el suport de l'Ajuntament, i la Mar ens va passar la versió definitiva amb tres columnes.",
+      "resultat": "Fet (21/12): tres columnes. A l'esquerra el logotip d'El Globus Vermell i les dades de l'entitat (El Globus Vermell, associació cultural · Nau Bòstik | Barcelona · www.elglobusvermell.org · info@elglobusvermell.org, que porta a Contacte); al mig «Guies d'Arquitectura i Urbanisme de Barcelona», la llicència (CC BY-SA 4.0, la dels crèdits, tal com ens vas confirmar), els crèdits i les pàgines legals; a la dreta «Amb el suport de:» amb el logotip de l'Ajuntament de Barcelona i «powered by LinuxBCN.com». El text, en el gris que demanàveu (una mica enfosquit perquè passi el contrast d'accessibilitat). Tots els enllaços, subratllats. La signatura de LinuxBCN manté l'efecte de desplegar els serveis en passar-hi el ratolí.",
+      "enllacos": [
+        {
+          "label": "Portada (el peu és a totes les pàgines)",
+          "url": "https://112books.github.io/guiesbarcelona-elglobusvermell/"
+        }
+      ]
+    },
+    {
+      "id": "etiquetes-per-any",
+      "ref": "21/12 · Mapa",
+      "estat": "fet",
+      "titol": "Les etiquetes del filtre de publicacions, ordenades per any d'edició",
+      "cita": "Ordre de les etiquetes: optem per opció a) Per any d'edició del plànol.",
+      "context": "Fins ara les etiquetes de publicacions del filtre del mapa sortien per l'ordre intern del fitxer de dades, no pas per cap criteri visible.",
+      "resultat": "Fet (21/12): ordenades per any d'edició, de la més antiga a la més nova (GATCPAC 2016, Interiors d'illa 2018, Poblenou / 1950-1975 / Mercats 2019, Barceloneta 2020, La Marina 2023, Tàpies 2024, Masies / Biblioteques 2025, New Babylon / 1975-2008 / 2010-2025 2026). Les que comparteixen any mantenen l'ordre de sempre.",
+      "enllacos": [
+        {
+          "label": "Mapa",
+          "url": "https://112books.github.io/guiesbarcelona-elglobusvermell/mapa/"
+        }
+      ]
+    },
+    {
+      "id": "poblenou-punt",
+      "ref": "21/12 · Mapa",
+      "estat": "fet",
+      "titol": "«Poblenou» ja surt en dues línies",
+      "cita": "Poblenou, podem posar un punt, i que salti la línia. No cal mantenir la coma a altres llocs.",
+      "context": "L'etiqueta de Poblenou («El patrimoni industrial del Poblenou, Barcelona») quedava en una sola línia perquè el web parteix el títol pel punt; amb la coma no es partia.",
+      "resultat": "Fet (21/12): el títol passa a «El patrimoni industrial del Poblenou. Barcelona», amb punt, i ja surt en dues línies com la resta. També s'ha canviat al títol de la pàgina del plànol, perquè quedin iguals.",
+      "enllacos": [
+        {
+          "label": "Mapa",
+          "url": "https://112books.github.io/guiesbarcelona-elglobusvermell/mapa/"
+        },
+        {
+          "label": "Plànol del Poblenou",
+          "url": "https://112books.github.io/guiesbarcelona-elglobusvermell/publicacions/poblenou/"
+        }
+      ]
+    },
+    {
+      "id": "botons-colleccio-rodons",
+      "ref": "21/12 · Mapa",
+      "estat": "fet",
+      "titol": "Els botons del filtre de col·lecció, rodons als dos cantons",
+      "cita": "Només em sembla estrany que, en no tenir la (i), el botó queda tallat. No el podem fer complet, rodó als dos cantons?",
+      "context": "Els botons de publicacions porten al costat el cercle d'informació que enllaça a la pàgina del plànol, i per això tenien el cantó dret pla. Els botons de col·lecció i els temes transversals no porten aquest cercle, però havien heretat la mateixa forma i quedaven tallats.",
+      "resultat": "Fet (21/12): el cantó dret pla queda només per als botons que porten el cercle d'informació. Els de col·lecció i els temes transversals tornen a ser rodons als dos cantons.",
+      "enllacos": [
+        {
+          "label": "Mapa",
+          "url": "https://112books.github.io/guiesbarcelona-elglobusvermell/mapa/"
+        }
+      ]
     }
   ],
   "decisions_nostres": [
@@ -3412,6 +3488,22 @@
       "titol": "Tancament del projecte: actualitzar el tauler de revisió",
       "context": "Tasca nostra (LinuxBCN), anotada per Joan l'1/10: quan el web estigui acabat, repassem el tauler perquè hi quedi tot ben explicat — què s'ha fet i amb quina data, què ha quedat pendent i quines decisions s'han pres.",
       "descripcio": "No cal que hi facis res: és la documentació del projecte, que fem nosaltres."
+    },
+    {
+      "id": "estils-text-unificacio",
+      "ref": "21/12 · Tipografia",
+      "titol": "Unificació dels estils de text (proposta de la Mar i en Xavi)",
+      "cita": "1 única font (a excepció de la de la coberta) amb diferents estils: 3 títols amb relació 1.15, 1 format per a paràgraf amb interlineat 1.5x i un format més petit per a crèdits, majúscules, menú lateral, amb relació 1.3x.",
+      "context": "Hi ha molts estils diferents però similars. La Mar i en Xavi proposen deixar-ho en una sola tipografia amb tres famílies d'estil, una distància comuna entre blocs i, si cal, un marge lateral més ample per a biografies i llistats. La proposta numèrica de la Mar és orientativa i els marges queden a criteri nostre.",
+      "descripcio": "Ho hem de revisar amb la Mar abans de tocar res (quedat per al 22/12)."
+    },
+    {
+      "id": "miniatures-llistats",
+      "ref": "21/12 · Llistats",
+      "titol": "Miniatures de foto als llistats de fitxes",
+      "cita": "allà on hi ha llistats de fitxes d'elements... podria aparèixer una miniatura de la foto de l'edifici. Allà on no hi hagués foto, un requadre gris.",
+      "context": "Passa als llistats de les fitxes d'arquitecte i als llistats dins de cada plànol-guia. En Xavi ha fet un muntatge amb Photoshop per donar la idea.",
+      "descripcio": "Pendent de valorar-ho nosaltres i de veure el muntatge. Si es fa, cal mirar-ho al mòbil."
     }
   ]
 }
