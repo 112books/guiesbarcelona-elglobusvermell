@@ -605,7 +605,10 @@ main {
 
 .filtre-btn-wrap { display: inline-flex; align-items: stretch; }
 
-.filtre-btn-wrap .filtre-btn {
+/* El cantó dret pla només quan el botó porta el cercle d'informació al costat;
+   els botons que no en porten (col·leccions, temes) són rodons als dos cantons
+   (Xavi, 21/12/2026). */
+.filtre-btn-wrap.amb-info .filtre-btn {
   border-radius: 2rem 0 0 2rem;
 }
 

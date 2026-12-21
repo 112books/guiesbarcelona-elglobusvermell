@@ -610,6 +610,10 @@
             }
           });
           wrap.appendChild(info);
+          // Només els botons amb el cercle d'informació porten el cantó dret pla
+          // enganxat a la rodona; la resta (col·leccions, temes) són rodons als
+          // dos cantons (Xavi, 21/12/2026).
+          wrap.classList.add('amb-info');
         }
 
         pubsBtns.appendChild(wrap);
