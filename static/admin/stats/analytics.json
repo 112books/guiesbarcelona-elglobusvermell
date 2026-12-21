@@ -1,47 +1,55 @@
 {
-  "generated": "2026-12-20T21:02:41.869862Z",
+  "generated": "2026-12-21T03:50:25.406509Z",
   "period": {
-    "start": "2025-12-20",
-    "end": "2026-12-20"
+    "start": "2025-12-21",
+    "end": "2026-12-21"
   },
-  "total": 1818,
+  "total": 3461,
   "total_unique": 0,
   "hits_by_day": [
     {
       "date": "2026-07-19",
-      "count": 31
+      "count": 39
     },
     {
       "date": "2026-07-20",
-      "count": 8
+      "count": 12
     },
     {
       "date": "2026-07-21",
-      "count": 5
-    },
-    {
-      "date": "2026-07-22",
       "count": 6
     },
     {
-      "date": "2026-07-23",
-      "count": 14
-    },
-    {
-      "date": "2026-07-24",
-      "count": 20
-    },
-    {
-      "date": "2026-07-27",
+      "date": "2026-07-22",
       "count": 8
     },
     {
+      "date": "2026-07-23",
+      "count": 17
+    },
+    {
+      "date": "2026-07-24",
+      "count": 69
+    },
+    {
+      "date": "2026-07-25",
+      "count": 0
+    },
+    {
+      "date": "2026-07-26",
+      "count": 0
+    },
+    {
+      "date": "2026-07-27",
+      "count": 9
+    },
+    {
       "date": "2026-07-28",
-      "count": 61
+      "count": 95
     },
     {
       "date": "2026-07-29",
-      "count": 35
+      "count": 75
     },
     {
       "date": "2026-07-30",
@@ -49,31 +57,43 @@
     },
     {
       "date": "2026-07-31",
-      "count": 8
+      "count": 29
+    },
+    {
+      "date": "2026-08-01",
+      "count": 0
+    },
+    {
+      "date": "2026-08-02",
+      "count": 0
     },
     {
       "date": "2026-08-03",
-      "count": 14
+      "count": 21
     },
     {
       "date": "2026-08-04",
-      "count": 30
+      "count": 38
     },
     {
       "date": "2026-08-05",
-      "count": 27
+      "count": 41
     },
     {
       "date": "2026-08-06",
-      "count": 5
+      "count": 7
     },
     {
       "date": "2026-08-07",
-      "count": 43
+      "count": 68
     },
     {
       "date": "2026-08-08",
       "count": 1
+    },
+    {
+      "date": "2026-08-09",
+      "count": 0
     },
     {
       "date": "2026-08-10",
@@ -85,7 +105,7 @@
     },
     {
       "date": "2026-08-12",
-      "count": 1
+      "count": 2
     },
     {
       "date": "2026-08-13",
@@ -96,32 +116,52 @@
       "count": 1
     },
     {
+      "date": "2026-08-15",
+      "count": 0
+    },
+    {
+      "date": "2026-08-16",
+      "count": 0
+    },
+    {
       "date": "2026-08-17",
-      "count": 48
+      "count": 92
     },
     {
       "date": "2026-08-18",
-      "count": 71
+      "count": 352
     },
     {
       "date": "2026-08-19",
-      "count": 37
+      "count": 96
     },
     {
       "date": "2026-08-20",
-      "count": 13
+      "count": 19
     },
     {
       "date": "2026-08-21",
-      "count": 21
+      "count": 33
     },
     {
       "date": "2026-08-22",
-      "count": 6
+      "count": 8
+    },
+    {
+      "date": "2026-08-23",
+      "count": 0
     },
     {
       "date": "2026-08-24",
-      "count": 17
+      "count": 27
+    },
+    {
+      "date": "2026-08-25",
+      "count": 0
+    },
+    {
+      "date": "2026-08-26",
+      "count": 0
     },
     {
       "date": "2026-08-27",
@@ -129,39 +169,67 @@
     },
     {
       "date": "2026-08-28",
-      "count": 50
+      "count": 96
     },
     {
       "date": "2026-08-29",
-      "count": 14
+      "count": 36
     },
     {
       "date": "2026-08-30",
-      "count": 13
+      "count": 33
     },
     {
       "date": "2026-08-31",
-      "count": 77
+      "count": 166
     },
     {
       "date": "2026-09-01",
-      "count": 10
+      "count": 18
     },
     {
       "date": "2026-09-02",
-      "count": 27
+      "count": 50
     },
     {
       "date": "2026-09-03",
-      "count": 17
+      "count": 40
     },
     {
       "date": "2026-09-04",
       "count": 1
     },
     {
+      "date": "2026-09-05",
+      "count": 0
+    },
+    {
+      "date": "2026-09-06",
+      "count": 0
+    },
+    {
+      "date": "2026-09-07",
+      "count": 0
+    },
+    {
       "date": "2026-09-08",
       "count": 2
+    },
+    {
+      "date": "2026-09-09",
+      "count": 0
+    },
+    {
+      "date": "2026-09-10",
+      "count": 0
+    },
+    {
+      "date": "2026-09-11",
+      "count": 0
+    },
+    {
+      "date": "2026-09-12",
+      "count": 0
     },
     {
       "date": "2026-09-13",
@@ -174,6 +242,14 @@
     {
       "date": "2026-09-15",
       "count": 4
+    },
+    {
+      "date": "2026-09-16",
+      "count": 0
+    },
+    {
+      "date": "2026-09-17",
+      "count": 0
     },
     {
       "date": "2026-09-18",
@@ -189,7 +265,7 @@
     },
     {
       "date": "2026-09-21",
-      "count": 7
+      "count": 14
     },
     {
       "date": "2026-09-22",
@@ -197,11 +273,23 @@
     },
     {
       "date": "2026-09-23",
-      "count": 43
+      "count": 60
+    },
+    {
+      "date": "2026-09-24",
+      "count": 0
     },
     {
       "date": "2026-09-25",
-      "count": 7
+      "count": 16
+    },
+    {
+      "date": "2026-09-26",
+      "count": 0
+    },
+    {
+      "date": "2026-09-27",
+      "count": 0
     },
     {
       "date": "2026-09-28",
@@ -209,19 +297,23 @@
     },
     {
       "date": "2026-09-29",
-      "count": 54
+      "count": 122
     },
     {
       "date": "2026-09-30",
-      "count": 69
+      "count": 104
     },
     {
       "date": "2026-10-01",
-      "count": 11
+      "count": 13
     },
     {
       "date": "2026-10-02",
       "count": 2
+    },
+    {
+      "date": "2026-10-03",
+      "count": 0
     },
     {
       "date": "2026-10-04",
@@ -229,7 +321,11 @@
     },
     {
       "date": "2026-10-05",
-      "count": 21
+      "count": 37
+    },
+    {
+      "date": "2026-10-06",
+      "count": 0
     },
     {
       "date": "2026-10-07",
@@ -241,11 +337,15 @@
     },
     {
       "date": "2026-10-09",
-      "count": 24
+      "count": 72
     },
     {
       "date": "2026-10-10",
       "count": 2
+    },
+    {
+      "date": "2026-10-11",
+      "count": 0
     },
     {
       "date": "2026-10-12",
@@ -253,23 +353,31 @@
     },
     {
       "date": "2026-10-13",
-      "count": 17
+      "count": 27
     },
     {
       "date": "2026-10-14",
-      "count": 28
+      "count": 29
     },
     {
       "date": "2026-10-15",
-      "count": 42
+      "count": 149
     },
     {
       "date": "2026-10-16",
-      "count": 14
+      "count": 16
+    },
+    {
+      "date": "2026-10-17",
+      "count": 0
+    },
+    {
+      "date": "2026-10-18",
+      "count": 0
     },
     {
       "date": "2026-10-19",
-      "count": 5
+      "count": 6
     },
     {
       "date": "2026-10-20",
@@ -277,43 +385,55 @@
     },
     {
       "date": "2026-10-21",
-      "count": 47
+      "count": 79
     },
     {
       "date": "2026-10-22",
-      "count": 38
+      "count": 72
     },
     {
       "date": "2026-10-23",
-      "count": 38
+      "count": 79
     },
     {
       "date": "2026-10-24",
-      "count": 1
+      "count": 7
     },
     {
       "date": "2026-10-25",
-      "count": 2
+      "count": 4
     },
     {
       "date": "2026-10-26",
-      "count": 40
+      "count": 100
+    },
+    {
+      "date": "2026-10-27",
+      "count": 0
     },
     {
       "date": "2026-10-28",
       "count": 1
     },
     {
+      "date": "2026-10-29",
+      "count": 0
+    },
+    {
       "date": "2026-10-30",
-      "count": 6
+      "count": 17
     },
     {
       "date": "2026-10-31",
-      "count": 4
+      "count": 9
+    },
+    {
+      "date": "2026-11-01",
+      "count": 0
     },
     {
       "date": "2026-11-02",
-      "count": 15
+      "count": 21
     },
     {
       "date": "2026-11-03",
@@ -325,51 +445,75 @@
     },
     {
       "date": "2026-11-05",
-      "count": 27
+      "count": 32
     },
     {
       "date": "2026-11-06",
-      "count": 54
+      "count": 92
+    },
+    {
+      "date": "2026-11-07",
+      "count": 0
+    },
+    {
+      "date": "2026-11-08",
+      "count": 0
     },
     {
       "date": "2026-11-09",
-      "count": 6
+      "count": 23
     },
     {
       "date": "2026-11-10",
-      "count": 14
+      "count": 24
+    },
+    {
+      "date": "2026-11-11",
+      "count": 0
     },
     {
       "date": "2026-11-12",
-      "count": 14
+      "count": 54
     },
     {
       "date": "2026-11-13",
-      "count": 7
+      "count": 14
+    },
+    {
+      "date": "2026-11-14",
+      "count": 0
     },
     {
       "date": "2026-11-15",
-      "count": 3
+      "count": 8
     },
     {
       "date": "2026-11-16",
-      "count": 53
+      "count": 96
     },
     {
       "date": "2026-11-17",
-      "count": 35
+      "count": 47
     },
     {
       "date": "2026-11-18",
-      "count": 5
+      "count": 6
     },
     {
       "date": "2026-11-19",
-      "count": 46
+      "count": 82
     },
     {
       "date": "2026-11-20",
       "count": 10
+    },
+    {
+      "date": "2026-11-21",
+      "count": 0
+    },
+    {
+      "date": "2026-11-22",
+      "count": 0
     },
     {
       "date": "2026-11-23",
@@ -377,11 +521,11 @@
     },
     {
       "date": "2026-11-24",
-      "count": 4
+      "count": 8
     },
     {
       "date": "2026-11-25",
-      "count": 2
+      "count": 3
     },
     {
       "date": "2026-11-26",
@@ -392,12 +536,24 @@
       "count": 4
     },
     {
+      "date": "2026-11-28",
+      "count": 0
+    },
+    {
+      "date": "2026-11-29",
+      "count": 0
+    },
+    {
+      "date": "2026-11-30",
+      "count": 0
+    },
+    {
       "date": "2026-12-01",
-      "count": 2
+      "count": 3
     },
     {
       "date": "2026-12-02",
-      "count": 21
+      "count": 24
     },
     {
       "date": "2026-12-03",
@@ -409,7 +565,19 @@
     },
     {
       "date": "2026-12-05",
-      "count": 9
+      "count": 12
+    },
+    {
+      "date": "2026-12-06",
+      "count": 0
+    },
+    {
+      "date": "2026-12-07",
+      "count": 0
+    },
+    {
+      "date": "2026-12-08",
+      "count": 0
     },
     {
       "date": "2026-12-09",
@@ -420,8 +588,20 @@
       "count": 12
     },
     {
+      "date": "2026-12-11",
+      "count": 0
+    },
+    {
       "date": "2026-12-12",
       "count": 1
+    },
+    {
+      "date": "2026-12-13",
+      "count": 0
+    },
+    {
+      "date": "2026-12-14",
+      "count": 0
     },
     {
       "date": "2026-12-15",
@@ -429,25 +609,33 @@
     },
     {
       "date": "2026-12-16",
-      "count": 17
+      "count": 18
     },
     {
       "date": "2026-12-17",
-      "count": 93
+      "count": 115
     },
     {
       "date": "2026-12-18",
-      "count": 27
+      "count": 34
     },
     {
       "date": "2026-12-19",
       "count": 1
+    },
+    {
+      "date": "2026-12-20",
+      "count": 2
+    },
+    {
+      "date": "2026-12-21",
+      "count": 0
     }
   ],
   "hits": [
     {
       "path": "/guiesbarcelona-elglobusvermell",
-      "count": 191
+      "count": 192
     },
     {
       "path": "/guiesbarcelona-elglobusvermell/mapa",
@@ -487,7 +675,7 @@
     },
     {
       "path": "/guiesbarcelona-elglobusvermell/publicacions/poblenou",
-      "count": 34
+      "count": 35
     },
     {
       "path": "/guiesbarcelona-elglobusvermell/publicacions/mercats",
@@ -567,7 +755,7 @@
     }
   ],
   "by_section": {
-    "guiesbarcelona-elglobusvermell": 1319,
+    "guiesbarcelona-elglobusvermell": 1321,
     "mapa-filtre-pub": 312,
     "mapa-info-pub": 60,
     "mapa-filtre-tema": 60,
@@ -659,7 +847,8 @@
       "2026-12-10": 1,
       "2026-12-17": 6,
       "2026-12-18": 3,
-      "2026-12-19": 1
+      "2026-12-19": 1,
+      "2026-12-20": 1
     },
     "/guiesbarcelona-elglobusvermell/mapa": {
       "2026-08-07": 5,
@@ -1078,7 +1267,8 @@
       "2026-11-24": 1,
       "2026-12-04": 1,
       "2026-12-17": 3,
-      "2026-12-18": 1
+      "2026-12-18": 1,
+      "2026-12-20": 1
     },
     "/guiesbarcelona-elglobusvermell/publicacions/mercats": {
       "2026-08-07": 1,
@@ -2177,7 +2367,8 @@
       "2026-12-16": 16,
       "2026-12-17": 71,
       "2026-12-18": 18,
-      "2026-12-19": 1
+      "2026-12-19": 1,
+      "2026-12-20": 2
     },
     "mapa-filtre-pub": {
       "2026-07-19": 14,
@@ -2396,7 +2587,7 @@
     {
       "name": "112books.github.io/guiesbarcelona-elglobusvermell/mapa",
       "id": "112books.github.io/guiesbarcelona-elglobusvermell/mapa",
-      "count": 431
+      "count": 432
     },
     {
       "name": "112books.github.io/guiesbarcelona-elglobusvermell/arquitectes",
@@ -2406,7 +2597,7 @@
     {
       "name": "112books.github.io/guiesbarcelona-elglobusvermell/en-paper",
       "id": "112books.github.io/guiesbarcelona-elglobusvermell/en-paper",
-      "count": 230
+      "count": 231
     },
     {
       "name": "112books.github.io/guiesbarcelona-elglobusvermell/presentacio",
@@ -2482,406 +2673,6 @@
       "name": "112books.github.io/guiesbarcelona-elglobusvermell/credits",
       "id": "112books.github.io/guiesbarcelona-elglobusvermell/credits",
       "count": 18
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/publicacions/barceloneta",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/publicacions/barceloneta",
-      "count": 14
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/casa-bloc",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/casa-bloc",
-      "count": 13
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/admin/revisio/arquitectes-orfes.html",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/admin/revisio/arquitectes-orfes.html",
-      "count": 13
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/portada-test",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/portada-test",
-      "count": 10
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/placa-dolors-piera-isabel-vila",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/placa-dolors-piera-isabel-vila",
-      "count": 9
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/parc-de-lestacio-del-nord",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/parc-de-lestacio-del-nord",
-      "count": 9
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/torres-doficines-trade",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/torres-doficines-trade",
-      "count": 9
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/biblioteca-joan-miro",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/biblioteca-joan-miro",
-      "count": 9
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/torre-mare-nostrum",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/torre-mare-nostrum",
-      "count": 8
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/accessibilitat",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/accessibilitat",
-      "count": 8
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/arquitectes/raimon-duran-i-reynals",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/arquitectes/raimon-duran-i-reynals",
-      "count": 8
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/pavello-de-la-republica-biblioteca-crai-ub",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/pavello-de-la-republica-biblioteca-crai-ub",
-      "count": 8
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/casa-josep-torras",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/casa-josep-torras",
-      "count": 7
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/jardins-de-carme-biada",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/jardins-de-carme-biada",
-      "count": 7
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/ferroestructura-numero-5-o-sideroploide-als-homes-de-la-mar",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/ferroestructura-numero-5-o-sideroploide-als-homes-de-la-mar",
-      "count": 7
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/arquitectes/aeb",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/arquitectes/aeb",
-      "count": 6
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/publicacions/marina",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/publicacions/marina",
-      "count": 6
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/biblioteca-montserrat-abello",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/biblioteca-montserrat-abello",
-      "count": 5
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/admin/guia",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/admin/guia",
-      "count": 5
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/mercat-de-santa-caterina-i-habitatges-per-ancians",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/mercat-de-santa-caterina-i-habitatges-per-ancians",
-      "count": 5
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/mercat-dels-encants-fira-de-bellcaire",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/mercat-dels-encants-fira-de-bellcaire",
-      "count": 5
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/jardins-de-can-culleres",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/jardins-de-can-culleres",
-      "count": 5
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/ateneu-de-fabricacio-de-gracia",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/ateneu-de-fabricacio-de-gracia",
-      "count": 5
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/mutua-metallurgica",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/mutua-metallurgica",
-      "count": 5
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/cooperativa-pau-i-justicia-sala-beckett",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/cooperativa-pau-i-justicia-sala-beckett",
-      "count": 5
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/reforma-i-ampliacio-del-museu-picasso",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/reforma-i-ampliacio-del-museu-picasso",
-      "count": 5
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/jardins-del-doctor-pla-i-armengol",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/jardins-del-doctor-pla-i-armengol",
-      "count": 5
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/arquitectes/josep-llu%C3%ADs-sert-i-l%C3%B3pez",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/arquitectes/josep-llu%C3%ADs-sert-i-l%C3%B3pez",
-      "count": 5
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/museu-can-framis-i-jardins-de-miquel-marti-i-pol",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/museu-can-framis-i-jardins-de-miquel-marti-i-pol",
-      "count": 4
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/admin",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/admin",
-      "count": 4
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/cosmocaixa-barcelona",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/cosmocaixa-barcelona",
-      "count": 4
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/xemeneia-de-buigas-i-samso",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/xemeneia-de-buigas-i-samso",
-      "count": 4
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/mitgera-dels-objectes",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/mitgera-dels-objectes",
-      "count": 4
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/arquitectes/baas-arquitectura",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/arquitectes/baas-arquitectura",
-      "count": 4
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/arquitectes/manuel-baldrich-tibau",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/arquitectes/manuel-baldrich-tibau",
-      "count": 4
-    },
-    {
-      "name": "Google",
-      "id": "Google",
-      "count": 3
-    },
-    {
-      "name": "github.com",
-      "id": "github.com",
-      "count": 3
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements",
-      "count": 3
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/mercat-de-la-guineueta",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/mercat-de-la-guineueta",
-      "count": 3
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/escola-thau",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/escola-thau",
-      "count": 3
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/mercat-de-sant-antoni",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/mercat-de-sant-antoni",
-      "count": 3
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/institut-frances",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/institut-frances",
-      "count": 3
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/arquitectes/toyo-ito-associates-i-%C3%B3scar-tusquets-/-straddle3",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/arquitectes/toyo-ito-associates-i-%C3%B3scar-tusquets-/-straddle3",
-      "count": 3
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/aulari-i-bar-per-a-la-facultat-de-dret",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/aulari-i-bar-per-a-la-facultat-de-dret",
-      "count": 3
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/edifici-collage-centre-cultural-teresa-pamies",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/edifici-collage-centre-cultural-teresa-pamies",
-      "count": 3
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/habitatges-mas-de-roda",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/habitatges-mas-de-roda",
-      "count": 3
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/torre-velez",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/torre-velez",
-      "count": 3
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/biblioteca-les-roquetes-rafa-juncadella",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/biblioteca-les-roquetes-rafa-juncadella",
-      "count": 3
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/casa-xalet-passatge-roserar",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/casa-xalet-passatge-roserar",
-      "count": 3
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/poliesportiu-municipal-camp-del-ferro",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/poliesportiu-municipal-camp-del-ferro",
-      "count": 3
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/industrias-deslite",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/industrias-deslite",
-      "count": 3
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/tallers-oliva-artes",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/tallers-oliva-artes",
-      "count": 3
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/arquitectes/a.-espejo",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/arquitectes/a.-espejo",
-      "count": 3
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/arquitectes/mbm-arquitectes",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/arquitectes/mbm-arquitectes",
-      "count": 3
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/publicacions/tapies",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/publicacions/tapies",
-      "count": 3
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/casa-unifamiliar-placa-mons",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/casa-unifamiliar-placa-mons",
-      "count": 3
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/temes/espai-public",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/temes/espai-public",
-      "count": 3
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/ca/elements/edifici-dhabitatges-i-oficines-can-bruixa",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/ca/elements/edifici-dhabitatges-i-oficines-can-bruixa",
-      "count": 3
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/biblioteca-publica-arus",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/biblioteca-publica-arus",
-      "count": 3
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/grup-escolar-blanquerna",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/grup-escolar-blanquerna",
-      "count": 3
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/jardins-dagusti-centelles",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/jardins-dagusti-centelles",
-      "count": 3
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/masia-torre-del-rellotge",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/masia-torre-del-rellotge",
-      "count": 3
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/facultat-de-dret",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/facultat-de-dret",
-      "count": 3
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/casa-fulla",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/casa-fulla",
-      "count": 3
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/arquitectes/%C3%B2scar-tusquets-blanca",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/arquitectes/%C3%B2scar-tusquets-blanca",
-      "count": 3
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/esglesia-de-sant-miquel-del-port",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/esglesia-de-sant-miquel-del-port",
-      "count": 2
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/mercat-de-lesseps",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/mercat-de-lesseps",
-      "count": 2
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/seu-central-de-la-diputacio-de-barcelona",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/seu-central-de-la-diputacio-de-barcelona",
-      "count": 2
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/hotel-w-barcelona",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/hotel-w-barcelona",
-      "count": 2
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/xemeneia-de-la-ram",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/xemeneia-de-la-ram",
-      "count": 2
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/portada-alternativa",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/portada-alternativa",
-      "count": 2
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/fabrica-de-joan-guell",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/fabrica-de-joan-guell",
-      "count": 2
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/arquitectes/antoni-casellas",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/arquitectes/antoni-casellas",
-      "count": 2
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/skate-park-mar-bella",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/skate-park-mar-bella",
-      "count": 2
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/centre-kalida",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/centre-kalida",
-      "count": 2
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/eixos-verds-de-leixample-superilla",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/eixos-verds-de-leixample-superilla",
-      "count": 2
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/masia-can-castello",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/masia-can-castello",
-      "count": 2
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/caixaforum",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/caixaforum",
-      "count": 2
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/edifici-dhabitatges-socials",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/edifici-dhabitatges-socials",
-      "count": 2
-    },
-    {
-      "name": "112books.github.io/guiesbarcelona-elglobusvermell/elements/jardins-de-la-torre-de-les-aigues",
-      "id": "112books.github.io/guiesbarcelona-elglobusvermell/elements/jardins-de-la-torre-de-les-aigues",
-      "count": 2
     }
   ]
 }
