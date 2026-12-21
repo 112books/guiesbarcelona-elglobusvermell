@@ -22,7 +22,11 @@ També us pot passar si mireu l'adreça antiga, guiesbarcelona.elglobusvermell.o
 
 Dues coses que us poden estranyar i que són normals: Tàpies i New Babylon no tenen punts al mapa perquè són itineraris d'art, només hi surt l'etiqueta amb el seu color; i els punts que pertoquen a més d'un plànol poden sortir amb el color d'un dels dos.
 
-Ens confirmeu que es veuen bé, i si és així ho donem per tancat? I, quan pugueu, els dos dubtes que us vam passar abans (l'ordre de les etiquetes i com partim «Poblenou» en dues línies).
+Al mateix mapa trobareu també el filtre per col·lecció que ens vas demanar: surt entre PUBLICACIONS i TEMES TRANSVERSALS, amb els botons Etapes, Usos, Barris i Art. En clicar-ne un s'encenen les publicacions d'aquella col·lecció i s'apaguen la resta, només n'hi pot haver una d'activa a la vegada, i en tornar-lo a clicar es desactiva. Els botons són grisos i no porten el cercle d'informació, tal com ho vas descriure. Valoreu-lo també, si us plau.
+
+Ens confirmeu que es veuen bé les dues coses, i si és així ho donem per tancat? I, quan pugueu, els dos dubtes que us vam passar abans (l'ordre de les etiquetes i com partim «Poblenou» en dues línies).
+
+Ah, i una cosa pràctica: avui al matí estem fora i fins a la tarda no podrem tocar res. Si ens contesteu i no veieu moviment, no us estranyi: hi tornem a la tarda i ho mirem tot. Disculpeu la demora. Seguim esperant també els altres dos correus que ens vas dir que ens enviaries (el del peu de pàgina i el del format d'alguns textos); aquesta tarda els mirem.
 
 Gràcies!
 
