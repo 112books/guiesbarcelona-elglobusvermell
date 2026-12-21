@@ -107,9 +107,11 @@
       return offsets;
     }
 
-    // R3/M3 — prova ?pins=multicolor: un sol pin partit en meitats (2 plànols)
-    // o en pastís (3 o més) en comptes de cercles separats. Només per comparar.
-    var pinsMulti = new URLSearchParams(window.location.search).get('pins') === 'multicolor';
+    // R3/M3 — els punts que pertanyen a més d'un plànol es pinten amb un sol
+    // pin partit en meitats (2 plànols) o en pastís (3 o més), amb els colors
+    // dels seus plànols (Xavi, qüestionari 21/10, confirmat el 21/12/2026:
+    // «serien pastissos de diversos colors»). Abans era una prova darrere de
+    // ?pins=multicolor; ara és el comportament de sempre.
     var patronsPins = {};
     function fillMulti(slugs) {
       var id = 'pin-' + slugs.join('--').replace(/[^a-z0-9-]/gi, '');
@@ -119,8 +121,10 @@
     function creaPatronsPins() {
       var svg = mapaEl.querySelector('.leaflet-overlay-pane svg');
       if (!svg) return;
+      if (svg.querySelector('defs.pins-multicolor')) return; // ja els ha creat
       var NS = 'http://www.w3.org/2000/svg';
       var defs = document.createElementNS(NS, 'defs');
+      defs.setAttribute('class', 'pins-multicolor');
       Object.keys(patronsPins).forEach(function (id) {
         var colors = patronsPins[id];
         var pat = document.createElementNS(NS, 'pattern');
@@ -142,10 +146,6 @@
         defs.appendChild(pat);
       });
       svg.insertBefore(defs, svg.firstChild);
-      var b = document.createElement('div');
-      b.className = 'ample-badge';
-      b.innerHTML = 'Prova: pins multicolor (' + Object.keys(patronsPins).length + ' combinacions) · <a href="?">veure com és ara</a>';
-      document.body.appendChild(b);
     }
 
     var allMarkers = [];
@@ -157,7 +157,7 @@
       var circles = [];
       var featureGroup = L.featureGroup();
 
-      if (pinsMulti && publis.length > 1) {
+      if (publis.length > 1) {
         var cm = L.circleMarker([lat, lng], markerOpts(fillMulti(publis), 7));
         cm._pubSlug = publis[0];
         circles.push(cm);
@@ -207,7 +207,7 @@
 
     // ── Zoom inicial ─────────────────────────────────────────────────────
     var group = L.featureGroup(allMarkers).addTo(map);
-    if (pinsMulti) map.whenReady(function () { setTimeout(creaPatronsPins, 0); });
+    map.whenReady(function () { setTimeout(creaPatronsPins, 0); });
 
     // ── Accessibilitat: marcadors navegables per teclat ──────────────────
     // Cada circleMarker rep tabindex, role i aria-label; Enter/Espai obre
