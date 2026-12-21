@@ -1,6 +1,6 @@
 {
-  "actualitzat": "2026-12-21T09:35",
-  "intro": "21/12/2026: aplicats els 13 colors de la paleta oficial que ens ha enviat Xavi als pins del mapa i a les etiquetes de publicacions, i afegit al mapa un bloc nou per filtrar les publicacions per col·lecció (etapes, usos, barris i art), excloent: només una col·lecció activa alhora. Queden obertes dues preguntes que li hem enviat per correu: amb quin criteri s'ordenen les etiquetes de publicacions i com partim «Poblenou» en dues línies. · 17/12/2026 (tarda): les dues columnes només s'apliquen als plànols-guia; els temes transversals i les fitxes d'arquitectes tornen a la disposició d'abans (ho va fer notar en Xavi). 17/12/2026 (tarda): aplicades les 11 portades retallades a la columna esquerra dels plànols (el carrusel continua amb la portada sencera) i afegit el títol del plànol a dalt de l'índex d'aquesta columna, que ara queda sempre visible mentre es navega. Donat per fet el bug de l'índex lateral, que Xavi ha confirmat. · 17/12/2026: Xavi aclareix per correu els dubtes del 16/12 sobre els plànols nous. Confirma que Arq. 2010-2025 ↔ «09-25» i Arq. 1975-2008 ↔ «76-08» són els mateixos, i que Barceloneta, Mercats, Tàpies i La Marina no s'han reeditat (mantenim PDF i portada actuals). També aclareix que la fletxa de l'índex en paper no cal posar-la encara: el problema real és un altre (l'índex lateral queda tallat per la portada en plànols amb molts temes, p. ex. 75-08). S'ha obert una decisió nova. · 17/11/2026: el renom automàtic ja és a producció i les pàgines d'arquitecte amb «&» al nom ja surten sempre amb els seus edificis. · 16/11/2026: (1) el tauler torna a obrir-se sencer i la dels 92 noms d'arquitecte ja porta a la llista per validar; (2) aplicats els canvis de disseny de la reunió: fora les línies verticals, fora la franja de color dels plànols, portada sense «la seva»; (3) el peu de la fitxa ja retalla els títols llargs i es passa amb les fletxes del teclat; (4) el llistat d'elements ha tornat a les pàgines de plànol i de tema. A sota, a «Decisions», hi ha els dubtes que et volem preguntar per correu.",
+  "actualitzat": "2026-12-21T09:55",
+  "intro": "21/12/2026: passada la pàgina de crèdits al text de Xavi (fotografies a part dels continguts, col·laboració de l'ITB, servidor Hetzner ja concretat). Hem mantingut la llicència CC BY-SA 4.0 perquè el seu text diu BY-SA-NC i cal aclarir-ho. Obert també el criteri d'ordenació de les etiquetes i com partim «Poblenou». · 21/12/2026: aplicats els 13 colors de la paleta oficial que ens ha enviat Xavi als pins del mapa i a les etiquetes de publicacions, i afegit al mapa un bloc nou per filtrar les publicacions per col·lecció (etapes, usos, barris i art), excloent: només una col·lecció activa alhora. Queden obertes dues preguntes que li hem enviat per correu: amb quin criteri s'ordenen les etiquetes de publicacions i com partim «Poblenou» en dues línies. · 17/12/2026 (tarda): les dues columnes només s'apliquen als plànols-guia; els temes transversals i les fitxes d'arquitectes tornen a la disposició d'abans (ho va fer notar en Xavi). 17/12/2026 (tarda): aplicades les 11 portades retallades a la columna esquerra dels plànols (el carrusel continua amb la portada sencera) i afegit el títol del plànol a dalt de l'índex d'aquesta columna, que ara queda sempre visible mentre es navega. Donat per fet el bug de l'índex lateral, que Xavi ha confirmat. · 17/12/2026: Xavi aclareix per correu els dubtes del 16/12 sobre els plànols nous. Confirma que Arq. 2010-2025 ↔ «09-25» i Arq. 1975-2008 ↔ «76-08» són els mateixos, i que Barceloneta, Mercats, Tàpies i La Marina no s'han reeditat (mantenim PDF i portada actuals). També aclareix que la fletxa de l'índex en paper no cal posar-la encara: el problema real és un altre (l'índex lateral queda tallat per la portada en plànols amb molts temes, p. ex. 75-08). S'ha obert una decisió nova. · 17/11/2026: el renom automàtic ja és a producció i les pàgines d'arquitecte amb «&» al nom ja surten sempre amb els seus edificis. · 16/11/2026: (1) el tauler torna a obrir-se sencer i la dels 92 noms d'arquitecte ja porta a la llista per validar; (2) aplicats els canvis de disseny de la reunió: fora les línies verticals, fora la franja de color dels plànols, portada sense «la seva»; (3) el peu de la fitxa ja retalla els títols llargs i es passa amb les fletxes del teclat; (4) el llistat d'elements ha tornat a les pàgines de plànol i de tema. A sota, a «Decisions», hi ha els dubtes que et volem preguntar per correu.",
   "decisions": [
     {
       "id": "b2-edifici-original",
@@ -1334,6 +1334,28 @@
         }
       ],
       "recomanacio": "yaml"
+    },
+    {
+      "id": "llicencia-credits",
+      "ref": "21/12 · Crèdits",
+      "estat": "pendent",
+      "titol": "Quina és la llicència dels continguts: BY-SA 4.0 o BY-NC-SA 4.0?",
+      "cita": "Drets: CC BY-SA-NC 4.0 (Reconeixement – No comercial – Compartir igual)",
+      "context": "El text de crèdits que ens acaba de passar en Xavi diu «CC BY-SA-NC 4.0». La llicència que hi ha ara al web és CC BY-SA 4.0 a tot arreu (peu de pàgina, pàgina de llicència i avís legal), i les fotografies van a part amb CC BY-NC 4.0. «BY-SA-NC» no és cap llicència de Creative Commons: la que existeix és BY-NC-SA (Reconeixement-NoComercial-CompartirIgual). Va confirmada per l'equip el 30/9 com a BY-SA, i afegir-hi el No comercial afecta qui pot reutilitzar els textos.",
+      "descripcio": "Cal que l'equip confirmi quina és la llicència dels textos del web. Si passa a ser No comercial, cal canviar-la també al peu de pàgina, a la pàgina de llicència i a l'avís legal, que ara diuen BY-SA 4.0.",
+      "opcions": [
+        {
+          "id": "by-sa",
+          "label": "Deixar-ho com està: CC BY-SA 4.0 (recomanat)",
+          "detall": "És el que va confirmar l'equip el 30/9 i el que diu tot el web ara. Els textos es poden reutilitzar fins i tot comercialment, citant-ne l'autoria i amb la mateixa llicència. Les fotografies continuen a part amb CC BY-NC 4.0."
+        },
+        {
+          "id": "by-nc-sa",
+          "label": "Canviar els textos a CC BY-NC-SA 4.0",
+          "detall": "Afegeix «No comercial» als textos. Cal canviar el peu de pàgina, la pàgina de llicència i l'avís legal, que ara diuen BY-SA 4.0."
+        }
+      ],
+      "recomanacio": "by-sa"
     }
   ],
   "canvis": [
@@ -3293,6 +3315,20 @@
         {
           "label": "Mapa amb el filtre per col·lecció",
           "url": "https://112books.github.io/guiesbarcelona-elglobusvermell/mapa/"
+        }
+      ]
+    },
+    {
+      "id": "pagina-credits",
+      "ref": "21/12 · Crèdits",
+      "estat": "fet",
+      "titol": "Pàgina de crèdits posada al dia amb el text de Xavi",
+      "context": "Xavi ens ha passat el text dels crèdits amb canvis respecte del que teníem: separen els continguts dels plànols-guia de les fotografies, s'afegeix la col·laboració de l'ITB i es concreta qui signa el disseny i desenvolupament web.",
+      "resultat": "Fet (21/12): aplicat el text de Xavi. (1) «Continguts dels plànols guia (textos, plànols i il·lustracions)» i, a part, «Fotografies: El Globus Vermell, llevat dels casos en què s'indiqui expressament una altra autoria al peu de foto». (2) Nova línia de col·laboració: Francesc Lara (professor), Denis Coello i Angel Sardinha (alumnes) de l'Institut de Tecnologia de Barcelona (ITB). (3) «Disseny i desenvolupament web: Joan Martínez i Serres — LinuxBCN» (abans deia «Redisseny i...»); es manté el crèdit del disseny original del 2006 de Jorge Vitoria Rubio, que a la seva llista no hi era. (4) A «Fonts de dades» s'ha posat la seva frase («els textos són d'elaboració pròpia; les fonts s'indiquen a cada publicació») i s'han mantingut els enllaços a Arquitectura Catalana i Viquipèdia de les fitxes d'arquitecte. (5) «Servidor», que estava pendent de definir, ja diu el que hi ha: un VPS de Hetzner amb Debian i YunoHost, gestionat per Virtubio.net. Nota: la llicència del seu text diu CC BY-SA-NC 4.0 i no s'ha aplicat, perquè el peu, la pàgina de llicència i l'avís legal diuen CC BY-SA 4.0 i les fotos CC BY-NC 4.0 (vegeu la decisió oberta).",
+      "enllacos": [
+        {
+          "label": "Pàgina de crèdits",
+          "url": "https://112books.github.io/guiesbarcelona-elglobusvermell/credits/"
         }
       ]
     }
