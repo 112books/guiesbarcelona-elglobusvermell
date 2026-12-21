@@ -534,7 +534,12 @@
         });
       });
 
-      Object.keys(pubs).forEach(function (slug) {
+      // Ordre de les etiquetes: per any d'edició (Xavi, 21/12/2026). L'ordre
+      // arriba de list.html (window.PUBLICACIONS_ORDRE); si faltés algun slug,
+      // es queda al final en l'ordre de les claus.
+      var ordrePubs = (window.PUBLICACIONS_ORDRE || []).filter(function (s) { return pubs[s]; });
+      Object.keys(pubs).forEach(function (s) { if (ordrePubs.indexOf(s) < 0) ordrePubs.push(s); });
+      ordrePubs.forEach(function (slug) {
         var wrap = document.createElement('div');
         wrap.className = 'filtre-btn-wrap';
         wrap.style.setProperty('--pub-color', pubs[slug].color || '#888');

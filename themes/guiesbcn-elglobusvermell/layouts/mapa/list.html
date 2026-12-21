@@ -38,6 +38,19 @@
   {{ end }}
 {{ end }}
 
+{{/* Ordre de les etiquetes del filtre de publicacions: per any d'edició
+     (Xavi, 21/12/2026). Els que comparteixen any queden en l'ordre del YAML. */}}
+{{ $pubsOrdre := slice }}
+{{ range $i, $p := hugo.Data.publicacions }}
+  {{ if $p.estat_app.a_app }}
+    {{ $any := "0000" }}
+    {{ with findRE `[0-9]{4}` (printf "%v" $p.edicio) }}{{ $any = index . 0 }}{{ end }}
+    {{ $pubsOrdre = $pubsOrdre | append (dict "clau" (printf "%s-%03d" $any $i) "slug" $p.slug) }}
+  {{ end }}
+{{ end }}
+{{ $pubsOrdreSlugs := slice }}
+{{ range sort $pubsOrdre "clau" }}{{ $pubsOrdreSlugs = $pubsOrdreSlugs | append .slug }}{{ end }}
+
 {{ $temesData := slice }}
 {{ range hugo.Data.temes_transversals }}
   {{ $url := "" }}
@@ -66,6 +79,7 @@
 <script>
 window.MAPA_PUNTS         = {{ $punts        | jsonify | safeJS }};
 window.PUBLICACIONS       = {{ $pubsData     | jsonify | safeJS }};
+window.PUBLICACIONS_ORDRE = {{ $pubsOrdreSlugs | jsonify | safeJS }};
 window.TEMES_TRANSVERSALS = {{ $temesData    | jsonify | safeJS }};
 window.COLLECCIONS        = {{ $colleccions  | jsonify | safeJS }};
 </script>
