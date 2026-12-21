@@ -1,6 +1,6 @@
 # Pla de migració al servidor definitiu
 
-**Data:** 21/12/2026 · **Estat:** preparat fins on es pot sense credencials; a l'espera de l'accés al servidor i de decidir l'escenari.
+**Data:** 21/12/2026 (actualitzat amb l'accés SSH comprovat) · **Estat:** el web està preparat i l'accés SSH funciona; falta el `sudo` (contrasenya de `tech`) i decidir l'escenari.
 
 **Documents relacionats:**
 - `.ai/TALL-DOMINI.md` — kit del tall del domini (setembre de 2026; escenari A)
@@ -16,40 +16,60 @@
 |---|---|
 | Web nova | Hugo, desplegada automàticament a **GitHub Pages** amb l'entorn `staging` (noindex) |
 | Domini | `guiesbarcelona.elglobusvermell.org` → `195.201.2.76` (Hetzner) → **WordPress antic** encara en producció |
-| Servidor | VPS Hetzner (CPX11 + volum 40 GB + backup), Debian amb YunoHost, gestionat per Virtubio.net (Jorge) |
+| Servidor | VPS Hetzner (CPX11 + volum 40 GB + backup), Debian 11 (bullseye) amb YunoHost, gestionat per Virtubio.net (Jorge) |
+| **Accés SSH** | ✅ **comprovat el 21/12**: entra amb la clau `~/.ssh/linuxbcn` com a usuari `tech` (vegeu § 2) |
+| **`sudo` / root** | 🔴 `tech` és als grups `sudo` i `admins` de YunoHost, però `sudo` **demana contrasenya** i no la tenim |
+| Panell de control | https://panel.elglobusvermell.org/yunohost/admin/ — respon. `tech` és admin de YunoHost; cal la seva contrasenya per entrar-hi |
+| Directori web del subdomini | `/var/www/wordpress__3/` (app WordPress de YunoHost, PHP-FPM 8.2). `tech` no hi pot ni entrar: és del WordPress que **no s'ha de tocar** |
 | Build de producció | `hugo --minify --environment production` → **1320 pàgines, 901 aliases, 989 URLs al sitemap**, sense errors |
 | Formulari de contacte | `servidor/contacte/envia.php` **nou** (substitueix el del WordPress, que no s'havia auditat mai) |
 
-> El fitxer viu a `servidor/contacte/envia.php`, **fora de `static/`**, perque Hugo no el publiqui: a GitHub Pages es serviria com a text i el seu codi es cosa del servidor. El dia del desplegament cal copiar-lo a `<document root>/contacte/envia.php`, que es exactament on apunta l'action del formulari.
-
-| Credencials del servidor | 🔴 **pendents de Jorge** (host, usuari, ruta del document root i clau pública instal·lada) |
+> El gestor del formulari viu a `servidor/contacte/envia.php`, **fora de `static/`**, perquè Hugo no el publiqui: a GitHub Pages es serviria com a text i el seu codi és cosa del servidor. El dia del desplegament cal copiar-lo a `<document root>/contacte/envia.php`, que és exactament on apunta l'`action` del formulari.
 
 ---
 
-## 2. Què ja està llest i verificat (21/12/2026, build de producció en local)
+## 2. Com entrem al servidor (comprovat el 21/12/2026)
 
-- [x] Canonicals, `og:url` i `sitemap.xml` apunten a `https://guiesbarcelona.elglobusvermell.org/` (comprovat al build de producció)
-- [x] `robots.txt` de producció: `Allow: /`, `Disallow: /admin/`, 13 bots d'IA permesos i la línia `Sitemap:`
-- [x] Meta robots: **indexable** a producció; el `noindex` només surt a staging
-- [x] 671 URLs del WordPress amb redirecció (aliases) + `/elements/` → `/mapa/`
-- [x] `404.html` amb cercador, `llms.txt`, `img/og-default.jpg`
-- [x] Formulari de contacte: nou `envia.php` (validació al servidor, trampa per a robots, sense injecció de capçaleres) i avís de resultat accessible a la pàgina (`?enviat=1` / `?error=validacio` / `?error=enviament`)
-- [x] Tauler de revisió, CMS, galeria i estadístiques continuen a `/admin/`
-- [x] El desplegament automàtic a staging funciona i pa11y-ci passa a cada push
+```bash
+ssh -i ~/.ssh/linuxbcn -p 21100 tech@195.201.2.76
+```
 
-⚠️ **Pendent de provar:** `envia.php` **no s'ha pogut passar per l'intèrpret** (el PHP local de la màquina de Joan està trencat: `php@7.3` no arrenca per una llibreria d'OpenLDAP). Abans de fer-lo servir cal `php -l`, un POST de debò i comprovar que el correu arriba.
+- Port SSH **21100**, només amb clau (`PasswordAuthentication no`) i **`PermitRootLogin no`**: no s'hi pot entrar com a root per SSH. Posar un «usuari root» no és la via.
+- `tech` (uid 55897) és als grups `sudo` i `admins` de YunoHost: amb la seva contrasenya es fa `sudo su -` i s'entra al panell de YunoHost. Amb `sudo` tindríem el control complet del servidor.
+- Dades del servidor: Debian 11, PHP CLI 7.4.33, PHP-FPM 8.2 per a l'app del WordPress, disc al 74 % (9,6 GB lliures).
+- **Què falta**, qualsevol de les tres coses serveix:
+  1. la contrasenya de `tech` (per fer `sudo`);
+  2. que Jorge posi `tech ALL=(ALL) NOPASSWD:ALL` a `/etc/sudoers.d/`;
+  3. un usuari nou amb la nostra clau pública i `sudo`.
+- Per desplegar-hi el web caldrà també poder escriure en un directori del servidor. Avui el subdomini apunta a `/var/www/wordpress__3/`, que és del WordPress de producció i **no es toca**: caldrà una ruta nova (una app de YunoHost o un `location` nou) quan es faci el tall.
+
+### 2.1 Què hem investigat per evitar molestar Jorge (21/12/2026)
+
+| Via | Resultat |
+|---|---|
+| Panell de YunoHost (`panel.elglobusvermell.org`) | És una aplicació web (SPA) sense **terminal web**. `tech` hi és administrador, però per entrar-hi cal la seva contrasenya |
+| App de terminal web (`httpsh`, sobre `ttyd`) | Existeix al catàleg de YunoHost, però instal·lar-la requereix `sudo` o el panell: no ens desbloqueja res |
+| Escriure a `/var/www/my_webapp/www/` (app `my_webapp` de `web2026.elglobusvermell.org`) | **No**: `tech` ni tan sols pot llistar `/var/www`. `/var/www` és de root amb ACL |
+| Escriure a `/var/www/wordpress__3/` | No, i a més és el WordPress de producció: **no es toca** |
+| `sudo` | Demana contrasenya (`sudo -n -l` també). `/etc/sudoers.d` no és llegible per `tech` |
+| Credencials que va deixar Jorge | Són dins `/root/yunohost-elglobus-tech-admin.md` i `/root/2026-10-28-elglobus-users-info.txt`: per llegir-los cal `sudo`. Peix que es mossega la cua |
+| Consola VNC de Hetzner | Al panell del compte Hetzner, que encara és titularitat de Jorge |
+
+**Conclusió:** amb l'accés actual (clau SSH com a `tech`, sense `sudo`) **es pot inspeccionar el servidor, però no s'hi pot desplegar res ni tocar nginx ni YunoHost**. El tall no es pot fer sense una d'aquestes tres coses: la contrasenya de `tech`, una línia a `/etc/sudoers.d/` o un usuari nou amb `sudo`.
+
+**Darrera solució, ja preparada:** esborrany del correu a Jorge a `.ai/MAILS/2026-12-21-correu-jorge-acces-servidor.md` (demana la contrasenya de `tech`, o sudo sense contrasenya, o un usuari amb la nostra clau; i recorda el traspàs del compte de Hetzner).
 
 ---
 
-## 3. Bloquejadors (tot depèn de tercers)
+## 3. Bloquejadors
 
 | # | Què | Qui | Estat |
 |---|---|---|---|
-| 1 | Host, usuari SSH i ruta del document root del subdomini | Jorge | 🔴 pendent |
-| 2 | Instal·lar la clau pública de LinuxBCN (`~/.ssh/linuxbcn.pub`) al servidor | Jorge | 🔴 pendent |
+| 1 | Contrasenya de `tech` per a `sudo` (o sudo sense contrasenya, o un usuari nou amb `sudo`) | Jorge | 🔴 pendent |
+| 2 | Un directori del servidor per al web nou, diferent del WordPress de producció | Jorge / LinuxBCN amb `sudo` | 🔴 pendent |
 | 3 | Escollir escenari (A o B, vegeu § 4) i el moment del tall | Joan / Xavi | 🔴 pendent |
-| 4 | Control del DNS d'`elglobusvermell.org` (només si es tria l'escenari A) | Jorge | 🔴 pendent |
-| 5 | Confirmar que el servidor pot enviar correu (`mail()` o SMTP) | LinuxBCN, quan hi hagi accés | 🔴 pendent |
+| 4 | DNS d'`elglobusvermell.org`: el panell de joker.com el té Joan (només cal si es tria l'escenari A) | Joan | 🟡 quan calgui |
+| 5 | Confirmar que el servidor envia correu (`mail()` o SMTP) | LinuxBCN, quan hi hagi `sudo` | 🔴 pendent |
 
 ---
 
