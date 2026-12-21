@@ -188,7 +188,7 @@ Llegenda: ✅ Fet | 🔄 En curs | ⏳ Pendent | 🔴 Bloquejat (espera info ext
 - ⏳ `analytics.json` públic: restringir o eliminar un cop migrat (**espera Dinahosting**)
 - ⏳ Headers HTTP (CSP, X-Frame-Options, HSTS): migrar hosting a Vercel/Netlify o Cloudflare CDN frontal (**espera Dinahosting**)
 - ⏳ DMARC/SPF/DKIM: configurar si s'envien emails des del domini (**espera Dinahosting**)
-- ⏳ Auditar `envia.php`: no és al repo Hugo, herència del WordPress de producció (**dia del tall**)
+- 🔶 **`envia.php` substituït** (21/12): nou `static/contacte/envia.php` escrit (validació al servidor, trampa per a robots, sense injecció de capçaleres) + avís de resultat accessible a la pàgina de contacte. **Pendent de `php -l` i d'una prova real d'enviament** (el PHP local està trencat): vegeu `.ai/PLA-MIGRACIO-SERVIDOR.md`
 
 ### Pendent — rendiment (informe)
 - ✅ **Imatges optimitzades in situ** (1 set, decisió de Joan: **JPG redimensionat i no WebP**, perquè WhatsApp/Telegram no llegeixen WebP com a `og:image` i caldria miniatures jpg que es mengen l'estalvi): màx 1.600px, qualitat 85, EXIF tret amb auto-orient — **837→144 MB (−83%)**: elements 818→134 (353 de 358; 5 ja optimitzades es mantenen) i publicacions 19→10 (37 de 50). Mateixos noms i URLs, cap canvi de plantilla; originals recuperables a la història de git. Commit `42337ff`
@@ -201,7 +201,7 @@ Llegenda: ✅ Fet | 🔄 En curs | ⏳ Pendent | 🔴 Bloquejat (espera info ext
 ### Pendent — SEO (informe 30/8 + auditoria 1/9)
 - ⏳ Google Search Console + Bing Webmaster/IndexNow — activar just després del tall del domini (pas 5 del pas a pas de l'informe del 1 set)
 - ⏳ `hreflang` — preparar quan s'activin EN/ES
-- ⏳ Auditar `envia.php` — **no és al repo Hugo** (herència del WordPress de producció, Hetzner): auditar-lo o substituir-lo (formulari de contacte) toca al dia de la migració/tall
+- 🔶 `envia.php` — **substituït el 21/12** per `static/contacte/envia.php` (ja no és el del WordPress). Pendent de passar per `php -l` i de provar l'enviament real al servidor el dia de la migració (`.ai/PLA-MIGRACIO-SERVIDOR.md`)
 - 🔴 SSR de llistes (arquitectes/publicacions) + headings al mapa — toca el renderitzat → Xavi/consens d'equip
 - 🔴 FAQ + schema FAQPage + headings en forma de pregunta — contingut editorial → equip
 - 🔴 `og:image` pròpia 1200×630 dissenyada — el placeholder actual (logo sobre blanc) ja és 1200×630 però és provisional → equip de disseny

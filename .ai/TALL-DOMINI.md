@@ -4,6 +4,8 @@
 
 **Regla de Joan (1 set): el tall és la DARRERA cosa** — es fa quan la migració estigui confirmada contra el WordPress en viu (font bona) i amb el server decisiu. Fins llavors: GitHub Pages amb l'entorn `staging` (noindex).
 
+> **Nota (21/12/2026):** aquest kit descriu **només l'escenari A** (web a GitHub Pages + CNAME al DNS). L'estat actualitzat de la migració, els dos escenaris, els bloquejadors i la llista de comprovacions són a **`.ai/PLA-MIGRACIO-SERVIDOR.md`**. El pas 3 (build de producció al workflow) continua pendent i no s'ha de fer fins que el DNS resolgui cap al destí nou.
+
 ---
 
 ## Pre-vols ja verificats (2 set 2026, `hugo --environment production`)
