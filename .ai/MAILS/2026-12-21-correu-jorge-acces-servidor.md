@@ -1,20 +1,21 @@
 **De:** Joan (LinuxBCN) — hola@linuxbcn.com
 **Per a:** Jorge Vitoria Rubio — jorge@vitrubio.net
-**Assumpte:** Accés al servidor per preparar el web nou de Guies de Barcelona (sudo com a tech)
+**Còpia:** Joan Vitòria (El Globus Vermell) — *(adreça a completar)*
+**Assumpte:** Guies de Barcelona: com acabem de desbloquejar la migració (pla A i pla B)
 **Data esborrany:** 2026-12-21
 
 ---
 
 Bon dia, Jorge!
 
-Et tornem a escriure perquè ara sí que tenim l'últim pas de la migració del web de Guies de Barcelona (el Hugo que substitueix el WordPress de `guiesbarcelona.elglobusvermell.org`) a tocar.
+Et tornem a escriure per l'últim pas de la migració del web de Guies de Barcelona (el web nou que ha de substituir el WordPress de `guiesbarcelona.elglobusvermell.org`). Vaig amb còpia a en Joan perquè ho sapigueu tots dos.
 
 **El que ja tenim resolt**
 
 - Entrem al servidor per SSH amb la nostra clau, com a usuari `tech`, al port 21100. Funciona perfectament.
 - Hem comprovat que la nostra clau només obre la sessió de `tech` (amb root o amb qualsevol altre usuari no entra), que el servidor és Debian 11 amb PHP-FPM 8.2 i que el disc va al 74 %.
-- El web nou és a punt: el generador produeix 1320 pàgines i 901 redireccions del WordPress antic, i el formulari de contacte ja té el seu propi `envia.php` (no el del WordPress).
-- El pla complet és al nostre costat, i el WordPress de producció no es toca fins a l'últim moment.
+- El web nou està a punt: el generador fa 1320 pàgines i 901 redireccions del WordPress antic, i el formulari de contacte ja té el seu propi `envia.php` (no el del WordPress).
+- **El WordPress de producció no es toca**: fins que en Joan no doni el vistiplau definitiu del canvi de domini no s'hi fa res.
 
 **On ens encallem**
 
@@ -28,21 +29,38 @@ Segons la informació que ens vas deixar, les credencials de YunoHost són dins 
 
 I sense `sudo` no podem fer el que ens falta: ni crear un directori nou per al web, ni tocar la configuració de nginx (la del subdomini apunta al WordPress), ni executar `yunohost`, ni provar l'enviament de correu del formulari. El `tech` tampoc pot escriure a `/var/www`.
 
-**Què ens aniria perfecte** (qualsevol d'aquestes tres coses, la que et sigui més còmoda)
+**Pla A — que ens ho desbloquegis tu** (qualsevol d'aquestes quatre coses, la que et vagi millor)
 
-1. Enviar-nos la contrasenya de `tech` (o la d'administració de YunoHost, si és una altra) per un canal segur, o
+1. Enviar-nos la contrasenya de `tech` (o la d'administració de YunoHost, si és una altra) per un canal segur.
 2. Afegir aquesta línia a `/etc/sudoers.d/linuxbcn` (o equivalent):
    ```
    tech ALL=(ALL) NOPASSWD:ALL
    ```
-3. O crear-nos un usuari amb la nostra clau pública i permisos de `sudo`.
+3. Crear-nos un usuari amb la nostra clau pública i permisos de `sudo`.
+4. O donar-nos l'accés d'administrador del panell de YunoHost.
 
-Si et va més bé donar-nos només l'accés al panell de YunoHost (l'usuari i la contrasenya d'administració que tens a la nota de `/root`), amb això també en tindríem prou per començar.
+Amb això ens encarreguem nosaltres de la resta: crearíem una carpeta nova per al web estàtic (per exemple `/var/www/guiesbarcelona-hugo/`), hi copiaríem els fitxers, deixaríem el `envia.php` al lloc que li toca i deixaríem el subdomini apuntant-hi.
 
-Amb això ja ens encarreguem nosaltres de tot: crearíem una carpeta nova per al web estàtic (per exemple `/var/www/guiesbarcelona-hugo/`), hi copiaríem els fitxers, deixaríem el `envia.php` al lloc que li toca i deixaríem el subdomini apuntant-hi, **sense tocar el WordPress** fins que en Joan doni el vistiplau definitiu del canvi de domini.
+**Pla B — fer-ho nosaltres amb el mode rescat de Hetzner**
 
-Si ho prefereixes, també pots fer-ho tu directament i et passem els quatre passos exactes; però com que és poca estona i preferim no fer-te perdre el temps, amb el `sudo` ens en sortim sols.
+Si no pots atendre-ho o prefereixes que no et fem perdre el temps, ho podem resoldre nosaltres amb el mode rescat del VPS: tenim accés al projecte «web globus» de `console.hetzner.cloud` i la nostra clau ja hi és donada d'alta, així que podem activar el rescat, muntar `/dev/sda1`, afegir el fitxer de `sudo` i reiniciar.
+
+T'ho expliquem perquè no et sorprengui: el mode rescat obliga a **reiniciar el servidor**, i mentre és al sistema de rescat el web i el correu no responen (un parell de minuts en total, amb dos reinicis). Ho faríem en una hora tranquil·la, i **no toquem cap fitxer existent**: només afegim un fitxer nou a `/etc/sudoers.d/`. Si alguna cosa no rutllés, s'esborra i el servidor arrenca exactament igual que ara. El WordPress no es toca.
+
+**Què et demanem**
+
+Només que ens diguis per on tirem: si prefereixes el pla A (i quina de les quatre vies), ens ho dius i ho fem; si et va bé el pla B, digue'ns-ho i l'activem en una hora tranquil·la, o fins i tot el pots activar tu mateix (pestanya *Rescue*, imatge `linux64` i la clau `joan@linuxbcn.com`, *Enable rescue & power cycle*) i ens avises.
+
+Si vols, també pots fer-ho tu directament i et passem els quatre passos exactes.
 
 Gràcies per l'ajuda!
 
 Joan (LinuxBCN)
+
+---
+
+## Notes per a Joan (no surten al correu)
+
+- **Adreça de Joan Vitòria:** al repo no n'hi ha cap; cal posar-la a la línia «Còpia».
+- Si decideixes tirar pel **pla B** i no vols esperar resposta en Jorge, es pot enviar el correu igualment i fer el rescat l'endemà al matí: el correu ja l'informa i no hi ha res que es pugui trencar.
+- Els passos tècnics del pla B, amb les comprovacions prèvies, són a `.ai/PLA-MIGRACIO-SERVIDOR.md` (§2.2).
