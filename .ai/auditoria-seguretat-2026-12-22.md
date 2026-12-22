@@ -9,6 +9,8 @@
 - Domini de producció `https://guiesbarcelona.elglobusvermell.org/`: **només consulta** (`curl -sI`), serveix encara el WordPress antic.
 - PHP local: **no arrenca** (detall a «Què no hem pogut comprovar»).
 
+> **Nota afegida el mateix 22/12, al vespre, després de l'auditoria.** S'han tret de la part pública del web totes les pàgines i dades internes de `/admin/`: el panell d'estadístiques amb `analytics.json`, la galeria de fotos amb `dades.json`, la pàgina de comparació de tipografia i «Fer un canvi al web». Ara són a `admin-intern/`, fora del que es publica. Només queden en línia l'editor de continguts (`/admin/cms/`), el tauler de revisió del client (`/admin/revisio/`) i les guies d'ús per als editors, que no contenen cap dada interna. El punt I1 d'aquest informe ha de llegir-se amb això al davant.
+
 ---
 
 ## Resum (5 línies)

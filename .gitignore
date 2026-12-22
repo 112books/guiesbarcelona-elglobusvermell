@@ -50,3 +50,7 @@ Fotografies de les biblioteques/
 # Portades definitives que ha enviat Joan Vitoria el 22/12 (21 MB). Mai a git:
 # les versions de treball són a static/img/publicacions.
 /portades-finals/
+
+# HTML generat de l'informe d'auditoria (es regenera amb scripts/informe-pdf.py;
+# el PDF sí que es guarda, que és el document que es comparteix)
+/.ai/informe-auditoria-*.html
