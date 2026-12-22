@@ -1,8 +1,8 @@
 **De:** Joan (LinuxBCN) — hola@linuxbcn.com
 **Per a:** Jorge Vitoria Rubio — jorge@vitrubio.net
-**Còpia:** Joan Vitòria (El Globus Vermell) — *(adreça a completar)*
+**Còpia:** Joan Vitòria (El Globus Vermell)
 **Assumpte:** Guies de Barcelona: com acabem de desbloquejar la migració (pla A i pla B)
-**Data esborrany:** 2026-12-21
+**Data esborrany:** 2026-12-21 · **Enviat:** 22/12/2026 (per Joan, amb còpia a Joan Vitòria) · **Resposta:** pendent
 
 ---
 
@@ -61,6 +61,6 @@ Joan (LinuxBCN)
 
 ## Notes per a Joan (no surten al correu)
 
-- **Adreça de Joan Vitòria:** al repo no n'hi ha cap; cal posar-la a la línia «Còpia».
+- El correu es va enviar el 22/12/2026 amb còpia a Joan Vitòria. Queda pendent la resposta de Jorge (pla A o pla B).
 - Si decideixes tirar pel **pla B** i no vols esperar resposta en Jorge, es pot enviar el correu igualment i fer el rescat l'endemà al matí: el correu ja l'informa i no hi ha res que es pugui trencar.
 - Els passos tècnics del pla B, amb les comprovacions prèvies, són a `.ai/PLA-MIGRACIO-SERVIDOR.md` (§2.2).

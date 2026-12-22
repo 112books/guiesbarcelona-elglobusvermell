@@ -83,7 +83,7 @@ Amb això quedem desbloquejats del tot i el correu a Jorge no cal.
 
 | # | Què | Qui | Estat |
 |---|---|---|---|
-| 1 | `sudo` al servidor: mode rescat de Hetzner — tenim el projecte «web globus» i la nostra clau ja hi és d'alta (§2.2) | LinuxBCN | 🟢 a punt, només cal fer-ho |
+| 1 | `sudo` al servidor: **correu enviat a Jorge el 22/12** amb còpia a Joan Vitòria, amb dos plans (A: que ens ho desbloquegi ell; B: mode rescat de Hetzner, §2.2) | Jorge / LinuxBCN | 🟡 esperant resposta |
 | 2 | Un directori del servidor per al web nou, diferent del WordPress de producció | LinuxBCN, amb `sudo` | 🔴 es fa quan tinguem root |
 | 3 | Escollir escenari (A o B, vegeu § 4) i el moment del tall | Joan / Xavi | 🔴 pendent |
 | 4 | DNS d'`elglobusvermell.org`: el panell de joker.com el té Joan (només cal si es tria l'escenari A) | Joan | 🟡 quan calgui |
