@@ -1,0 +1,9 @@
+---
+title: G56
+cognom: ''
+tipus: estudi
+descripcio: ''
+link_coac: ''
+link_wikipedia: ''
+link_web: ''
+---
