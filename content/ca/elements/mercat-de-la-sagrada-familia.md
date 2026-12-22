@@ -24,7 +24,7 @@ intervencions:
     autors: []
     any: '1944'
     descripcio: El mercat, originalment a l'aire lliure, es trasllada a unes antigues instal·lacions de General Motors
-  - tipus: Projecte original
+  - tipus: Nou edifici
     autors: []
     any: '1993'
     descripcio: Trasllat a la ubicació actual
