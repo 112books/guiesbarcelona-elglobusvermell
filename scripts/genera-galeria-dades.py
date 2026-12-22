@@ -30,7 +30,7 @@ import yaml
 ARREL = Path(__file__).resolve().parent.parent
 ELEMENTS_DIR = ARREL / "content" / "ca" / "elements"
 STATIC_DIR = ARREL / "static"
-OUT_FILE = STATIC_DIR / "admin" / "galeria" / "dades.json"
+OUT_FILE = ARREL / "admin-intern" / "galeria" / "dades.json"  # fora de static/: no es publica
 PORTADES_DIR = STATIC_DIR / "img" / "publicacions"
 EXTENSIONS_IMG = {".jpg", ".jpeg", ".png", ".webp"}
 
