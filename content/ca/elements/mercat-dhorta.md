@@ -28,7 +28,7 @@ intervencions:
     autors:
       - Jorge Vidal Tomás
     any: En curs
-    descripcio: Mercat provisional durant la remodelació, en una altra ubicació, amb projecte de Ravetllat Arquitectura i Carles Enrich Studio
+    descripcio: Mercat provisional durant la remodelació en una altra ubicació amb projecte de Ravetllat Arquitectura i Carles Enrich Studio
 premis: []
 web: ''
 lat: 41.4294148
