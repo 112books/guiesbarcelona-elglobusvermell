@@ -1,5 +1,9 @@
 {{ define "main" }}
 
+{{/* Títol de pàgina per als lectors de pantalla: la pàgina és tota mapa i
+     filtres, i sense cap h1 no tenia títol (auditoria d'accessibilitat, 22/12). */}}
+<h1 class="sr-only">Mapa de Barcelona</h1>
+
 <div class="mapa-contenidor" id="mapa-contenidor" role="region" aria-label="Mapa interactiu de Barcelona">
   <div id="mapa" class="mapa-el"></div>
 </div>
