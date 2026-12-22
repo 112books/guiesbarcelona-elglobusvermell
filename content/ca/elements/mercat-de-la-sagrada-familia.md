@@ -29,10 +29,7 @@ premis: []
 web: ''
 lat: 41.4055284
 long: 2.1769193
-descripcio: |-
-  Projecte original: 1944
-
-  Nou edifici: 1993
+descripcio: ''
 descripcio_nomenclator: ''
 districte: Eixample
 ordre: 4
