@@ -29,7 +29,7 @@
   </section>
 
   <section class="en-paper-bloc" aria-labelledby="en-paper-llista-titol">
-    <h2 id="en-paper-llista-titol" class="en-paper-bloc-titol">Tots els plànols-guia en detall</h2>
+    <h2 id="en-paper-llista-titol" class="en-paper-bloc-titol">Plànols-guia en detall</h2>
     <div class="en-paper-llista" data-llista>
       {{ range $i, $part := $parts }}
         {{ if gt $i 0 }}<section class="en-plan" data-plan>{{ $part | safeHTML }}</section>{{ end }}
