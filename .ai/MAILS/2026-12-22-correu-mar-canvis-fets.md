@@ -1,7 +1,7 @@
 **De:** Joan (LinuxBCN) — hola@linuxbcn.com
 **Per a:** equip d'El Globus Vermell (Mar Balcells, Xavi Ruiz, Joan Vitoria i companyes)
 **Assumpte:** Tot el que ha canviat avui al web (i quatre coses que ens falten per tancar)
-**Data esborrany:** 2026-12-22 · **Enviat:** pendent (per Joan)
+**Data esborrany:** 2026-12-22 · **Enviat:** 22/12/2026 (per Joan, amb còpia a Xavi i Joan Vitoria) · **Resposta:** pendent
 
 ---
 
