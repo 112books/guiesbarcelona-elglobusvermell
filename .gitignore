@@ -46,3 +46,7 @@ Fotografies de les biblioteques/
 # Documents que arriben del client i no són codi (PDF de composició de la Mar, 21/12)
 /WEB-APP_composicio_pagines.pdf
 /WEB-APP_composicio pagines.pdf
+
+# Portades definitives que ha enviat Joan Vitoria el 22/12 (21 MB). Mai a git:
+# les versions de treball són a static/img/publicacions.
+/portades-finals/
