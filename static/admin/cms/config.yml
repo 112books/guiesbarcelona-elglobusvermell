@@ -281,6 +281,8 @@ collections:
               - Reconstrucció
               - Restauració
               - Rehabilitació
+              - Nou edifici
+              - Interiorisme
               - Autoria
               - Nom i ús actual
             required: false
