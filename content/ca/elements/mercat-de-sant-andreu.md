@@ -34,7 +34,7 @@ intervencions:
     autors:
       - Blanca Noguera Pujol-Xicoy
     any: '2022'
-    descripcio: Nou edifici, en el que s'aprofita parcialment l'estructura metàl·lica de l'edifici original
+    descripcio: Nou edifici en la mateixa ubicació, en el que s'aprofita parcialment l'estructura metàl·lica de l'edifici original
 premis: []
 web: ''
 lat: 41.4348894
