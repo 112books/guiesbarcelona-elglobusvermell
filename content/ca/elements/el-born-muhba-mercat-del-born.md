@@ -36,7 +36,7 @@ intervencions:
       - Rafael de Cáceres Zurita
     any: '2013'
     descripcio: Projecte arquitectònic, El Born Centre Cultural (MUHBA)
-  - tipus: Remodelació
+  - tipus: Interiorisme
     autors:
       - BOPBAA Arquitectura
       - Varis Arquitectes
