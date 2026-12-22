@@ -826,7 +826,7 @@
       decadaGrup.className = 'filtre-grup';
       var decadaLabel = document.createElement('label');
       decadaLabel.className = 'filtre-grup-label';
-      decadaLabel.textContent = 'Època';
+      decadaLabel.textContent = 'Dècada';
       decadaLabel.htmlFor = 'cerca-decada';
       decadaGrup.appendChild(decadaLabel);
       var decadaSelect = document.createElement('select');
@@ -856,7 +856,7 @@
       arqGrup.className = 'filtre-grup';
       var arqLabel = document.createElement('label');
       arqLabel.className = 'filtre-grup-label';
-      arqLabel.textContent = 'Arquitecte';
+      arqLabel.textContent = 'Arquitectes';
       arqLabel.htmlFor = 'cerca-arquitecte';
       arqGrup.appendChild(arqLabel);
       var arqSelect = document.createElement('select');

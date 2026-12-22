@@ -3,14 +3,14 @@
 # antiga (typologies buida, publications desactualitzat), MANA EL CSV.
 #
 # camps: Sí = sempre present | Alguns = present en alguns ítems | No = mai present
-# agrupacions_tematiques: Etapes | Usos | Barris | Art
+# agrupacions_tematiques: Períodes | Tipologies | Barris | Art
 #   (4 grups reals; l'enum antic de l'app només en tenia 3, li faltava "Art")
 
 - slug: gatcpac
   titol: "Arquitectura d'avantguarda. 1928-1939"
   edicio: 2016
   color: "#adc0c5" # paleta oficial Xavi 2026-12-21
-  agrupacions_tematiques: [Etapes]
+  agrupacions_tematiques: [Períodes]
   camps:
     nom: Sí
     tematica: Sí
@@ -38,7 +38,7 @@
   titol: "Jardins interiors d'illa de l'Eixample. Barcelona"
   edicio: 2018
   color: "#76b82a" # paleta oficial Xavi 2026-12-21
-  agrupacions_tematiques: [Usos, Barris]
+  agrupacions_tematiques: [Tipologies, Barris]
   camps:
     nom: Sí
     tematica: Sí
@@ -66,7 +66,7 @@
   titol: "El patrimoni industrial del Poblenou. Barcelona"
   edicio: 2019
   color: "#5e6f81" # paleta oficial Xavi 2026-12-21
-  agrupacions_tematiques: [Usos, Barris]
+  agrupacions_tematiques: [Tipologies, Barris]
   camps:
     nom: Sí
     tematica: Sí
@@ -94,7 +94,7 @@
   titol: "Arquitectura Moderna. 1950-1975"
   edicio: 2019
   color: "#213b89" # paleta oficial Xavi 2026-12-21
-  agrupacions_tematiques: [Etapes]
+  agrupacions_tematiques: [Períodes]
   camps:
     nom: Sí
     tematica: Sí
@@ -122,7 +122,7 @@
   titol: "Mercats de Barcelona"
   edicio: 2019
   color: "#861c66" # paleta oficial Xavi 2026-12-21
-  agrupacions_tematiques: [Usos]
+  agrupacions_tematiques: [Tipologies]
   camps:
     nom: Sí
     tematica: Sí
@@ -218,7 +218,7 @@
   titol: "Masies de Barcelona"
   edicio: "2025 (pendent)"
   color: "#f39367" # paleta oficial Xavi 2026-12-21
-  agrupacions_tematiques: [Usos]
+  agrupacions_tematiques: [Tipologies]
   camps:
     nom: Sí
     tematica: Sí
@@ -246,7 +246,7 @@
   titol: "Biblioteques de Barcelona"
   edicio: "2025 (pendent)"
   color: "#2f296c" # paleta oficial Xavi 2026-12-21
-  agrupacions_tematiques: [Usos]
+  agrupacions_tematiques: [Tipologies]
   camps:
     nom: Sí
     tematica: Sí
@@ -285,7 +285,7 @@
   titol: "De l'esperança a la crisi. 1975-2008"
   edicio: "2026 (pendent)"
   color: "#006d6b" # paleta oficial Xavi 2026-12-21
-  agrupacions_tematiques: [Etapes]
+  agrupacions_tematiques: [Períodes]
   camps:
     nom: Sí
     tematica: Sí
@@ -313,7 +313,7 @@
   titol: "La revolució tranquil·la. 2010-2025"
   edicio: "2026 (pendent)"
   color: "#b2bc00" # paleta oficial Xavi 2026-12-21
-  agrupacions_tematiques: [Etapes]
+  agrupacions_tematiques: [Períodes]
   camps:
     nom: Sí
     tematica: Sí
