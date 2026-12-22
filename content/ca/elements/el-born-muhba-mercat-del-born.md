@@ -18,6 +18,8 @@ arquitectes:
   - Josep Fontserè i Mestre
   - Josep Maria Cornet i Mas
   - BOPBAA Arquitectura
+  - Varis Arquitectes
+  - Rafael de Cáceres Zurita
 tipologia: ''
 proteccio: ''
 superficie: null
@@ -31,9 +33,15 @@ intervencions:
   - tipus: Remodelació
     autors:
       - Enric Sòria i Badia
-      - BOPBAA Arquitectura
+      - Rafael de Cáceres Zurita
     any: '2013'
-    descripcio: El Born Centre Cultural (MUHBA)
+    descripcio: Projecte arquitectònic, El Born Centre Cultural (MUHBA)
+  - tipus: Remodelació
+    autors:
+      - BOPBAA Arquitectura
+      - Varis Arquitectes
+    any: '2013'
+    descripcio: Museografia i interiorisme, El Born Centre Cultural (MUHBA)
 premis:
   - Ciutat de Barcelona
 web: ''
