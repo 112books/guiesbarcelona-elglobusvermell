@@ -20,14 +20,14 @@ tipologia: ''
 proteccio: ''
 superficie: null
 intervencions:
-  - tipus: Projecte original
+  - tipus: Reforma
     autors: []
     any: '1944'
     descripcio: El mercat, originalment a l'aire lliure, es trasllada a unes antigues instal·lacions de General Motors
-  - tipus: Projecte
+  - tipus: Projecte original
     autors: []
     any: '1993'
-    descripcio: ''
+    descripcio: Trasllat a la ubicació actual
   - tipus: Remodelació
     autors:
       - Flexo Arquitectura
