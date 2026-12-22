@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 genera-galeria-dades.py
-Regenera static/admin/galeria/dades.json a partir del front matter real de
+Regenera admin-intern/galeria/dades.json a partir del front matter real de
 content/ca/elements/*.md.
 
 S'executa sol a cada desplegament (.github/workflows/deploy-prod.yml), abans

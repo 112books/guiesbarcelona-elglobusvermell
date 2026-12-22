@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch GoatCounter stats and write static/admin/stats/analytics.json.
+"""Fetch GoatCounter stats and write admin-intern/stats/analytics.json.
 
 Executat per GitHub Actions (goatcounter.yml) amb les variables d'entorn:
   GC_TOKEN  → token API de GoatCounter (GitHub Secret)
@@ -28,7 +28,7 @@ except ImportError:
 GC_TOKEN = os.environ.get("GC_TOKEN", "")
 GC_SITE  = os.environ.get("GC_SITE", "")
 DAYS     = int(os.environ.get("DAYS", "365"))
-OUT_PATH = "static/admin/stats/analytics.json"
+OUT_PATH = "admin-intern/stats/analytics.json"
 
 
 def existing_total() -> int:
