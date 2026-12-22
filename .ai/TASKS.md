@@ -492,3 +492,11 @@ Detall complet: `.ai/RESPOSTES-XAVI-2026-10-09.md` · font literal: `.ai/fonts-x
 - ⏳ Xavi: confirmar esquema de "En paper" (portada + botó PDF)
 - ✅ Xavi: llicència del peu de pàgina — CC BY-SA 4.0 confirmada (mail 2026-08-28)
 - ~~⏳ Xavi: confirmar contrasenya admin backoffice~~ — obsolet, ja no hi ha protecció per contrasenya al GitHub Pages de proves (comprovat 18 ago)
+
+---
+
+## 22/12/2026 — Fases del projecte (criteri de Joan)
+
+- **Prous canvis ja**: el projecte va sobrepassat d'hores. Cal **acotar bé què entra en aquesta fase**: la posada en producció (només esperant permisos del servidor) i els canvis generals de disseny i contingut que s'han de veure aquest any (estils de text amb la Mar, peu, crèdits, fitxes).
+- **Tot el que vagi sortint de nou** —les miniatures de foto als llistats que proposa en Xavi, i el que vingui— es planteja com una **segona fase**, amb el seu temps: es pot fer, però amb calma.
+- Esborrany de resposta a en Xavi: `.ai/MAILS/2026-12-22-correu-xavi-miniatures.md` (pendent d'enviar per Joan). Valoració tècnica de les miniatures i estat del correu, a `.ai/HANDOFF-2026-12-21.md`.
