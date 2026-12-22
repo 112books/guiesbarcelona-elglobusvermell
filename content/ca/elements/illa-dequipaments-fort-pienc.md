@@ -13,7 +13,7 @@ publicacions:
   - mercats
 temes_transversals:
   - nomenclator-femeni
-adreca: Pl. Fort Pienc, 4-5 | Fort Pienc
+adreca: Pl. Fort Pienc, 4-5
 any: '2003'
 arquitectes:
   - Josep Llinàs i Carmona
@@ -34,7 +34,7 @@ long: 2.1824934
 descripcio: |-
   Edifici multifuncional que conté el Mercat del Fort Pienc, la Biblioteca Fort Pienc – Ana María Moix, una Llar d’infants, un Centre Cívic, una residència d’estudiants i una residència geriàtrica.
 
-  Sobre el nom de la biblioteca: Ana María Moix ,Escriptora. 1947-2014
+  Sobre el nom de la biblioteca: Ana María Moix, Escriptora. 1947-2014
 descripcio_nomenclator: ''
 districte: Eixample
 ordre: 5
