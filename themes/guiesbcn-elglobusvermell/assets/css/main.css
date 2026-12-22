@@ -88,6 +88,13 @@ h3 { font-size: 1.25rem; }
 main h2 { margin-top: 2.5rem; margin-bottom: 0.5rem; }
 main h2:first-child { margin-top: 0; }
 
+/* Els títols que són enllaç (els noms dels arquitectes dins els plànols-guia) no
+   van subratllats fins que s'hi passa el cursor (Mar, 22/12/2026: «que en
+   posicionar el cursor a sobre es subratlli indicant que és un enllaç»). */
+main h3 a { text-decoration: none; }
+main h3 a:hover,
+main h3 a:focus-visible { text-decoration: underline; }
+
 a {
   color: inherit;
 }
@@ -2872,7 +2879,15 @@ html.fotos-bn .fitxa-carrusel-slide img { filter: grayscale(1); }
 .pub2c .llistat-grup { scroll-margin-top: 6rem; border-bottom: none; }
 .pub2c .llistat-grup-any { font-size: 1.25rem; }
 .pub2c .publicacio-descripcio p, .pub2c .publicacio-descripcio li { font-size: 0.95rem; }
-.pub2c .llistat-grup-capsalera { cursor: default; }
+/* Els títols de tema dels plànols-guia ja no són desplegables: fora el requadre
+   gris i el padding del botó, perquè quedin alineats amb el text del costat
+   (Xavi, 21/12/2026 · Mar, 22/12/2026: «H2 sense requadre»). */
+.pub2c .llistat-grup-capsalera {
+  cursor: default;
+  background: none;
+  padding-left: 0;
+  padding-right: 0;
+}
 .pub2c .llistat-grup-capsalera:disabled { opacity: 1; color: inherit; }
 .pub2c .llistat-grup-fletxa { display: none; }
 #tema-mapa, #tema-descarregues { scroll-margin-top: 6rem; }
