@@ -34,7 +34,7 @@ Una cosa que ens falta d'aquí: les portades **en castellà i en anglès** d'aqu
 plànols encara tenen els colors antics (ens has enviat les catalanes). Si les hem de canviar,
 ens les fas arribar; si no cal, digue'ns-ho i ho deixem així.
 
-## 2. El que ens va demanar en Xavi (fet)
+## 2. El que ja teníem acordat amb en Xavi (fet)
 
 - La **paleta oficial de colors** al mapa i a les etiquetes, i el **filtre per col·lecció**
   (Etapes, Usos, Barris, Art → ara Períodes, Tipologies, Barris, Art).
