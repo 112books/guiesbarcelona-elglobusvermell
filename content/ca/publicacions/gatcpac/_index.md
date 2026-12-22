@@ -155,7 +155,7 @@ _Arquitecte_
 
 ### Luis Lacasa Navarro
 
-[Luis Lacasa Navarro](/arquitectes/luis-lacasa/)
+[Luis Lacasa Navarro](/arquitectes/luis-lacasa-navarro/)
 
 _(Ribadesella, Astúries, 1899 – Moscou, Rússia, 1966)_
 
@@ -219,7 +219,7 @@ Passa els últims anys a Barcelona.
 
 ### Ricard de Churruca
 
-[Ricard de Churruca](/arquitectes/ricard-de-churruca/)
+[Ricard de Churruca](/arquitectes/ricard-de-churruca-dotres/)
 
 (Manila, Filipines, 1900 – Barcelona, 1963)
 

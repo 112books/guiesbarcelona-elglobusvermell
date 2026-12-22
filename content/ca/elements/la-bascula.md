@@ -19,5 +19,5 @@ publicacions:
 temes_transversals:
 - art-public
 title: La Bàscula
-web: www.labascula.cat
+web: https://www.labascula.cat
 ---

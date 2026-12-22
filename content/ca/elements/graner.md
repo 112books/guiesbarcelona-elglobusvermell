@@ -23,5 +23,5 @@ long: 2.1360057
 publicacions:
 - marina
 title: Graner
-web: www.granerbcn.cat
+web: https://www.granerbcn.cat
 ---

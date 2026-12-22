@@ -27,5 +27,5 @@ publicacions:
 temes_transversals:
 - nomenclator-femeni
 title: La Chalmeta
-web: www.lachalmeta.coop
+web: https://www.lachalmeta.coop
 ---
