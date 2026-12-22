@@ -19,7 +19,7 @@ description: Crèdits del projecte Guies d'Arquitectura i Urbanisme de Barcelona
 
 **Disseny i desenvolupament web:** Joan Martínez i Serres — [LinuxBCN](https://linuxbcn.com)
 
-**Col·laboració:** en una primera fase del projecte, vam comptar amb la col·laboració de Francesc Lara (professor) i de Denis Coello i Angel Sardinha (alumnes) de l'Institut de Tecnologia de Barcelona (ITB), que van treballar en l'exploració i conceptualització de la web-app.
+**Col·laboració:** en una primera fase del projecte, vam comptar amb la col·laboració de Francesc Lara (professor) i de Denis Coello i Angel Sardinha (alumnes) de l'Institut Tecnològic de Barcelona (ITB), que van treballar en l'exploració i conceptualització de la web-app.
 
 **Drets:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
