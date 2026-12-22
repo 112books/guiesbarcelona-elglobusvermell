@@ -2,7 +2,7 @@
 **Per a:** Mar Balcells Font — marbf@elglobusvermell.org
 **Còpia:** Xavi Ruiz — xavirg@elglobusvermell.org
 **Assumpte:** Estils de text — hem llegit el PDF i et volem confirmar quatre o cinc coses
-**Data esborrany:** 2026-12-22
+**Data esborrany:** 2026-12-22 · **Enviat:** 22/12/2026 (per Joan, amb còpia a Xavi) · **Resposta:** pendent
 
 ---
 
