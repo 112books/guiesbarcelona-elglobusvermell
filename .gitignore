@@ -42,3 +42,7 @@ Fotografies de les biblioteques/
 
 # Cache local de gh CLI (logs de workflows)
 .gh-cache/
+
+# Documents que arriben del client i no són codi (PDF de composició de la Mar, 21/12)
+/WEB-APP_composicio_pagines.pdf
+/WEB-APP_composicio pagines.pdf
