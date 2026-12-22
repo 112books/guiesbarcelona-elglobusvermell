@@ -1,7 +1,7 @@
 **De:** Joan (LinuxBCN) — hola@linuxbcn.com
 **Per a:** Xavi Ruiz — xavirg@elglobusvermell.org
 **Assumpte:** Miniatures als llistats: factible, però et proposaria una segona fase
-**Data esborrany:** 2026-12-22 · **Enviament:** pendent (per Joan)
+**Data esborrany:** 2026-12-22 · **Enviament:** ENVIAT per Joan el 22/12/2026 (li ha agradat el tó i l'explicació)
 
 ---
 
