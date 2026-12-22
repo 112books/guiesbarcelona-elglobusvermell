@@ -2,7 +2,7 @@
 **Per a:** Xavi Ruiz — xavirg@elglobusvermell.org
 **Còpia:** Mar Balcells, Joan Vitoria
 **Assumpte:** Auditoria abans del llançament: el que està bé, el que hem arreglat i una decisió sobre els colors
-**Data esborrany:** 22/12/2026 · **Enviament:** pendent (per Joan)
+**Data esborrany:** 22/12/2026 · **Enviat:** 22/12/2026 (per Joan, amb l'informe en PDF adjunt) · **Resposta:** pendent
 
 ---
 
