@@ -741,6 +741,10 @@
             wrap.appendChild(info);
             temesInfo.appendChild(panell);
           }
+          // Igual que els botons de publicacions: quan el botó porta el cercle
+          // d'informació al costat, el conjunt és una sola peça arrodonida al
+          // començament del títol i al final de la (i) (Joan, 22/12/2026).
+          if (wrap.querySelector('.filtre-btn-info')) wrap.classList.add('amb-info');
           temesBtns.appendChild(wrap);
         });
         temesGrup.appendChild(temesBtns);
