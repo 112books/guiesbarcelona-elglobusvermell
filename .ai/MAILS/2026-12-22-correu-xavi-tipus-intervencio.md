@@ -2,6 +2,7 @@
 **Per a:** Xavi Ruiz — xavirg@elglobusvermell.org
 **Assumpte:** Tipus d'intervenció: «Interiorisme» i «Nou edifici» ja són a la llista
 **Data esborrany:** 2026-12-22
+**Estat:** **NO CAL ENVIAR-LO.** En Xavi, al correu del 22/12, ja diu que ha provat les intervencions noves i que li funcionen. Es queda com a registre del que s'ha fet.
 
 ---
 
