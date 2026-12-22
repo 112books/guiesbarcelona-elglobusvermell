@@ -83,10 +83,10 @@ jobs:
           python3 scripts/genera-portades-mitjanes.py --totes
           python3 scripts/genera-dims-imatges.py
 
-      # El tauler de revisió (/admin/revisio/) diu a la capçalera quina data i hora
+      # El tauler de revisió (admin-intern/revisio/, intern) diu a la capçalera quina data i hora
       # reflecteix. S'agafa del commit que va tocar tasques.json, així no depèn
       # que ens en recordem. Si no ho pot esbrinar, deixa el valor del fitxer.
-      # La galeria de l'administrador (/admin/galeria/) llegeix dades.json. Es
+      # La galeria de l'administrador (admin-intern/galeria/) llegeix dades.json. Es
       # regenera aquí a partir de les fitxes, perquè no torni a quedar-se
       # enrere (s'havia quedat al 30/7 i ensenyava fotos que ja no hi eren).
       - name: Dades de la galeria de fotos

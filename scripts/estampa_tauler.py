@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Estampa al tauler de revisió la data i hora de la seva darrera actualització.
 
-El tauler (/admin/revisio/) ensenya a la capçalera «Darrera actualització: …».
+El tauler intern (admin-intern/revisio/) ensenya a la capçalera «Darrera actualització: …».
 Escriure-ho a mà s'oblida, i llavors no se sap quins canvis reflecteix el tauler.
-Aquí es treu del commit que va tocar `static/admin/revisio/tasques.json` i es
+Aquí es treu del commit que va tocar `admin-intern/revisio/tasques.json` i es
 desa a `actualitzat` en hora de Madrid, amb el format `AAAA-MM-DDTHH:MM` que la
 pàgina converteix a «17/11/2026 a les 18:20».
 
@@ -26,7 +26,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 ARREL = Path(__file__).resolve().parents[1]
-TAULER = "static/admin/revisio/tasques.json"
+TAULER = "admin-intern/revisio/tasques.json"
 ZONA = ZoneInfo("Europe/Madrid")
 
 # Només la línia del camp dalt de tot (indentada amb dos espais), no pas les
