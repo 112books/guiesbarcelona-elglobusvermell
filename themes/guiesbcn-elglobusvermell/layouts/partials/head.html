@@ -11,9 +11,19 @@
 </script>
 {{ end }}
 {{ if eq site.Params.env "staging" }}<meta name="robots" content="noindex, nofollow, noai, noimageai, noarchive, nositelinkssearchbox">{{ end }}
+{{/* La pàgina 404 la genera Hugo amb el títol en anglès i sense noindex
+     (auditoria de SEO, 22/12): es titula en català i no s'indexa. */}}
+{{ if eq .Kind "404" }}<meta name="robots" content="noindex">
+<title>Pàgina no trobada — {{ site.Title }}</title>
+{{ else }}
 <title>{{ if and (not .IsHome) .Title }}{{ .Title }} — {{ end }}{{ site.Title }}</title>
-{{ $metaDesc := .Description | default site.Params.description }}
-{{ if and (not $metaDesc) .Params.descripcio }}{{ $metaDesc = .Params.descripcio | truncate 155 "…" }}{{ end }}
+{{ end }}
+{{/* Ordre: descripció pròpia de la pàgina («description» o «descripcio» del front
+     matter) i, només si no n'hi ha, la del lloc. Abans el «default» de la del
+     lloc s'aplicava primer i la descripció de les fitxes no arribava mai a la
+     pàgina (auditoria de SEO, 22/12/2026). */}}
+{{ $metaDesc := .Params.description | default .Params.descripcio | default site.Params.description }}
+{{ with $metaDesc }}{{ $metaDesc = . | truncate 155 "…" }}{{ end }}
 {{ with $metaDesc }}<meta name="description" content="{{ . }}">{{ end }}
 <link rel="canonical" href="{{ .Permalink }}">
 {{ range .AllTranslations }}<link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">
