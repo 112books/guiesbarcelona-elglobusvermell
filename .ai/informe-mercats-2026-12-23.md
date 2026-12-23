@@ -162,11 +162,11 @@ el més probable és que les dues coses es resolguin canviant el nom a les fitxe
 
 | Arquitecte | Fitxa | Tipus | Referència orfa que s'hi assembla |
 |---|---|---|---|
-| Anna Llonch Sentis | anna-llonch-sentis | — | "Franc Llonch" → conjunt-dhabitatges-illa-glories; "Ana Molino + Sergi Godia" → rambla-de-sants-jardins-elevats-de-sants |
-| Jaume Bernadas Mir | jaume-bernadas-mir | — | "Jaume Bernadas" → fabrica-de-llorenc-pons-i-clerch; "Jaume Graells" → biblioteca-poble-sec-francesc-boix, jardi-dels-drets-humans; "Domènec Boada Piera" → casa-lluis-cairo, edifici-dhabitatges-maquinista |
-| Josep Anglès Pascual | josep-anglès-pascual | — | "Josep Anglès" → estudis-industrials; "Josep Lluís Canosa" → biblioteca-francesc-candel; "Josep A. Capdevila" → olis-pallares |
-| Josep Maria Gil i Guitart | josep-maria-gil-i-guitart | — | "Josep Maria Julià" → via-julia; "Josep Maria Subirachs" → evocacio-marinera; "Josep Vila i Bayó" → biblioteca-horta-can-mariner |
-| Mariano Romaní Rius | mariano-romaní-rius | — | "Mariano Romano Rius (?)" → galetes-i-xocolata-solsona-i-rius; "Ricard Pérdigo i Tomàs Rodríguez" → biblioteca-nou-barris-aurora-diaz-plaja; "Antoni Audet" → botiga-cottet |
+| Anna Llonch Sentis | anna-llonch-sentis | — | — |
+| Jaume Bernadas Mir | jaume-bernadas-mir | — | "Jaume Bernadas" → fabrica-de-llorenc-pons-i-clerch |
+| Josep Anglès Pascual | josep-anglès-pascual | — | "Josep Anglès" → estudis-industrials |
+| Josep Maria Gil i Guitart | josep-maria-gil-i-guitart | — | — |
+| Mariano Romaní Rius | mariano-romaní-rius | — | "Mariano Romano Rius (?)" → galetes-i-xocolata-solsona-i-rius |
 
 ## 9. Referències orfes a tot el web (noms sense fitxa)
 

@@ -205,14 +205,40 @@ def main():
             if resol_fitxa(n, arqs, per_title, per_slug_norm, per_loose)[0] is None:
                 orfenes[n].append(k)
 
-    noms_orfenes = {norm(n): n for n in orfenes}
+    def mots_de(nom):
+        return {p for p in re.split(r'[^a-z0-9]+', norm(nom)) if len(p) > 2}
+
+    freq_mots_arq = defaultdict(int)
+    for m in arqs.values():
+        for mot in mots_de(m.get('title') or ''):
+            freq_mots_arq[mot] += 1
 
     noms_fitxes = {norm(m.get('title') or ''): s for s, m in arqs.items() if m.get('title')}
 
-    def propers_a(titol, quants=3, tall=0.45):
-        """Noms orfes que s'assemblen al títol d'una fitxa."""
-        claus = difflib.get_close_matches(norm(titol), list(noms_orfenes), n=quants, cutoff=tall)
-        return [noms_orfenes[c] for c in claus]
+    def propers_a(titol, quants=2, llindar=0.5):
+        """Noms orfes que comparteixen mots amb el títol d'una fitxa.
+
+        Es compara per conjunt de mots (no per la cadena) perquè el que busquem
+        és el mateix nom escrit a mitges: `Jaume Bernadas` ↔ `Jaume Bernadas Mir`."""
+        mots = mots_de(titol)
+        if not mots:
+            return []
+        puntuats = []
+        for nom in orfenes:
+            altres = mots_de(nom)
+            comuns = mots & altres
+            if not comuns:
+                continue
+            # Un dels mots compartits ha de ser poc freqüent (un cognom, no pas
+            # el nom de pila): si no, «Josep Maria Gil i Guitart» casaria amb
+            # qualsevol altre Josep Maria.
+            if not any(freq_mots_arq.get(m, 0) <= 3 for m in comuns):
+                continue
+            dice = 2.0 * len(comuns) / (len(mots) + len(altres))
+            if dice >= llindar:
+                puntuats.append((dice, nom))
+        puntuats.sort(key=lambda x: (-x[0], norm(x[1])))
+        return [n for _, n in puntuats[:quants]]
 
     mots_fitxes = {norm(m.get('title') or ''): {p for p in re.split(r'[^a-z0-9]+', norm(m.get('title') or '')) if len(p) > 2}
                    for m in arqs.values() if m.get('title')}
