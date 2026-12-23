@@ -2963,8 +2963,9 @@ html.fotos-bn .fitxa-carrusel-slide img { filter: grayscale(1); }
 main p, .publicacio-descripcio p, .fitxa-descripcio p { margin: 0 0 var(--espai-a); }
 main ul, main ol { margin: 0 0 var(--espai-a); }
 
-/* Al mapa: separacio «a» entre el bloc d etiquetes (filtres) i el de cerca.
-   La Mar va dir 48 px, o 24 px si li semblava excessiu. */
+/* Al mapa: separacio «a» entre el bloc d etiquetes (filtres) i el de cerca
+   (Mar, 23/12/2026). */
+#cerca-filtres { margin-top: var(--espai-a-doble); }
 
 
 /* Cantonades rodones als requadres de les dades del projecte en xifres
