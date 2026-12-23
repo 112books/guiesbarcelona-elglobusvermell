@@ -16,12 +16,16 @@ arquitectes: []
 tipologia: ''
 proteccio: ''
 superficie: null
-intervencions: []
+intervencions:
+  - tipus: Projecte original
+    autors: []
+    any: '1969'
+    descripcio: ''
 premis: []
 web: ''
 lat: 41.4238599
 long: 2.1555809
-descripcio: 'Projecte original: 1969'
+descripcio: ''
 descripcio_nomenclator: ''
 districte: Horta-Guinardó
 ordre: 12
