@@ -1,7 +1,7 @@
 ---
 aliases:
   - /mercats/mercat-de-la-montserrat/
-title: Mercat de la Montserrat
+title: Mercat de Montserrat
 draft: false
 foto: ''
 foto_autoria: El Globus Vermell
@@ -35,8 +35,8 @@ intervencions:
     descripcio: Ubicació en nou edifici en un solar contigu. Es preveu enderrocar parcialment l'antic mercat i conservar-ne les voltes formigó com a pèrgola d'ombra d'una nova plaça
 premis: []
 web: ''
-lat: 41.4464857
-long: 2.1788354
+lat: 41.446889
+long: 2.179478
 descripcio: 'Projecte original: Estudi AGR (Josep Anglada, Daniel Gelabert i Josep Ribas). 1960'
 descripcio_nomenclator: ''
 districte: Nou Barris
