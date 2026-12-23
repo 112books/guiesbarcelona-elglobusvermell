@@ -3897,8 +3897,8 @@
       "id": "pes-fotos-fitxes",
       "ref": "22/12 · Rendiment",
       "titol": "Les fotos de les fitxes pesen massa",
-      "context": "L'auditoria de SEO ha mesurat la foto principal de cada fitxa: mediana de 352 KB i maxim de 4,2 MB; la pitjor fitxa arriba als 8,6 MB. Cada fitxa tambe porta incrustades totes les dades del mapa (uns 117 KB), cosa que fa el build 76 MB mes pesat.",
-      "descripcio": "Es pot arreglar redimensionant les fotos mes pesades i traient del mapa incrustat el que no cal. Ho fem nosaltres, sense pressa."
+      "context": "L'auditoria de SEO (22/12) va mesurar la foto principal de cada fitxa sobre el build: mediana de 352 KB i maxim de 4,2 MB; la pitjor fitxa arriba als 8,6 MB. Revisat el 23/12: aquestes son les mides dels fitxers originals. El web publicat ja les redueix sol abans de publicar (des del 21/10, pas «Redimensiona les imatges» del desplegament: maxim 1600 px d'ample i 400 KB). Comprovades les 351 fotos publicades: totes per sota de 400 KB (maxim 400 KB, mediana 325 KB). El que queda de l'auditoria es que cada fitxa porta incrustades totes les dades del mapa: 124 KB de window.MAPA_PUNTS dins de l'HTML de cada pagina (656 pagines per sobre de 100 KB, build 76 MB mes pesat).",
+      "descripcio": "La part de les fotos ja esta resolta pel desplegament. El que resta es treure window.MAPA_PUNTS de l'HTML i passar-lo a un fitxer JSON que es carregui quan calgui: serien unes 656 pagines molt mes lleugeres. Pendent de decidir si ho fem. Tambe es pot baixar el llindar de 400 KB si es vol anar mes fi."
     },
     {
       "id": "enllacos-fitxes",
