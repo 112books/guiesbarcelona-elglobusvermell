@@ -1,6 +1,6 @@
 # Pla de migració al servidor definitiu
 
-**Data:** 21/12/2026 (actualitzat amb l'accés SSH comprovat) · **Estat:** el web està preparat i l'accés SSH funciona; falta el `sudo` (contrasenya de `tech`) i decidir l'escenari.
+**Data:** 23/12/2026 (migració feta) · **Estat:** el web nou ja es serveix des del VPS d'Hetzner al domini de producció. El WordPress antic queda desactivat però sencer, amb còpia de seguretat. Falta retirar-lo del tot quan el web nou porti uns dies funcionant.
 
 **Documents relacionats:**
 - `.ai/TALL-DOMINI.md` — kit del tall del domini (setembre de 2026; escenari A)
@@ -10,19 +10,20 @@
 
 ---
 
-## 1. On som (21/12/2026)
+## 1. On som (23/12/2026, nit — migració feta)
 
 | Element | Estat |
 |---|---|
-| Web nova | Hugo, desplegada automàticament a **GitHub Pages** amb l'entorn `staging` (noindex) |
-| Domini | `guiesbarcelona.elglobusvermell.org` → `195.201.2.76` (Hetzner) → **WordPress antic** encara en producció |
-| Servidor | VPS Hetzner (CPX11 + volum 40 GB + backup), Debian 11 (bullseye) amb YunoHost, gestionat per Virtubio.net (Jorge) |
-| **Accés SSH** | ✅ **comprovat el 21/12**: entra amb la clau `~/.ssh/linuxbcn` com a usuari `tech` (vegeu § 2) |
-| **`sudo` / root** | 🔴 `tech` és als grups `sudo` i `admins` de YunoHost, però `sudo` **demana contrasenya** i no la tenim |
-| Panell de control | https://panel.elglobusvermell.org/yunohost/admin/ — respon. `tech` és admin de YunoHost; cal la seva contrasenya per entrar-hi |
-| Directori web del subdomini | `/var/www/wordpress__3/` (app WordPress de YunoHost, PHP-FPM 8.2). `tech` no hi pot ni entrar: és del WordPress que **no s'ha de tocar** |
-| Build de producció | `hugo --minify --environment production` → **1320 pàgines, 901 aliases, 989 URLs al sitemap**, sense errors |
-| Formulari de contacte | `servidor/contacte/envia.php` **nou** (substitueix el del WordPress, que no s'havia auditat mai) |
+| Web nova | Hugo, **servida des del VPS d'Hetzner** a `https://guiesbarcelona.elglobusvermell.org/` (Escenari B) |
+| Domini | `guiesbarcelona.elglobusvermell.org` → `195.201.2.76` (Hetzner) → **web nou** (Hugo) des del 23/12 a les 22:04 |
+| Directori web | `/var/www/guiesbarcelona-hugo/` (fitxers del build de producció; 353 MB) |
+| Configuració nginx | `/etc/nginx/conf.d/guiesbarcelona.elglobusvermell.org.d/hugo.conf` (nou) · `wordpress__3.conf.desactivat` (el del WordPress, desactivat sense esborrar) |
+| **Accés SSH** | ✅ entra amb la clau `~/.ssh/linuxbcn` com a usuari `tech` (vegeu § 2) |
+| **`sudo` / root** | ✅ **desbloquejat el 23/12**: Jorge va deixar la contrasenya de `tech` a `/home/tech/joanlinux.txt` (i `tech` és al grup `sudo`) |
+| Desplegament automàtic | ✅ el workflow `Deploy → Web (GitHub Pages + servidor)` construeix amb `--environment production` i puja el web al servidor per `rsync`. GitHub Pages queda com a previsualització (`staging`, noindex) |
+| Formulari de contacte | ✅ `/var/www/guiesbarcelona-hugo/contacte/envia.php` (PHP 8.2), provat: el correu arriba a `info@elglobusvermell.org` |
+| WordPress antic | Desactivat, **sencer** a `/var/www/wordpress__3/`. No s'esborra fins que el web nou porti uns dies funcionant |
+| Còpia de seguretat | `/home/yunohost.backup/archives/pre-tall-guiesbarcelona-20261223.tar` (782 MB: fitxers + `db.sql`) i `/root/backups-20261223/wordpress__3-20261223.sql.gz` (6 MB) |
 
 > El gestor del formulari viu a `servidor/contacte/envia.php`, **fora de `static/`**, perquè Hugo no el publiqui: a GitHub Pages es serviria com a text i el seu codi és cosa del servidor. El dia del desplegament cal copiar-lo a `<document root>/contacte/envia.php`, que és exactament on apunta l'`action` del formulari.
 

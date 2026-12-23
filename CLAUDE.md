@@ -23,8 +23,8 @@ Guia operativa per a Claude Code en aquest projecte.
 | Analítica | GoatCounter (privada) |
 | Accessibilitat | pa11y-ci (WCAG 2.1 AA) |
 | CI/CD | GitHub Actions (deploy, pa11y, stats, verificació) |
-| Deploy prod | rsync SSH → servidor LinuxBCN (manual post-validació) |
-| Deploy staging | GitHub Actions → GitHub Pages (automàtic) |
+| Deploy prod | GitHub Actions → rsync SSH → VPS Hetzner (automàtic) |
+| Deploy staging | GitHub Actions → GitHub Pages (automàtic, noindex) |
 | Utilitats | Python 3 (scraping imatges), Bash (scripts editors) |
 
 ---
@@ -98,15 +98,15 @@ elglobusvermell.org/
 
 ## Regles operatives
 
-- **🚫 EL WORDPRESS DE PRODUCCIÓ NO ES TOCA (regla de Joan, 26/10/2026 — repetida tres vegades).** Fins que Joan doni l'**OK definitiu del tall del domini**, el WordPress de producció és **només de lectura**: no s'hi modifica contingut, ni plugins, ni configuració, ni DNS, ni res. L'únic que s'hi fa és **consultar-lo** com a font de veritat per verificar dades. Qualsevol acció que escrigui al WP, o qualsevol proposta de tocar-lo, requereix l'OK explícit de Joan — i mentre no arribi, **no es fa ni es proposa**. Que el domini `guiesbarcelona.elglobusvermell.org` serveixi encara el WordPress és un **fet que es descriu**, mai una invitació a canviar-lo.
+- **El WordPress antic ja no és a producció.** Des del 23/12/2026 el domini `guiesbarcelona.elglobusvermell.org` serveix el web nou (Hugo) des del VPS d'Hetzner. El WordPress queda **desactivat però sencer** a `/var/www/wordpress__3/` (la seva configuració nginx és a `wordpress__3.conf.desactivat`) i amb còpia de seguretat a `/home/yunohost.backup/archives/pre-tall-guiesbarcelona-20261223.tar`. **No s'esborra** fins que el web nou porti uns dies funcionant i Joan ho digui. Qualsevol esborrada, reinstal·lació o canvi d'aquest directori requereix l'OK explícit de Joan.
 - **pa11y-ci** s'executa a cada commit — PRs no es mergegen si falla WCAG 2.1 AA
-- **Deploy producció és manual** (post-validació staging) — staging és automàtic
+- **Deploy a producció** (VPS Hetzner) i **previsualització** (GitHub Pages, `staging`, noindex) són tots dos automàtics en fer push a `main` (workflow `Deploy → Web (GitHub Pages + servidor)`)
 - `./publica-canvis` és el punt d'entrada per als editors (abstrau tot el Git)
 - **SRI** per a GoatCounter i Chart.js — no canviar versions sense actualitzar hashes
 - `robots.txt` dinàmic: blocat en dev, públic en staging/producció
 - **Schema.org:** JSON-LD a cada element (Organization, Article, Place, BreadcrumbList)
 - **Tauler de revisió (OBLIGATORI a cada tasca, Joan 22/10):** el document `static/admin/revisio/tasques.json` (publicat a `/admin/revisio/`) s'ha d'actualitzar **a cada tasca que es fa**, no al final de la sessió: marcar com a «fet» el punt que s'ha resolt (amb enllaç per verificar-lo), afegir-hi les **preguntes noves** que sorgeixin i les **funcionalitats** fetes. El 22/12/2026 es va passar un dia a intern; el 23/12/2026 es torna a publicar perquè el client pugui consultar l'estat de totes les tasques en un únic lloc, i es retirarà quan s'acabi el projecte.
-- **Després de cada push:** comprovar amb `gh run list` (o `scripts/estat-actions.sh`) que **Deploy → GitHub Pages** i **Accessibilitat (pa11y-ci)** han passat. No donar res per acabat fins que estiguin verds, i **preguntar a Joan si el desplegament s'ha vist bé**. Si falla, corregir abans de seguir.
+- **Després de cada push:** comprovar amb `gh run list` (o `scripts/estat-actions.sh`) que **Deploy → Web (GitHub Pages + servidor)** i **Accessibilitat (pa11y-ci)** han passat. No donar res per acabat fins que estiguin verds, i **preguntar a Joan si el desplegament s'ha vist bé**. Si falla, corregir abans de seguir.
 - **Fitxers grans:** no reescriure'ls mai amb lectura+escriptura (l'eina de lectura trunca); fer servir edicions dirigides (`edit`) o comprovar el nombre de línies abans i després.
 
 ---
