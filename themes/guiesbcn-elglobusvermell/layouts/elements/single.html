@@ -188,7 +188,14 @@
       </div>
       {{ end }}
 
-      {{ if not .Params.arquitectes }}{{ with .Params.any }}
+      {{/* Xavi (23/12/2026): l'any sortia dues vegades quan la fitxa no té
+           arquitectes i la primera intervenció porta el mateix any (Lesseps,
+           Carmel). Només es mostra la fila «Any» si cap intervenció ja el diu. */}}
+      {{ $anyRepetit := false }}
+      {{ range .Params.intervencions }}
+        {{ if eq (printf "%v" (.any | default "")) (printf "%v" ($.Params.any | default "")) }}{{ $anyRepetit = true }}{{ end }}
+      {{ end }}
+      {{ if and (not .Params.arquitectes) (not $anyRepetit) }}{{ with .Params.any }}
       <div class="fitxa-dada">
         <dt>Any</dt>
         <dd>{{ . }}</dd>
