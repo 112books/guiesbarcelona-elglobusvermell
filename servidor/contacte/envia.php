@@ -112,7 +112,6 @@ $capcaleres = implode("\r\n", [
     'Reply-To: ' . $email,
     'Content-Type: text/plain; charset=UTF-8',
     'Content-Transfer-Encoding: 8bit',
-    'X-Mailer: PHP/' . PHP_VERSION,
 ]);
 
 // El cos i l'assumpte poden portar accents: es codifiquen en UTF-8.
