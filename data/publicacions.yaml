@@ -9,7 +9,7 @@
 - slug: gatcpac
   titol: "Arquitectura d'avantguarda. 1928-1939"
   edicio: 2016
-  color: "#adc0c5" # paleta oficial Xavi 2026-12-21
+  color: "#9dafb3" # paleta oficial Xavi 2026-12-21
   agrupacions_tematiques: [Períodes]
   camps:
     nom: Sí
@@ -312,7 +312,7 @@
 - slug: "09-25"
   titol: "La revolució tranquil·la. 2010-2025"
   edicio: "2026 (pendent)"
-  color: "#b2bc00" # paleta oficial Xavi 2026-12-21
+  color: "#9aa400" # paleta oficial Xavi 2026-12-21
   agrupacions_tematiques: [Períodes]
   camps:
     nom: Sí
