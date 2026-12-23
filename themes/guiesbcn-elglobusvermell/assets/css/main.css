@@ -389,6 +389,9 @@ main {
   margin: 0 0 0.9rem auto;   /* Joan (23/12): justificat a la dreta amb la resta. */
 }
 
+/* Joan (23/12): 3 px cap avall perquè «powered by» quadri amb la línia
+   d'«Avís legal» de la columna 2. */
+.footer-powered { margin-top: 3px; }
 .footer-powered-link { font-size: var(--mida-n); line-height: var(--interlineat-n); }
 .footer-powered-link strong { font-weight: 600; }
 
