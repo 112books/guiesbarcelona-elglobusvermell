@@ -1,6 +1,7 @@
 ---
 aliases:
   - /mercats/mercat-de-la-montserrat/
+  - /elements/mercat-de-la-montserrat/
 title: Mercat de Montserrat
 draft: false
 foto: ''

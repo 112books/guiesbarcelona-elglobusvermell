@@ -661,3 +661,13 @@ l'espai de la foto abans que carregui (menys salts de pàgina) i en priorititzen
 - **Motiu:** la versió sense accents (p. ex. `/arquitectes/josep-lluis-sert-i-lopez/`) donava 404 i només funcionava amb l'accent codificat. Ara redirigeix a l'adreça bona.
 - **Font de dades:** els noms de les carpetes de `content/ca/arquitectes/`. Cap col·lisió en treure els accents.
 - **Aprovació:** Joan, 16/12/2026 («ok»)
+
+
+### 2026-12-23 08:52 — renom de fitxa «Mercat de la Montserrat» → «Mercat de Montserrat»
+
+- **Autor del desament:** xaviglobus (commit `f2a236e`)
+- **Tipus:** fitxa
+- **Adreça antiga → nova:** `/elements/mercat-de-la-montserrat/` → `/elements/mercat-de-montserrat/`
+- **Resultat:** aplicat
+- **Aprovació:** automàtic — regla aprovada per Joan 17/11/2026
+- **Commit del robot:** el commit `auto:` que porta aquesta mateixa entrada
