@@ -129,6 +129,15 @@ jobs:
         if: steps.servidor.outputs.disponible == 'true'
         run: hugo --minify --environment production -d public-prod
 
+      # El gestor del formulari no és dins static/ (Hugo no l'ha de publicar a
+      # GitHub Pages, on es veuria el codi): aquí es copia al build de producció
+      # perquè viatgi amb la resta de fitxers.
+      - name: Posa el gestor del formulari al build de producció
+        if: steps.servidor.outputs.disponible == 'true'
+        run: |
+          install -d public-prod/contacte
+          cp servidor/contacte/envia.php public-prod/contacte/envia.php
+
       - name: Desplega al servidor de producció
         if: steps.servidor.outputs.disponible == 'true'
         env:
@@ -142,8 +151,11 @@ jobs:
           printf '%s\n' "$SSH_KEY" > ~/.ssh/deploy_guiesbcn
           chmod 600 ~/.ssh/deploy_guiesbcn
           ssh-keyscan -p "$SSH_PORT" "$SSH_HOST" >> ~/.ssh/known_hosts 2>/dev/null
-          # envia.php viu al servidor (Hugo no el publica a posta): no es toca
-          rsync -az --delete --exclude 'contacte/envia.php' \
+          # Sense -z: el servidor té 2 GB de RAM i comprimint, l'rsync pujava a
+          # 250 MB i l'OOM killer matava la base de dades (23/12/2026).
+          # --max-alloc: si algun dia torna a necessitar més, que falli ell i no
+          # la màquina.
+          rsync -a --delete --max-alloc=256M \
             -e "ssh -i ~/.ssh/deploy_guiesbcn -p $SSH_PORT -o StrictHostKeyChecking=yes" \
             public-prod/ "$SSH_USER@$SSH_HOST:$SSH_PATH/"
 
