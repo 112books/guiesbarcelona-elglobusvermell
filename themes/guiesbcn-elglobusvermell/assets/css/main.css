@@ -392,17 +392,23 @@ main {
 .footer-powered-link { font-size: var(--mida-n); line-height: var(--interlineat-n); }
 .footer-powered-link strong { font-weight: 600; }
 
-/* La signatura de LinuxBCN desplega els serveis en passar-hi el ratolí (Joan, 21/12). */
+/* La signatura de LinuxBCN desplega els serveis en passar-hi el ratolí (Joan, 21/12).
+   Joan (23/12): quan és invisible, no pot contribuir a l'amplada del carril de la
+   columna, perquè si no la columna 3 queda més ampla del compte i el forat
+   respecte la 2 sembla més gran dels 35 px del gap. */
 .footer-powered-services {
   margin: 0.25rem 0 0;
   font-size: var(--mida-n); line-height: var(--interlineat-n);
   max-height: 0;
+  max-width: 0;
   opacity: 0;
   overflow: hidden;
-  transition: max-height 0.3s ease, opacity 0.3s ease, margin 0.3s ease;
+  white-space: nowrap;
+  transition: max-height 0.3s ease, max-width 0.3s ease, opacity 0.3s ease, margin 0.3s ease;
 }
 .footer-powered:hover .footer-powered-services {
   max-height: 2rem;
+  max-width: 20rem;
   opacity: 1;
 }
 
