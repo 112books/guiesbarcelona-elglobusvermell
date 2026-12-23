@@ -1,6 +1,7 @@
 ---
 aliases:
   - /mercats/placa-i-mercat-de-la-marina/
+  - /mercats/mercat-de-la-marina/
 title: Plaça i Mercat de la Marina
 draft: false
 foto: /img/elements/placa-i-mercat-de-la-marina.jpg

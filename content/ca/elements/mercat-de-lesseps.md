@@ -33,5 +33,5 @@ descripcio: ''
 descripcio_nomenclator: ''
 districte: Gràcia
 ordre: 8
-zona: Nous barris
+zona: Gràcia
 ---
