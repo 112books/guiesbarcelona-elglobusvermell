@@ -370,7 +370,10 @@ main {
   display: flex;
   flex-wrap: wrap;
   gap: 0.2rem 0.75rem;
-  margin-top: 0.9rem;
+  /* Joan (23/12, vespre): 3 px menys entre «Crèdits del projecte» i «Avís legal»
+     (de 14,4 px a 11,4 px). El marge del <p> és més petit i queda absorbit per
+     la fusió de marges, així que el forat real és exactament aquest. */
+  margin-top: calc(0.9rem - 3px);
 }
 .footer-legal-links a { white-space: nowrap; }
 
