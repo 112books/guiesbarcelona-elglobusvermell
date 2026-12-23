@@ -51,6 +51,9 @@ Fotografies de les biblioteques/
 # les versions de treball són a static/img/publicacions.
 /portades-finals/
 
+# Portades definitives dels altres set plànols, enviades per Joan Vitoria el 23/12 (30 MB).
+/darreres-portades/
+
 # HTML generat de l'informe d'auditoria (es regenera amb scripts/informe-pdf.py;
 # el PDF sí que es guarda, que és el document que es comparteix)
 /.ai/informe-auditoria-*.html
