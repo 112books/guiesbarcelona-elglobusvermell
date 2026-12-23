@@ -8,3 +8,5 @@ enableRobotsTXT = true
 
 [params]
   env = "production"
+  # URL del gestor PHP del formulari de contacte (servidor nou post-migració)
+  envia_php_url = "https://guiesbarcelona.elglobusvermell.org/contacte/envia.php"
