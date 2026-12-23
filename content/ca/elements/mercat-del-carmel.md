@@ -1,14 +1,29 @@
 ---
-aliases: ["/mercats/mercat-del-carmel/"]
-adreca: Llobregós, 149
-descripcio: 'Projecte original: 1969'
-districte: "Horta-Guinardó"
-zona: "Nous barris"
-ordre: 12
+aliases:
+  - /mercats/mercat-del-carmel/
+title: Mercat del Carmel
 draft: false
+foto: ''
+foto_autoria: El Globus Vermell
+foto_peu: ''
+fotos_addicionals: []
+publicacions:
+  - mercats
+temes_transversals: []
+adreca: Llobregós, 149
+any: '1969'
+arquitectes: []
+tipologia: ''
+proteccio: ''
+superficie: null
+intervencions: []
+premis: []
+web: ''
 lat: 41.4238599
 long: 2.1555809
-publicacions:
-- mercats
-title: Mercat del Carmel
+descripcio: 'Projecte original: 1969'
+descripcio_nomenclator: ''
+districte: Horta-Guinardó
+ordre: 12
+zona: Nous barris
 ---
