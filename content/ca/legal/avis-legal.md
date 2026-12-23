@@ -21,13 +21,13 @@ Aquest web, *Guies de Barcelona*, publica informació sobre edificis, espais i e
 
 ### Continguts del web
 
-Els textos, imatges, mapes i dades publicats en aquest web són propietat d'**El Globus Vermell** o dels seus autors i col·laboradors. Estan disponibles sota la llicència **Creative Commons Reconeixement - Compartir Igual 4.0 Internacional (CC BY-SA 4.0)**, llevat que s'indiqui el contrari per a un contingut concret.
+Els textos, imatges, mapes i dades publicats en aquest web són propietat d'**El Globus Vermell** o dels seus autors i col·laboradors. Estan disponibles sota la llicència **Creative Commons Reconeixement - NoComercial - Compartir Igual 4.0 Internacional (CC BY-NC-SA 4.0)**, llevat que s'indiqui el contrari per a un contingut concret.
 
-Podeu consultar els termes complets de la llicència a: [creativecommons.org/licenses/by-sa/4.0/deed.ca](https://creativecommons.org/licenses/by-sa/4.0/deed.ca)
+Podeu consultar els termes complets de la llicència a: [creativecommons.org/licenses/by-nc-sa/4.0/deed.ca](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca)
 
 ### Fotografies
 
-Cada fotografia indica l'autoria a peu d'imatge. La llicència aplicable a cada imatge és la que s'hi indica (habitualment CC BY-SA 4.0). Si voleu utilitzar imatges per a finalitats no cobertes per la llicència, poseu-vos en contacte amb nosaltres.
+Cada fotografia indica l'autoria a peu d'imatge. La llicència aplicable a cada imatge és la que s'hi indica (habitualment CC BY-NC 4.0). Si voleu utilitzar imatges per a finalitats no cobertes per la llicència, poseu-vos en contacte amb nosaltres.
 
 ### Codi font
 
