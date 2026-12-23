@@ -112,6 +112,8 @@ def main():
     ap = argparse.ArgumentParser(description='Audita les fitxes de Mercats i els seus arquitectes')
     ap.add_argument('--publicacio', default='mercats', help='slug de la publicació (per defecte: mercats)')
     ap.add_argument('--informe', default=None, help='camí de l\'informe Markdown')
+    ap.add_argument('--llista-orfenes', default=None,
+                    help='escriu també la llista de noms orfes en un altre Markdown')
     args = ap.parse_args()
 
     arqs, els = carrega()
@@ -434,6 +436,42 @@ def main():
     open(desti, 'w', encoding='utf-8').write(informe)
     print(informe)
     print('\n→ Escrit a', os.path.relpath(desti, ARREL))
+
+    # ---- llista de noms orfes per revisar-la d'una tirada --------------------
+    if args.llista_orfenes:
+        L = []
+        B = L.append
+        B('# Noms d\'arquitecte que no casen amb cap fitxa')
+        B('')
+        B('Llista generada amb `python3 scripts/audita-mercats.py --llista-orfenes %s`.'
+          % os.path.relpath(args.llista_orfenes, ARREL))
+        B('')
+        B('- Data: %s' % avui)
+        B('- %d noms diferents, escrits a %d fitxes d\'edifici'
+          % (len(orfenes), len({k for v in orfenes.values() for k in v})))
+        B('- Cada fila és un enllaç del web que no porta enlloc. A l\'última columna hi ha la')
+        B('  fitxa d\'arquitecte que li correspondria, quan el nom s\'hi assembla prou.')
+        B('')
+        B('| Nom escrit a la fitxa | On surt | Fitxa que li correspondria |')
+        B('|---|---|---|')
+        amb = 0
+        for n in sorted(orfenes, key=lambda x: norm(x)):
+            els_k = orfenes[n]
+            enllacos = ', '.join('[/elements/%s/](/elements/%s/)' % (k, k) for k in els_k)
+            slug = fitxa_semblant(n)
+            if slug:
+                amb += 1
+                sug = '[/arquitectes/%s/](/arquitectes/%s/) — %s' % (slug, slug, arqs[slug].get('title'))
+            else:
+                sug = '—'
+            B('| %s | %s | %s |' % (n, enllacos, sug))
+        B('')
+        B('**%d dels %d noms tenen una fitxa que els correspon; els altres %d caldria decidir si'
+          % (amb, len(orfenes), len(orfenes) - amb))
+        B('són un arquitecte sense fitxa o una errada d\'escriptura.**')
+        B('')
+        open(args.llista_orfenes, 'w', encoding='utf-8').write('\n'.join(L))
+        print('→ Llista de noms orfes a', os.path.relpath(args.llista_orfenes, ARREL))
 
 
 if __name__ == '__main__':
