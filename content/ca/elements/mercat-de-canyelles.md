@@ -17,12 +17,17 @@ arquitectes:
 tipologia: ''
 proteccio: ''
 superficie: null
-intervencions: []
+intervencions:
+  - tipus: Projecte original
+    autors:
+      - Albert de Pablo Ponte
+    any: '1987'
+    descripcio: ''
 premis: []
 web: ''
 lat: 41.4418303
 long: 2.1643262
-descripcio: 'Projecte original: Albert de Pablo. 1987'
+descripcio: ''
 descripcio_nomenclator: ''
 districte: Nou Barris
 ordre: 15
