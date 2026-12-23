@@ -19,15 +19,23 @@ arquitectes:
 tipologia: ''
 proteccio: ''
 superficie: null
-intervencions: []
+intervencions:
+  - tipus: Projecte original
+    autors:
+      - Enric Piqué i Marco
+      - Antoni Canyelles i Torrent
+    any: '1960'
+    descripcio: ''
+  - tipus: Projecte
+    autors:
+      - AA25 Arquitectura & Instal·lacions
+    any: '2019'
+    descripcio: S'enderroca l'edifici original i es construeix de nou el mercat a la mateixa ubicació
 premis: []
 web: ''
 lat: 41.4359805
 long: 2.2061105
-descripcio: |-
-  Projecte original: Enric Piqué Marco i Antoni Canyelles i Torrent. 1960
-
-  Nou edifici: AA25 Arquitectura & Instal·lacions. 2019
+descripcio: ''
 descripcio_nomenclator: ''
 districte: Sant Andreu
 ordre: 3
