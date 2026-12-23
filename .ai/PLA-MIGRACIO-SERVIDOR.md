@@ -123,6 +123,25 @@ Amb això quedem desbloquejats del tot i el correu a Jorge no cal.
 6. **Joan:** OK explícit. Només llavors es fa el tall (canviar el workflow a `production` i, si és escenari A, el DNS).
 7. **Retirar el WordPress** només quan el web nou porti dies funcionant, i amb l'OK de Joan.
 
+### 5.1 Test funcional del `mail()` després de desplegar `envia.php`
+
+Un cop desplegat `envia.php` al servidor nou (usuari `tech`, port SSH 21100), comprovar que el formulari envia correus de veritat:
+
+```bash
+# Enviament de prova:
+curl -X POST https://guiesbarcelona.elglobusvermell.org/contacte/envia.php \
+  -d "nom=Test migració" \
+  -d "email=linuxbcn@gmail.com" \
+  -d "missatge=Prova mail() post-migració"
+
+# Verificar que ha sortit del servidor:
+ssh -p 21100 tech@<host-hetzner> 'sudo tail -50 /var/log/mail.log | grep elglobusvermell'
+
+# Verificar que ha arribat: mirar bustia de linuxbcn@gmail.com.
+```
+
+Si el correu no arriba o el `mail.log` registra un error, revisar la configuració de Postfix/sendmail del servidor abans de considerar la migració del formulari acabada.
+
 ---
 
 ## 6. Després del tall
