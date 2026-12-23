@@ -12,9 +12,11 @@ publicacions:
 temes_transversals:
   - dones-arquitectes
 adreca: Puigcerdà, 206
-any: '2014'
+any: '1966'
 arquitectes:
   - Comas-Pont Arquitectes
+  - Jordi Comas i Mora
+  - Anna Pont i Armengol
 tipologia: ''
 proteccio: ''
 superficie: null
@@ -26,9 +28,12 @@ intervencions:
   - tipus: Remodelació
     autors:
       - Comas-Pont Arquitectes
+      - Jordi Comas i Mora
+      - Anna Pont i Armengol
     any: '2014'
     descripcio: ''
 premis: []
+web: ''
 lat: 41.418723
 long: 2.2054461
 descripcio: ''
