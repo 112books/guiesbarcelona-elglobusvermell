@@ -424,7 +424,14 @@ main {
     grid-template-columns: minmax(0, 1fr);
     gap: var(--space-sm);
   }
-  .footer-col-suport { justify-self: start; }
+  /* A telèfons, les tres columnes una sota l'altra; la 1 i la 2 a l'esquerra,
+     la 3 centrada (Joan, 23/12/2026). */
+  .footer-col-guies { justify-self: start; }
+  .footer-col-suport {
+    justify-self: center;
+    text-align: center;
+  }
+  .footer-ajuntament { margin: 0 auto 0.9rem; }
   .footer-logo { height: 3.5rem; }
 }
 
