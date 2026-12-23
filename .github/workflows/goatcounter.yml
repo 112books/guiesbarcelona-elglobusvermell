@@ -35,7 +35,11 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add admin-intern/stats/analytics.json
+          # Còpia per a la pàgina interna /admin/estadistiques/ (Hugo la llegeix
+          # com a hugo.Data.estadistiques). És la mateixa informació que
+          # admin-intern/stats/analytics.json, que continua sent la font.
+          cp admin-intern/stats/analytics.json data/estadistiques.json
+          git add admin-intern/stats/analytics.json data/estadistiques.json
           if git diff --staged --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else

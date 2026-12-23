@@ -1,112 +1,114 @@
+{{/* Estadístiques d'ús (GoatCounter) — pàgina interna /admin/estadistiques/.
+     Les dades surten de data/estadistiques.json, que actualitza cada 6 hores el
+     workflow «Fetch GoatCounter stats» (scripts/build-stats.py). */}}
 {{ define "main" }}
-{{ $hits     := dict }}
-{{ $total    := dict }}
-{{ $browsers := dict }}
-{{ $systems  := dict }}
-{{ $refs     := dict }}
-{{ $mapaEvs  := dict }}
-{{ $lastUpd  := "" }}
-
-{{ with hugo.Data.stats }}
-  {{ with .hits     }}{{ $hits     = . }}{{ end }}
-  {{ with .total    }}{{ $total    = . }}{{ end }}
-  {{ with .browsers }}{{ $browsers = . }}{{ end }}
-  {{ with .systems  }}{{ $systems  = . }}{{ end }}
-  {{ with .refs     }}{{ $refs     = . }}{{ end }}
-  {{ with (index . "mapa-events") }}{{ $mapaEvs = . }}{{ end }}
+{{ $d := hugo.Data.estadistiques }}
+{{ $total := 0 }}{{ $unic := 0 }}{{ $hits := slice }}{{ $seccions := dict }}
+{{ $navegadors := slice }}{{ $sistemes := slice }}{{ $mides := slice }}{{ $llocs := slice }}{{ $refs := slice }}
+{{ $dies := slice }}{{ $generat := "" }}{{ $periode := dict }}
+{{ with $d }}
+  {{ with .generated }}{{ $generat = . }}{{ end }}
+  {{ with .period }}{{ $periode = . }}{{ end }}
+  {{ with .total }}{{ $total = . }}{{ end }}
+  {{ with .total_unique }}{{ $unic = . }}{{ end }}
+  {{ with .hits }}{{ $hits = . }}{{ end }}
+  {{ with .by_section }}{{ $seccions = . }}{{ end }}
+  {{ with .browsers }}{{ $navegadors = . }}{{ end }}
+  {{ with .systems }}{{ $sistemes = . }}{{ end }}
+  {{ with .sizes }}{{ $mides = . }}{{ end }}
+  {{ with .locations }}{{ $llocs = . }}{{ end }}
+  {{ with .refs }}{{ $refs = . }}{{ end }}
+  {{ with .hits_by_day }}{{ $dies = . }}{{ end }}
 {{ end }}
-{{ with resources.Get "stats/last-update.txt" }}{{ $lastUpd = .Content | strings.TrimSpace }}{{ end }}
 
 <section class="stats-dashboard">
   <header class="stats-cap">
     <h1>{{ .Title }}</h1>
-    {{ with $lastUpd }}<p class="stats-update">Última actualització: {{ . }}</p>{{ end }}
+    {{ with $generat }}<p class="stats-update">Dades de GoatCounter · última actualització: {{ substr . 0 10 }} a les {{ substr . 11 5 }} UTC</p>{{ end }}
+    {{ with $periode }}<p class="stats-update">Període: {{ .start }} → {{ .end }}</p>{{ end }}
   </header>
 
-  {{/* ── Resum ─────────────────────────────────────────────────── */}}
-  {{ with $total }}
   <div class="stats-resum">
-    {{ with .total_unique_visitors }}<div class="stats-card"><span class="stats-num">{{ . }}</span><span class="stats-lab">visitants únics</span></div>{{ end }}
-    {{ with .total_pageviews       }}<div class="stats-card"><span class="stats-num">{{ . }}</span><span class="stats-lab">pàgines vistes</span></div>{{ end }}
-    {{ with .total_events          }}<div class="stats-card"><span class="stats-num">{{ . }}</span><span class="stats-lab">events de mapa</span></div>{{ end }}
+    <div class="stats-card"><span class="stats-num">{{ $total }}</span><span class="stats-lab">pàgines vistes</span></div>
+    {{ if $unic }}<div class="stats-card"><span class="stats-num">{{ $unic }}</span><span class="stats-lab">visitants únics</span></div>{{ end }}
+    <div class="stats-card"><span class="stats-num">{{ len $dies }}</span><span class="stats-lab">dies amb visites</span></div>
   </div>
-  {{ end }}
 
   <div class="stats-cols">
-
-    {{/* ── Pàgines més visitades ──────────────────────────────── */}}
-    {{ with $hits.hits }}
-    <div class="stats-bloc">
-      <h2>Pàgines més visitades <small>(30 dies)</small></h2>
-      <ol class="stats-llista">
-        {{ range first 20 . }}
-        <li>
-          <a href="{{ .path }}">{{ if .title }}{{ .title }}{{ else }}{{ .path }}{{ end }}</a>
-          <span class="stats-xifra">{{ .count }}</span>
-        </li>
-        {{ end }}
-      </ol>
-    </div>
-    {{ end }}
-
-    <div class="stats-col-dreta">
-
-      {{/* ── Referrers ──────────────────────────────────────── */}}
-      {{ with $refs.refs }}
+    <div>
+      {{ with $hits }}
       <div class="stats-bloc">
-        <h2>Orígens</h2>
-        <ol class="stats-llista stats-llista-sm">
-          {{ range first 10 . }}
-          <li>
-            <span>{{ if .ref_scheme }}{{ .ref_scheme }}://{{ end }}{{ .ref }}</span>
-            <span class="stats-xifra">{{ .count }}</span>
-          </li>
+        <h2>Pàgines més visitades</h2>
+        <ol class="stats-llista">
+          {{ range first 25 . }}
+          <li><span class="stats-path">{{ .path }}</span> <span class="stats-xifra">{{ .count }}</span></li>
           {{ end }}
         </ol>
       </div>
       {{ end }}
 
-      {{/* ── Navegadors ─────────────────────────────────────── */}}
-      {{ with $browsers.browsers }}
+      {{ with $seccions }}
+      <div class="stats-bloc">
+        <h2>Per secció</h2>
+        <ol class="stats-llista stats-llista-sm">
+          {{ range $k, $v := . }}
+          <li><span class="stats-path">{{ $k }}</span> <span class="stats-xifra">{{ $v }}</span></li>
+          {{ end }}
+        </ol>
+      </div>
+      {{ end }}
+    </div>
+
+    <div class="stats-col-dreta">
+      {{ with $navegadors }}
       <div class="stats-bloc">
         <h2>Navegadors</h2>
-        <ul class="stats-llista stats-llista-sm">
-          {{ range first 8 . }}
-          <li><span>{{ .browser }}</span><span class="stats-xifra">{{ .count }}</span></li>
-          {{ end }}
-        </ul>
+        <ol class="stats-llista stats-llista-sm">
+          {{ range . }}<li><span class="stats-path">{{ .name }}</span> <span class="stats-xifra">{{ .count }}</span></li>{{ end }}
+        </ol>
       </div>
       {{ end }}
 
-      {{/* ── SO ─────────────────────────────────────────────── */}}
-      {{ with $systems.systems }}
+      {{ with $sistemes }}
       <div class="stats-bloc">
         <h2>Sistemes</h2>
-        <ul class="stats-llista stats-llista-sm">
-          {{ range first 8 . }}
-          <li><span>{{ .system }}</span><span class="stats-xifra">{{ .count }}</span></li>
-          {{ end }}
-        </ul>
+        <ol class="stats-llista stats-llista-sm">
+          {{ range . }}<li><span class="stats-path">{{ .name }}</span> <span class="stats-xifra">{{ .count }}</span></li>{{ end }}
+        </ol>
       </div>
       {{ end }}
 
-    </div>{{/* fi stats-col-dreta */}}
-  </div>{{/* fi stats-cols */}}
-
-  {{/* ── Esdeveniments del mapa ─────────────────────────────── */}}
-  {{ with $mapaEvs.hits }}
-  <div class="stats-bloc stats-bloc-mapa">
-    <h2>Interaccions al mapa</h2>
-    <ol class="stats-llista">
-      {{ range first 30 . }}
-      <li>
-        <span class="stats-path">{{ .path }}</span>
-        <span class="stats-xifra">{{ .count }}</span>
-      </li>
+      {{ with $mides }}
+      <div class="stats-bloc">
+        <h2>Mides de pantalla</h2>
+        <ol class="stats-llista stats-llista-sm">
+          {{ range . }}<li><span class="stats-path">{{ .name }}</span> <span class="stats-xifra">{{ .count }}</span></li>{{ end }}
+        </ol>
+      </div>
       {{ end }}
-    </ol>
-  </div>
-  {{ end }}
 
+      {{ with $llocs }}
+      <div class="stats-bloc">
+        <h2>Països</h2>
+        <ol class="stats-llista stats-llista-sm">
+          {{ range . }}<li><span class="stats-path">{{ .name }}</span> <span class="stats-xifra">{{ .count }}</span></li>{{ end }}
+        </ol>
+      </div>
+      {{ end }}
+
+      {{ with $refs }}
+      <div class="stats-bloc">
+        <h2>D'on venen</h2>
+        <ol class="stats-llista stats-llista-sm">
+          {{ range first 15 . }}<li><span class="stats-path">{{ .name }}</span> <span class="stats-xifra">{{ .count }}</span></li>{{ end }}
+        </ol>
+      </div>
+      {{ end }}
+    </div>
+  </div>
+
+  <p class="stats-update">Aquesta pàgina no s'indexa. El compte de GoatCounter és
+    <a href="https://guiesbarcelona.goatcounter.com">guiesbarcelona.goatcounter.com</a>
+    (les estadístiques són privades: cal el correu i la contrasenya del compte).</p>
 </section>
 {{ end }}

@@ -13,7 +13,8 @@
 {{ if eq site.Params.env "staging" }}<meta name="robots" content="noindex, nofollow, noai, noimageai, noarchive, nositelinkssearchbox">{{ end }}
 {{/* La pàgina 404 la genera Hugo amb el títol en anglès i sense noindex
      (auditoria de SEO, 22/12): es titula en català i no s'indexa. */}}
-{{ if eq .Kind "404" }}<meta name="robots" content="noindex">
+{{ if or (eq .Kind "404") .Params.noindex }}<meta name="robots" content="noindex">{{ end }}
+{{ if eq .Kind "404" }}
 <title>Pàgina no trobada — {{ site.Title }}</title>
 {{ else }}
 <title>{{ if and (not .IsHome) .Title }}{{ .Title }} — {{ end }}{{ site.Title }}</title>
