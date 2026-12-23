@@ -38,7 +38,7 @@ premis: []
 web: ''
 lat: 41.446889
 long: 2.179478
-descripcio: 'Projecte original: Estudi AGR (Josep Anglada, Daniel Gelabert i Josep Ribas). 1960'
+descripcio: ''
 descripcio_nomenclator: ''
 districte: Nou Barris
 ordre: 18
