@@ -42,6 +42,7 @@
   <section class="arquitecte-bio">
     {{ with $descripcio }}{{ . | markdownify }}{{ end }}
     {{ if or $linkCoac $linkWikipedia $linkWeb }}
+    <p class="arquitecte-links-titol">+ INFORMACIÓ</p>
     <div class="arquitecte-links">
       {{ with $linkWeb }}
       <a href="{{ . }}" class="arquitecte-link arquitecte-link--web" target="_blank" rel="noopener noreferrer">
