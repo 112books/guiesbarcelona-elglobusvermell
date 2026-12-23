@@ -17,7 +17,7 @@ foto: /img/publicacions/mercats.jpg
 portada_paper: /img/publicacions/portada-paper/mercats.jpg
 ---
 
-*L’evolució urbana de Barcelona i el creixement de la xarxa de mercats*
+_L’evolució urbana de Barcelona i el creixement de la xarxa de mercats_
 
 Tot al llarg de la història els mercats han estat, aquí i arreu, una part important de la vida de les ciutats, els indrets on tenien lloc les transaccions comercials, tant d’aliments com d’altres tipus de productes. Mentre els artesans es concentraven en determinades zones de les ciutats, agricultors, ramaders i altres comerciants es reunien en llocs més específics: els mercats.
 
@@ -145,11 +145,10 @@ Més endavant, ja en ple segle xx, el desenvolupament d’aquests barris va fer 
 
 #### Gràcia
 
-#### Sant Martí de Provençals
-
 #### Horta
 
 #### Sant Andreu
+Sant Martí de Provençals
 
 ### Nous barris
 
@@ -161,14 +160,14 @@ A més dels mercats d’alimentació, Barcelona disposa de diversos mercats no a
 
 ## Bibliografia Relacionada
 
-**[Els mercats de Barcelona](https://aladi.diba.cat/record=b1044757~S171*cat)**. Ajuntament de Barcelona. 1992
+[**Els mercats de Barcelona**](https://aladi.diba.cat/record=b1044757~S171*cat). Ajuntament de Barcelona. 1992
 
-**[Mercats de Barcelona](https://aladi.diba.cat/record=b1478659~S171*cat)**. Institut Municipal de Mercats de Barcelona i Angle Editorial. 2007
+[**Mercats de Barcelona**](https://aladi.diba.cat/record=b1478659~S171*cat). Institut Municipal de Mercats de Barcelona i Angle Editorial. 2007
 
-**[Barcelone, la ville des marchés / Barcelona, la ciudad de los mercados](https://aladi.diba.cat/record=b1969610~S171*cat)**. Mon Cher Watson. 2015
+[**Barcelone, la ville des marchés / Barcelona, la ciudad de los mercados**](https://aladi.diba.cat/record=b1969610~S171*cat). Mon Cher Watson. 2015
 
 **Mercats. L’experiència de Barcelona**. Ajuntament de Barcelona. 2015
 
-**[Mercats de Barcelona. Segle XIX](https://aladi.diba.cat/record=b1842054~S171*cat)**. Ajuntament de Barcelona. 2016
+[**Mercats de Barcelona. Segle XIX**](https://aladi.diba.cat/record=b1842054~S171*cat). Ajuntament de Barcelona. 2016
 
-**[Mercats de Barcelona. Segles XX i XXI](https://aladi.diba.cat/record=b1912998~S171*cat)**. Ajuntament de Barcelona. 2018
+[**Mercats de Barcelona. Segles XX i XXI**](https://aladi.diba.cat/record=b1912998~S171*cat). Ajuntament de Barcelona. 2018
