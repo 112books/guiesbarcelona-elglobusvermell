@@ -337,20 +337,17 @@ main {
   margin: 0 auto;
   padding: 0 var(--space-md);
   display: grid;
-  /* La tercera columna ocupa només el que li cal i va enganxada a la dreta;
-     la resta es reparteix 1,3 : 0,8 entre la primera i la segona. */
-  /* Columna del mig més ampla (Joan, 23/12): així «Accessibilitat» cap a la
-     mateixa línia que la resta d'enllaços legals. */
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr) auto;
-  /* Joan (23/12): 35 px entre la segona i la tercera columna; l'espai entre la
-     primera i la segona ha de ser més gran (ho fa el marge de la primera). */
+  /* Joan (23/12): la segona columna s'arramba a la tercera deixant exactament
+     35 px, i tot l'espai sobrant queda entre la primera i la segona. Per això
+     la columna del mig pren tot el que queda (1fr) i el contingut es col·loca
+     a la vora dreta del seu carril amb justify-self: end. */
+  grid-template-columns: max-content 1fr max-content;
   column-gap: 2.1875rem;
   row-gap: var(--space-md);
   align-items: start;
 }
 
-/* La primera columna deixa més aire cap a la segona (Joan, 23/12). */
-.footer-col-entitat { margin-right: 2.5rem; }
+.footer-col-guies { justify-self: end; }
 
 .footer-col p { margin: 0 0 0.2rem; }
 .footer-col p:last-child { margin-bottom: 0; }
@@ -377,14 +374,11 @@ main {
 }
 .footer-legal-links a { white-space: nowrap; }
 
-/* Columna 3 — suport de l'Ajuntament i signatura de LinuxBCN. El bloc va
-   enganxat a la dreta del peu, però el seu contingut alineat a l'esquerra:
-   el logotip comença on comença «Amb el suport de:» (Joan, 21/12/2026). */
+/* Columna 3 — suport de l'Ajuntament i signatura de LinuxBCN. Bloc arrambat
+   al marge dret i contingut justificat a la dreta, logotip de l'Ajuntament
+   inclòs (Joan, 23/12/2026). */
 .footer-col-suport {
   justify-self: end;
-  /* Mar (23/12): el bloc, arrambat al marge dret i més separat de la segona columna.
-     Joan (23/12): el contingut de dins, alineat a la dreta, fent caixa amb el
-     marge dret de la pàgina (logotip de l'Ajuntament inclòs). */
   text-align: right;
 }
 .footer-suport-etiqueta { margin-bottom: 0.45rem; }
@@ -392,7 +386,7 @@ main {
   display: block;
   height: 2.3rem;   /* un 30% més que abans (1,75rem) */
   width: auto;
-  margin-bottom: 0.9rem;
+  margin: 0 0 0.9rem auto;   /* Joan (23/12): justificat a la dreta amb la resta. */
 }
 
 .footer-powered-link { font-size: var(--mida-n); line-height: var(--interlineat-n); }
