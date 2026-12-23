@@ -39,7 +39,7 @@ intervencions:
       - Marta Bayona Mas
       - Albert Valero Cabré
     any: '2014'
-    descripcio: Transformació i ampliació del conjunt d'equipaments del Mercat del Guinardó
+    descripcio: Transformació i ampliació en conjunt d'equipaments del Mercat del Guinardó
 premis: []
 web: ''
 lat: 41.4192227
