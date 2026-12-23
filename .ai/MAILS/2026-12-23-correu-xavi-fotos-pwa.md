@@ -2,7 +2,7 @@
 **Per a:** Xavi Ruiz — xavirg@elglobusvermell.org
 **Còpia:** Mar Balcells, Joan Vitoria
 **Assumpte:** Fotos (sí, es redueixen soles), l'app al mòbil (es pot fer) i els colors
-**Data esborrany:** 23/12/2026 · **Enviament:** pendent (per Joan)
+**Data esborrany:** 23/12/2026 · **Enviat:** 23/12/2026 (per Joan) · **Nota:** enviat com a **cadena nova** — amb tants correus i respostes creuades s'havien perdut · **Resposta:** pendent
 
 ---
 
