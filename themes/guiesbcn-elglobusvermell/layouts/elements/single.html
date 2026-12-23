@@ -149,13 +149,20 @@
            Matís 16/11: «Nom i ús actual» descriu l'edifici, no és una obra,
            i per tant no ha d'amagar la fila. */}}
       {{ $ivDobra := false }}{{ range .Params.intervencions }}{{ if not (in (slice "Nom i ús actual" "Ús actual" "Nom actual") .tipus) }}{{ $ivDobra = true }}{{ end }}{{ end }}{{ $mostrarArquitectes := and .Params.arquitectes (not $ivDobra) }}
+      {{/* $anyRepetit: cert si una intervenció porta el mateix any que .Params.any.
+           L'usem per no repetir-lo ni al costat dels arquitectes (línia més avall),
+           ni a la fila «Any» independent (bloc més avall). Xavi, 23/12/2026. */}}
+      {{ $anyRepetit := false }}
+      {{ range .Params.intervencions }}
+        {{ if eq (printf "%v" (.any | default "")) (printf "%v" ($.Params.any | default "")) }}{{ $anyRepetit = true }}{{ end }}
+      {{ end }}
       {{ with and $mostrarArquitectes .Params.arquitectes }}
       <div class="fitxa-dada">
         <dt>{{ if gt (len .) 1 }}Arquitectes{{ else }}Arquitecte{{ end }}</dt>
         <dd>
           {{ range $i, $a := . }}
             {{ if $i }}, {{ end }}<a href="{{ printf "arquitectes/%s/" ($a | urlize) | relURL }}">{{ $a }}</a>
-          {{ end }}{{ with $.Params.any }}, {{ . }}{{ end }}
+          {{ end }}{{ if not $anyRepetit }}{{ with $.Params.any }}, {{ . }}{{ end }}{{ end }}
         </dd>
       </div>
       {{ end }}
@@ -188,13 +195,8 @@
       </div>
       {{ end }}
 
-      {{/* Xavi (23/12/2026): l'any sortia dues vegades quan la fitxa no té
-           arquitectes i la primera intervenció porta el mateix any (Lesseps,
-           Carmel). Només es mostra la fila «Any» si cap intervenció ja el diu. */}}
-      {{ $anyRepetit := false }}
-      {{ range .Params.intervencions }}
-        {{ if eq (printf "%v" (.any | default "")) (printf "%v" ($.Params.any | default "")) }}{{ $anyRepetit = true }}{{ end }}
-      {{ end }}
+      {{/* La fila «Any» només apareix si la fitxa no té arquitectes (altrament
+           l'any ja surt al costat dels arquitectes) i cap intervenció ja el porta. */}}
       {{ if and (not .Params.arquitectes) (not $anyRepetit) }}{{ with .Params.any }}
       <div class="fitxa-dada">
         <dt>Any</dt>
