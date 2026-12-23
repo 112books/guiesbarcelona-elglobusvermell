@@ -10,6 +10,7 @@
 - [Stadia Maps](reference_stadiamaps.md) — Compte webmaster@linuxbcn.com, domain auth, dashboard property 104841, estils en ús
 - [Sense emojis](feedback_no_emojis.md) — L'usuari no vol emojis en cap context, mai.
 - [To missatges Xavi](feedback_to_xavi.md) — Tracte proper, salutació sempre, acabar amb "Seguim!"
+- [Fil únic per tema amb Xavi](feedback_fil_correus_xavi.md) — Mai obrir correu nou si ja hi ha fil obert; Reply dins el fil
 - [Commits i deploys](feedback_commits.md) — Commits individuals per tasca, deploys agrupats per tasques similars
 - [Portades retallades «en paper»](project_portades_retallades_en_paper.md) — 11 retalls sense logo ni «CAT» aplicats a la columna esquerra dels plànols (17/12), amb versió de 560 px, i títol del plànol a dalt de l'índex lateral
 
