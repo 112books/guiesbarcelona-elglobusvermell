@@ -1,21 +1,45 @@
 ---
-aliases: ["/mercats/mercat-de-felip-ii/"]
-adreca: Felip II, 118
-districte: "Sant Martí"
-zona: "Nous barris"
-ordre: 2
+aliases:
+  - /mercats/mercat-de-felip-ii/
+title: Mercat de Felip II
 draft: false
 foto: /img/elements/mercat-de-felip-ii.jpg
+foto_autoria: El Globus Vermell
+foto_peu: ''
+fotos_addicionals: []
+publicacions:
+  - mercats
+temes_transversals: []
+adreca: Felip II, 118
+any: '1966'
+arquitectes:
+  - Josep Anglada Rosselló
+  - Daniel Gelabert i Fontova
+  - José Ribas i González
+  - Valeri Consultors Associats
+tipologia: ''
+proteccio: ''
+superficie: null
 intervencions:
-- any: '2002'
-  autors:
-    - 'Valeri Consultors Associats'
-  descripcio: 'Projecte original: Estudi AGR (Josep Anglada, Daniel Gelabert i Josep
-    Ribas). 1966'
-  tipus: Remodelació
+  - tipus: Projecte original
+    autors:
+      - Josep Anglada Rosselló
+      - Daniel Gelabert i Fontova
+      - José Ribas i González
+    any: '1966'
+    descripcio: ''
+  - tipus: Remodelació
+    autors:
+      - Valeri Consultors Associats
+    any: '2002'
+    descripcio: ''
+premis: []
+web: ''
 lat: 41.4222131
 long: 2.1852917
-publicacions:
-- mercats
-title: Mercat de Felip II
+descripcio: ''
+descripcio_nomenclator: ''
+districte: Sant Martí
+ordre: 2
+zona: Nous barris
 ---
