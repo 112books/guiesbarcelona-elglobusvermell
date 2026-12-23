@@ -3,7 +3,7 @@
 **Còpia:** Mar Balcells, Joan Vitoria
 **Assumpte:** Re: Resum del que s'ha fet aquests dies i tres decisions que depenen de vosaltres
 **Data esborrany:** 2026-12-23 (nit)
-**Enviat:** pendent OK Joan
+**Enviat:** 2026-12-23 (nit), dins el mateix fil
 **Respon a:** mateix fil (resposta al correu d'aquest vespre)
 
 ---
