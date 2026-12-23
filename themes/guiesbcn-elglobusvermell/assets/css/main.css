@@ -56,6 +56,24 @@
   --space-sm: 0.75rem;
   --space-md: 1.5rem;
   --space-lg: 3rem;
+  /* -- Unificacio d estils de text (Mar, 23/12/2026) -------------------------
+     Tres families: P (paragraf), H (titols) i N (tot el que no es P ni H).
+     En rem (16 px = 1 rem) perque escali amb la mida de lletra de l usuari;
+     entre parentesis, l equivalent en pixels que va passar la Mar.
+       P   18 px, interlineat 1,5x
+       H   37 / 28 / 20 px, interlineat 1,15x
+       N   13 px, interlineat 1,3x
+     I l espaiat a: 24 px entre blocs, 48 px per separar capitols. */
+  --mida-p:          1.125rem;   /* 18 px */
+  --mida-h1:         2.3125rem;  /* 37 px */
+  --mida-h2:         1.75rem;    /* 28 px */
+  --mida-h3:         1.25rem;    /* 20 px */
+  --mida-n:          0.8125rem;  /* 13 px */
+  --interlineat-p:   1.5;
+  --interlineat-h:   1.15;
+  --interlineat-n:   1.3;
+  --espai-a:         1.5rem;     /* 24 px */
+  --espai-a-doble:   3rem;       /* 48 px */
 }
 
 * { box-sizing: border-box; }
@@ -67,8 +85,8 @@ html {
 body {
   margin: 0;
   font-family: var(--font-sans);
-  font-size: var(--font-size-base);
-  line-height: var(--line-height);
+  font-size: var(--mida-p);
+  line-height: var(--interlineat-p);
   color: var(--color-text);
   background: var(--color-bg);
   padding-top: var(--header-height);
@@ -76,16 +94,16 @@ body {
 
 h1, h2, h3 {
   font-weight: 700;
-  line-height: 1.15;
+  line-height: var(--interlineat-h);
   margin: 0 0 var(--space-md);
 }
 
-h1 { font-size: var(--font-size-xl); }
-h2 { font-size: clamp(1.5rem, 3vw, 2.25rem); }
-h3 { font-size: 1.25rem; }
+h1 { font-size: clamp(1.9rem, 4vw, var(--mida-h1)); }
+h2 { font-size: clamp(1.45rem, 3vw, var(--mida-h2)); }
+h3 { font-size: var(--mida-h3); }
 
 /* Dins contingut de pàgina: els h2 separen seccions, cal més espai a sobre */
-main h2 { margin-top: 2.5rem; margin-bottom: 0.5rem; }
+main h2 { margin-top: var(--espai-a-doble); margin-bottom: var(--espai-a); }
 main h2:first-child { margin-top: 0; }
 
 /* Els títols que són enllaç (els noms dels arquitectes dins els plànols-guia) no
@@ -155,7 +173,8 @@ a {
   align-items: center;
   justify-content: center;
   text-decoration: none;
-  font-size: 1rem;
+  /* Menú superior: es P, 18 px (Mar, 23/12/2026) */
+  font-size: var(--mida-p);
 }
 
 .nav-icon {
@@ -216,7 +235,7 @@ a {
   border-radius: 0.375rem;
   background: var(--color-accent);
   color: #fff;
-  font-size: 0.875rem;
+  font-size: var(--mida-n); line-height: var(--interlineat-n);
   font-weight: 600;
   text-decoration: none;
   transform: translateY(-300%);
@@ -361,13 +380,13 @@ main {
   margin-bottom: 0.9rem;
 }
 
-.footer-powered-link { font-size: 0.86em; }
+.footer-powered-link { font-size: var(--mida-n); line-height: var(--interlineat-n); }
 .footer-powered-link strong { font-weight: 600; }
 
 /* La signatura de LinuxBCN desplega els serveis en passar-hi el ratolí (Joan, 21/12). */
 .footer-powered-services {
   margin: 0.25rem 0 0;
-  font-size: 0.8em;
+  font-size: var(--mida-n); line-height: var(--interlineat-n);
   max-height: 0;
   opacity: 0;
   overflow: hidden;
@@ -420,7 +439,7 @@ main {
 .terms-llista li { padding: 0.25rem 0; border-bottom: 1px solid var(--color-border, #e0e0e0); }
 .terms-llista a { text-decoration: none; }
 .terms-llista a:hover { text-decoration: underline; }
-.terms-count { color: #888; font-size: 0.85em; }
+.terms-count { color: #888; font-size: var(--mida-n); line-height: var(--interlineat-n); }
 
 /* ── Arquitectes: llistat amb cerca + abecedari ─────────────────────────── */
 
@@ -463,7 +482,7 @@ main {
   justify-content: center;
   width: 1.5rem;
   height: 1.5rem;
-  font-size: 0.8rem;
+  font-size: var(--mida-n); line-height: var(--interlineat-n);
   font-weight: 700;
   text-decoration: none;
   border-radius: 4px;
@@ -491,7 +510,7 @@ main {
   display: inline-block;
   margin-left: 0.5rem;
   padding: 0.1rem 0.5rem;
-  font-size: 0.7rem;
+  font-size: var(--mida-n); line-height: var(--interlineat-n);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.02em;
@@ -534,7 +553,7 @@ main {
 
 .filtre-grup-label {
   display: block;
-  font-size: 0.6875rem;
+  font-size: var(--mida-n); line-height: var(--interlineat-n);
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -591,11 +610,11 @@ main {
 }
 
 .filtre-btn-l2 {
-  font-size: 0.75rem;
+  font-size: var(--mida-n); line-height: var(--interlineat-n);
   opacity: 0.8;
 }
 
-.filtre-btn-count { font-size: 0.7rem; opacity: 0.7; font-weight: normal; }
+.filtre-btn-count { font-size: var(--mida-n); line-height: var(--interlineat-n); opacity: 0.7; font-weight: normal; }
 
 .filtre-btn.actiu {
   background: var(--pub-color, #333);
@@ -688,7 +707,7 @@ main {
   align-items: baseline;
   gap: 0.35rem 1rem;
   padding: 0.35rem 0.5rem;
-  font-size: 0.75rem;
+  font-size: var(--mida-n); line-height: var(--interlineat-n);
   color: var(--color-muted);
   background: #f8f9fa;
   border-bottom-left-radius: 0.5rem;
@@ -730,7 +749,7 @@ main {
   align-items: center;
   justify-content: center;
   color: #767676;
-  font-size: 0.875rem;
+  font-size: var(--mida-n); line-height: var(--interlineat-n);
   border: 2px dashed #ddd;
 }
 
@@ -886,7 +905,7 @@ main {
   border-radius: 2rem;
   background: color-mix(in srgb, var(--pub-color, #888), #000 20%);
   color: #fff;
-  font-size: 0.8rem;
+  font-size: var(--mida-n); line-height: var(--interlineat-n);
   text-decoration: none;
   font-weight: 500;
 }
@@ -902,7 +921,7 @@ main {
   border: 1px solid #d5d5d5;
   background: #f4f4f4;
   color: #5a5a5a;
-  font-size: 0.8rem;
+  font-size: var(--mida-n); line-height: var(--interlineat-n);
   font-weight: 500;
   text-decoration: none;
   transition: background 0.15s, color 0.15s;
@@ -950,7 +969,7 @@ main {
 /* Etiqueta permanent del punt de la fitxa (Xavi, 6/11): el nom sempre a la vista. */
 .fitxa-mapa-etiqueta {
   background: #111110; color: #fff; border: none; border-radius: 3px;
-  font-size: .78rem; font-weight: 600; padding: .2rem .45rem;
+  font-size: var(--mida-n); line-height: var(--interlineat-n); font-weight: 600; padding: .2rem .45rem;
   box-shadow: 0 1px 4px rgba(0,0,0,.3);
 }
 .fitxa-mapa-etiqueta::before { border-top-color: #111110; }
@@ -1028,7 +1047,7 @@ main {
   border-radius: 0.25rem;
   text-decoration: none;
   font-weight: 600;
-  font-size: 0.875rem;
+  font-size: var(--mida-n); line-height: var(--interlineat-n);
   color: var(--color-text);
   background: #fff;
   border: 1px solid #e0e0e0;
@@ -1042,7 +1061,7 @@ main {
 }
 
 .llistat-lletra-count {
-  font-size: 0.625rem;
+  font-size: var(--mida-n); line-height: var(--interlineat-n);
   font-weight: 400;
   opacity: 0.6;
   margin-left: 0.15rem;
@@ -1263,7 +1282,7 @@ main {
 }
 
 .publicacio-idioma-pdf {
-  font-size: 0.875rem;
+  font-size: var(--mida-n); line-height: var(--interlineat-n);
   color: var(--color-accent);
   text-decoration: none;
 }
@@ -1292,7 +1311,7 @@ main {
   border: 2px dashed #ddd;
   border-radius: 0.25rem;
   color: #999;
-  font-size: 0.8rem;
+  font-size: var(--mida-n); line-height: var(--interlineat-n);
   text-transform: uppercase;
   letter-spacing: 0.04em;
 }
@@ -1306,7 +1325,7 @@ main {
   .llistat-lletra {
     width: 1.75rem;
     height: 1.75rem;
-    font-size: 0.75rem;
+    font-size: var(--mida-n); line-height: var(--interlineat-n);
   }
 
   .llistat-element {
@@ -1332,7 +1351,7 @@ main {
   background: #f5f5f5;
   border-radius: 0.5rem;
   margin-bottom: var(--space-md);
-  font-size: 0.875rem;
+  font-size: var(--mida-n); line-height: var(--interlineat-n);
 }
 
 .propostes-etiqueta {
@@ -1635,7 +1654,7 @@ html.tema-c #mapa-filtres .mapa-filtres { flex-direction: column; }
 
 .filtre-lateral.filtre-tots {
   font-weight: 600;
-  font-size: 0.75rem;
+  font-size: var(--mida-n); line-height: var(--interlineat-n);
   text-transform: uppercase;
   letter-spacing: 0.04em;
   color: #555;
@@ -1728,7 +1747,7 @@ html.tema-c #mapa-filtres .mapa-filtres { flex-direction: column; }
   }
 
   .site-nav a {
-    font-size: 0.875rem;
+    font-size: var(--mida-n); line-height: var(--interlineat-n);
   }
 
   /* Mapa mòbil */
@@ -1752,7 +1771,7 @@ html.tema-c #mapa-filtres .mapa-filtres { flex-direction: column; }
   }
 
   .fitxa-dada dt {
-    font-size: 0.75rem;
+    font-size: var(--mida-n); line-height: var(--interlineat-n);
     text-transform: uppercase;
     letter-spacing: 0.04em;
     color: #999;
@@ -1781,7 +1800,7 @@ html.tema-c #mapa-filtres .mapa-filtres { flex-direction: column; }
 
 .pa-hero-label {
   margin: 0 0 0.5rem;
-  font-size: 0.875rem;
+  font-size: var(--mida-n); line-height: var(--interlineat-n);
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -1861,7 +1880,7 @@ html.tema-c #mapa-filtres .mapa-filtres { flex-direction: column; }
 }
 
 .pa-seccio-titol {
-  font-size: 0.75rem;
+  font-size: var(--mida-n); line-height: var(--interlineat-n);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.1em;
@@ -1913,7 +1932,7 @@ html.tema-c #mapa-filtres .mapa-filtres { flex-direction: column; }
 
 .pa-guia-dest-count {
   margin: 0 0 var(--space-sm);
-  font-size: 0.875rem;
+  font-size: var(--mida-n); line-height: var(--interlineat-n);
   color: var(--color-muted);
 }
 
@@ -1927,7 +1946,7 @@ html.tema-c #mapa-filtres .mapa-filtres { flex-direction: column; }
 
 .pa-guia-dest-edifici-label {
   margin: 0 0 0.25rem;
-  font-size: 0.75rem;
+  font-size: var(--mida-n); line-height: var(--interlineat-n);
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: var(--color-muted);
@@ -2001,7 +2020,7 @@ html.tema-c #mapa-filtres .mapa-filtres { flex-direction: column; }
 
 .pa-guia-card-any {
   margin: 0;
-  font-size: 0.7rem;
+  font-size: var(--mida-n); line-height: var(--interlineat-n);
   color: var(--color-muted);
   text-transform: uppercase;
   letter-spacing: 0.04em;
@@ -2009,14 +2028,14 @@ html.tema-c #mapa-filtres .mapa-filtres { flex-direction: column; }
 
 .pa-guia-card-titol {
   margin: 0.15rem 0 0.25rem;
-  font-size: 0.75rem;
+  font-size: var(--mida-n); line-height: var(--interlineat-n);
   font-weight: 600;
   line-height: 1.3;
 }
 
 .pa-guia-card-count {
   margin: 0;
-  font-size: 0.6875rem;
+  font-size: var(--mida-n); line-height: var(--interlineat-n);
   color: var(--color-muted);
 }
 
@@ -2053,7 +2072,7 @@ html.tema-c #mapa-filtres .mapa-filtres { flex-direction: column; }
 
 .pa-recursos-label {
   margin: 0 0 0.35rem;
-  font-size: 0.75rem;
+  font-size: var(--mida-n); line-height: var(--interlineat-n);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -2067,7 +2086,7 @@ html.tema-c #mapa-filtres .mapa-filtres { flex-direction: column; }
 
 .pa-recursos-pendent {
   margin: var(--space-sm) 0 0;
-  font-size: 0.875rem;
+  font-size: var(--mida-n); line-height: var(--interlineat-n);
   color: var(--color-muted);
 }
 
@@ -2144,7 +2163,7 @@ html.tema-c #mapa-filtres .mapa-filtres { flex-direction: column; }
 .form-grup { display: flex; flex-direction: column; gap: 0.35rem; }
 
 .form-label {
-  font-size: 0.875rem;
+  font-size: var(--mida-n); line-height: var(--interlineat-n);
   font-weight: 600;
   color: var(--color-text);
 }
@@ -2190,7 +2209,7 @@ html.tema-c #mapa-filtres .mapa-filtres { flex-direction: column; }
   display: flex;
   align-items: flex-start;
   gap: 0.6rem;
-  font-size: 0.875rem;
+  font-size: var(--mida-n); line-height: var(--interlineat-n);
   color: var(--color-muted);
   cursor: pointer;
   line-height: 1.5;
@@ -2270,7 +2289,7 @@ html.tema-c #mapa-filtres .mapa-filtres { flex-direction: column; }
   padding: var(--space-md);
 }
 .stats-cap { margin-bottom: var(--space-lg); }
-.stats-update { color: #888; font-size: 0.85rem; }
+.stats-update { color: #888; font-size: var(--mida-n); line-height: var(--interlineat-n); }
 
 .stats-resum {
   display: flex;
@@ -2289,7 +2308,7 @@ html.tema-c #mapa-filtres .mapa-filtres { flex-direction: column; }
   min-width: 9rem;
 }
 .stats-num { font-size: 2rem; font-weight: 700; line-height: 1; }
-.stats-lab { font-size: 0.8rem; color: #888; margin-top: 0.25rem; }
+.stats-lab { font-size: var(--mida-n); line-height: var(--interlineat-n); color: #888; margin-top: 0.25rem; }
 
 .stats-cols {
   display: grid;
@@ -2323,9 +2342,9 @@ html.tema-c #mapa-filtres .mapa-filtres { flex-direction: column; }
   font-size: 0.9rem;
 }
 .stats-llista li:last-child { border-bottom: none; }
-.stats-llista-sm li { font-size: 0.82rem; }
+.stats-llista-sm li { font-size: var(--mida-n); line-height: var(--interlineat-n); }
 .stats-xifra { font-weight: 600; white-space: nowrap; }
-.stats-path { color: #666; font-family: monospace; font-size: 0.8rem; }
+.stats-path { color: #666; font-family: monospace; font-size: var(--mida-n); line-height: var(--interlineat-n); }
 
 @media (max-width: 48rem) {
   .stats-cols { grid-template-columns: 1fr; }
@@ -2361,7 +2380,7 @@ html.tema-c #mapa-filtres .mapa-filtres { flex-direction: column; }
 }
 
 .publicacio-edicio {
-  font-size: 0.875rem;
+  font-size: var(--mida-n); line-height: var(--interlineat-n);
   color: var(--color-muted);
   margin: 0;
 }
@@ -2401,14 +2420,14 @@ html.tema-c #mapa-filtres .mapa-filtres { flex-direction: column; }
 .publicacio-descripcio h2,
 .publicacio-descarregues h2,
 .publicacio-fotos-paper h2 {
-  font-size: 1.25rem;
-  margin-top: var(--space-lg);
-  margin-bottom: 0.5rem;
+  font-size: var(--mida-h2);
+  margin-top: var(--espai-a-doble);
+  margin-bottom: var(--espai-a);
 }
 
 .publicacio-descripcio p {
-  margin: 0 0 0.75rem;
-  line-height: 1.6;
+  margin: 0 0 var(--espai-a);
+  line-height: var(--interlineat-p);
   max-width: none;
 }
 
@@ -2421,7 +2440,7 @@ html.tema-c #mapa-filtres .mapa-filtres { flex-direction: column; }
 
 .publicacio-descripcio li {
   margin-bottom: 0.25rem;
-  line-height: 1.6;
+  line-height: var(--interlineat-p);
 }
 
 .publicacio-descripcio img {
@@ -2436,9 +2455,9 @@ html.tema-c #mapa-filtres .mapa-filtres { flex-direction: column; }
 }
 
 .publicacio-descripcio h3 {
-  font-size: 1.1rem;
-  margin-top: var(--space-md);
-  margin-bottom: 0.5rem;
+  font-size: var(--mida-h3);
+  margin-top: var(--espai-a-doble);
+  margin-bottom: var(--espai-a);
 }
 
 /* Navegació de tornada */
@@ -2543,7 +2562,7 @@ html.tema-c #mapa-filtres .mapa-filtres { flex-direction: column; }
 }
 
 .stat-label {
-  font-size: 0.8rem;
+  font-size: var(--mida-n); line-height: var(--interlineat-n);
   color: var(--color-muted);
   text-transform: uppercase;
   letter-spacing: 0.06em;
@@ -2701,15 +2720,15 @@ html.fotos-bn .fitxa-carrusel-slide img { filter: grayscale(1); }
 
 /* Cerca del mapa: llista de resultats */
 .cerca-resultats { margin-top: 0.85rem; }
-.cerca-resultats-comptador { font-size: 0.85rem; color: var(--color-muted); margin: 0 0 0.5rem; }
+.cerca-resultats-comptador { font-size: var(--mida-n); line-height: var(--interlineat-n); color: var(--color-muted); margin: 0 0 0.5rem; }
 .cerca-resultats-llista { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.4rem; }
 .cerca-resultat { display: block; padding: 0.55rem 0.7rem; border: 1px solid var(--color-border); text-decoration: none; color: inherit; background: #fff; }
 .cerca-resultat:hover { border-color: var(--color-accent); }
 .cerca-resultat:focus-visible { outline: 3px solid #1a5fb4; outline-offset: 2px; }
 .cerca-resultat-titol { display: block; font-weight: 600; }
-.cerca-resultat-meta { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; font-size: 0.8rem; color: var(--color-muted); margin-top: 0.2rem; }
-.cerca-resultat-xip { font-size: 0.7rem; padding: 0.05rem 0.45rem; border-radius: 1rem; background: var(--pub-color, #888); color: #fff; }
-.cerca-resultats-mes { font-size: 0.8rem; color: var(--color-muted); margin: 0.5rem 0 0; }
+.cerca-resultat-meta { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; font-size: var(--mida-n); line-height: var(--interlineat-n); color: var(--color-muted); margin-top: 0.2rem; }
+.cerca-resultat-xip { font-size: var(--mida-n); line-height: var(--interlineat-n); padding: 0.05rem 0.45rem; border-radius: 1rem; background: var(--pub-color, #888); color: #fff; }
+.cerca-resultats-mes { font-size: var(--mida-n); line-height: var(--interlineat-n); color: var(--color-muted); margin: 0.5rem 0 0; }
 
 /* En paper (EP1–EP8) */
 .en-paper { max-width: var(--contenidor-max, 64rem); margin: 0 auto; }
@@ -2718,7 +2737,7 @@ html.fotos-bn .fitxa-carrusel-slide img { filter: grayscale(1); }
 .en-paper-intro { max-width: var(--lectura-max-ep, 48rem); margin: 1.5rem 0 2rem; }
 
 /* R9 — indicador de la prova d'amplades (només amb ?ample=) */
-.ample-badge { position: fixed; z-index: 5000; bottom: 1rem; left: 50%; transform: translateX(-50%); background: #111; color: #fff; padding: 0.5rem 0.9rem; border-radius: 2rem; font-size: 0.82rem; font-family: system-ui, sans-serif; box-shadow: 0 2px 8px rgba(0,0,0,0.25); }
+.ample-badge { position: fixed; z-index: 5000; bottom: 1rem; left: 50%; transform: translateX(-50%); background: #111; color: #fff; padding: 0.5rem 0.9rem; border-radius: 2rem; font-size: var(--mida-n); line-height: var(--interlineat-n); font-family: system-ui, sans-serif; box-shadow: 0 2px 8px rgba(0,0,0,0.25); }
 .ample-badge a { color: #fff; margin: 0 0.15rem; text-decoration: underline; }
 .footer-fotos { margin: 0.25rem 0 0; }
 .footer-fotos a { color: inherit; }
@@ -2726,7 +2745,7 @@ html.fotos-bn .fitxa-carrusel-slide img { filter: grayscale(1); }
 /* Xavi (21/10): tots els títols de bloc com els filtres del mapa
    (majúscules, petit, gris), amb poc espai a sota. */
 .en-paper-bloc-titol {
-  font-size: 0.6875rem;
+  font-size: var(--mida-n); line-height: var(--interlineat-n);
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -2769,7 +2788,7 @@ html.fotos-bn .fitxa-carrusel-slide img { filter: grayscale(1); }
 .en-paper-carroussel-item:focus-visible { outline: 3px solid #1a5fb4; outline-offset: 2px; }
 .en-paper-carroussel-item img { display: block; width: 100%; height: auto; box-shadow: 0 1px 5px rgba(0,0,0,0.18); }
 .en-paper-carroussel-placeholder { display: block; width: 100%; aspect-ratio: 150 / 212; }
-.en-paper-carroussel-titol { display: block; font-size: 0.8rem; line-height: 1.25; margin-top: 0.45rem; color: var(--color-muted); }
+.en-paper-carroussel-titol { display: block; font-size: var(--mida-n); line-height: var(--interlineat-n); line-height: 1.25; margin-top: 0.45rem; color: var(--color-muted); }
 /* R4/EP3 — fletxes als cantons (amagades fins a passar-hi per sobre amb ratolí) */
 .en-paper-carroussel-fletxa {
   position: absolute;
@@ -2804,7 +2823,7 @@ html.fotos-bn .fitxa-carrusel-slide img { filter: grayscale(1); }
 .en-paper-xips { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
 .en-paper-xip {
   font: inherit;
-  font-size: 0.85rem;
+  font-size: var(--mida-n); line-height: var(--interlineat-n);
   padding: 0.35rem 0.85rem;
   border: 1.5px solid var(--color-border);
   border-radius: 2rem;
@@ -2814,7 +2833,7 @@ html.fotos-bn .fitxa-carrusel-slide img { filter: grayscale(1); }
 }
 .en-paper-xip.is-actiu { background: var(--color-text); color: #fff; border-color: var(--color-text); }
 .en-paper-xip:focus-visible { outline: 3px solid #1a5fb4; outline-offset: 2px; }
-.en-paper-xips-nota { flex-basis: 100%; font-size: 0.82rem; color: var(--color-muted); margin: 0.3rem 0 0; }
+.en-paper-xips-nota { flex-basis: 100%; font-size: var(--mida-n); line-height: var(--interlineat-n); color: var(--color-muted); margin: 0.3rem 0 0; }
 
 /* R2 — pàgina de tema transversal: llistat */
 .temes-llista { list-style: none; margin: 1.5rem 0 0; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
@@ -2873,12 +2892,12 @@ html.fotos-bn .fitxa-carrusel-slide img { filter: grayscale(1); }
 .pub2c-titol { display: none; margin: 0 0 0.75rem; font-size: 1rem; font-weight: 700; line-height: 1.25; }
 .pub2c-titol-visible .pub2c-titol { display: block; }
 .pub2c-index { list-style: none; margin: 0; padding: 0; }
-.pub2c-index a { display: block; padding: 0.3rem 0; font-size: 0.85rem; line-height: 1.35; text-decoration: none; color: inherit; }
+.pub2c-index a { display: block; padding: 0.3rem 0; font-size: var(--mida-n); line-height: var(--interlineat-n); line-height: 1.35; text-decoration: none; color: inherit; }
 .pub2c-index a:hover, .pub2c-index a:focus-visible { text-decoration: underline; }
 .pub2c-principal { min-width: 0; }
 .pub2c .llistat-grup { scroll-margin-top: 6rem; border-bottom: none; }
 .pub2c .llistat-grup-any { font-size: 1.25rem; }
-.pub2c .publicacio-descripcio p, .pub2c .publicacio-descripcio li { font-size: 0.95rem; }
+.pub2c .publicacio-descripcio p, .pub2c .publicacio-descripcio li { font-size: var(--mida-p); }
 /* Els títols de tema dels plànols-guia ja no són desplegables: fora el requadre
    gris i el padding del botó, perquè quedin alineats amb el text del costat
    (Xavi, 21/12/2026 · Mar, 22/12/2026: «H2 sense requadre»). */
@@ -2897,3 +2916,19 @@ html.fotos-bn .fitxa-carrusel-slide img { filter: grayscale(1); }
   .pub2c-lateral nav { position: static; max-height: none; overflow: visible; }
   .pub2c-portada { margin-bottom: 0; }
 }
+
+
+/* -- Unificacio d estils de text: espaiats i cantonades (Mar, 23/12/2026) ---- */
+
+/* «a» entre blocs de text: 24 px (Mar: es l espai lliure visual entre la base
+   de l ultima linia i la part de dalt de la seguent). */
+main p, .publicacio-descripcio p, .fitxa-descripcio p { margin: 0 0 var(--espai-a); }
+main ul, main ol { margin: 0 0 var(--espai-a); }
+
+/* Al mapa: separacio «a» entre el bloc d etiquetes (filtres) i el de cerca.
+   La Mar va dir 48 px, o 24 px si li semblava excessiu. */
+#mapa-filtres + #cerca-filtres { margin-top: var(--espai-a-doble); }
+
+/* Cantonades rodones als requadres de les dades del projecte en xifres
+   (Mar, 23/12/2026: «es poden arrodonir les arestes com els botons negres?»). */
+.stat-card { border-radius: 0.5rem; }
