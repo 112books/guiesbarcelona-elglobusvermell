@@ -27,7 +27,7 @@ intervencions:
     descripcio: ''
   - tipus: Reforma
     autors: []
-    any: '2020'
+    any: ''
     descripcio: El 2018 abaixa la persiana i el 2020 reobre reconvertit en espai veïnal i supermercat
 premis: []
 web: ''
