@@ -1,19 +1,39 @@
 ---
-aliases: ["/mercats/mercat-de-la-trinitat/"]
-adreca: Pedrosa, 21
-districte: "Nou Barris"
-zona: "Nous barris"
-ordre: 19
+aliases:
+  - /mercats/mercat-de-la-trinitat/
+title: Mercat de la Trinitat
 draft: false
+foto: ''
+foto_autoria: El Globus Vermell
+foto_peu: ''
+fotos_addicionals: []
+publicacions:
+  - mercats
+temes_transversals: []
+adreca: Pedrosa, 21
+any: '1977'
+arquitectes:
+  - JG Asociados
+tipologia: ''
+proteccio: ''
+superficie: null
 intervencions:
-- any: '2001'
-  autors:
-    - 'JG Asociados'
-  descripcio: 'Projecte original: 1977'
-  tipus: Remodelació
+  - tipus: Projecte original
+    autors: []
+    any: '1977'
+    descripcio: ''
+  - tipus: Remodelació
+    autors:
+      - JG Asociados
+    any: '2001'
+    descripcio: 'Projecte original: 1977'
+premis: []
+web: ''
 lat: 41.4486415
 long: 2.184235
-publicacions:
-- mercats
-title: Mercat de la Trinitat
+descripcio: ''
+descripcio_nomenclator: ''
+districte: Nou Barris
+ordre: 19
+zona: Nous barris
 ---
