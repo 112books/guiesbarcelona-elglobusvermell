@@ -314,7 +314,8 @@ main {
      amb el marge del contingut (Joan, 21/12/2026). */
   padding: var(--space-lg) 0;
   color: var(--footer-gris);
-  font-size: 0.7rem;    /* 11,2 px (Joan, 21/12/2026) */
+  /* Mar (23/12): tot el peu a la mateixa mida (abans el powered by era més gran) */
+  font-size: var(--mida-n);
   line-height: 1.5;
 }
 
@@ -371,7 +372,12 @@ main {
 /* Columna 3 — suport de l'Ajuntament i signatura de LinuxBCN. El bloc va
    enganxat a la dreta del peu, però el seu contingut alineat a l'esquerra:
    el logotip comença on comença «Amb el suport de:» (Joan, 21/12/2026). */
-.footer-col-suport { justify-self: end; text-align: left; }
+.footer-col-suport {
+  justify-self: end;
+  /* Mar (23/12): el bloc, arrambat al marge dret i més separat de la segona columna */
+  text-align: right;
+  margin-left: var(--space-lg);
+}
 .footer-suport-etiqueta { margin-bottom: 0.45rem; }
 .footer-ajuntament {
   display: block;
@@ -548,6 +554,9 @@ main {
 }
 
 .filtre-grup {
+  /* Mar (23/12/2026): el mateix espai abans de cada enunciat del mapa
+     (Publicacions, Filtrar..., Temes transversals i Cerca). */
+  margin-top: var(--espai-a-doble);
   margin-bottom: 0.75rem;
 }
 
@@ -2155,7 +2164,8 @@ html.tema-c #mapa-filtres .mapa-filtres { flex-direction: column; }
   margin-top: -0.5rem;
   margin-bottom: var(--space-md);
   color: var(--color-muted);
-  font-size: 0.9375rem;
+  /* Mar (23/12): tot al mateix tamany que el paràgraf introductori */
+  font-size: var(--mida-p);
 }
 
 .contacte-form { display: flex; flex-direction: column; gap: var(--space-md); }
@@ -2175,7 +2185,7 @@ html.tema-c #mapa-filtres .mapa-filtres { flex-direction: column; }
   padding: 0.6rem 0.75rem;
   border: 1.5px solid var(--color-border);
   border-radius: 0.375rem;
-  font-size: 1rem;
+  font-size: var(--mida-p);
   font-family: inherit;
   background: var(--color-bg);
   color: var(--color-text);
@@ -2244,7 +2254,7 @@ html.tema-c #mapa-filtres .mapa-filtres { flex-direction: column; }
   color: #fff;
   border: none;
   border-radius: 0.375rem;
-  font-size: 1rem;
+  font-size: var(--mida-p);
   font-family: inherit;
   font-weight: 600;
   cursor: pointer;
@@ -2498,7 +2508,6 @@ html.tema-c #mapa-filtres .mapa-filtres { flex-direction: column; }
   padding-top: var(--space-lg);
   padding-bottom: var(--space-lg);
   border-top: 1px solid var(--color-border);
-  border-bottom: 1px solid var(--color-border);
 }
 
 .credits-stats-title {
@@ -2524,8 +2533,8 @@ html.tema-c #mapa-filtres .mapa-filtres { flex-direction: column; }
 .stat-card {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  text-align: center;
+  align-items: flex-start;   /* Mar, 23/12: el text, justificat a l esquerra */
+  text-align: left;
   padding: var(--space-md) var(--space-sm);
   border: 1px solid var(--color-border);
   opacity: 0;
@@ -2756,6 +2765,8 @@ html.fotos-bn .fitxa-carrusel-slide img { filter: grayscale(1); }
 .en-paper-carroussel {
   --ep-item-w: 150px;
   display: flex;
+  /* Mar (23/12): les portades, alineades per dalt; si un títol és llarg, penja */
+  align-items: flex-start;
   gap: 1rem;
   overflow-x: auto;
   padding: 0.5rem 0 1rem;
@@ -2927,8 +2938,22 @@ main ul, main ol { margin: 0 0 var(--espai-a); }
 
 /* Al mapa: separacio «a» entre el bloc d etiquetes (filtres) i el de cerca.
    La Mar va dir 48 px, o 24 px si li semblava excessiu. */
-#mapa-filtres + #cerca-filtres { margin-top: var(--espai-a-doble); }
+
 
 /* Cantonades rodones als requadres de les dades del projecte en xifres
    (Mar, 23/12/2026: «es poden arrodonir les arestes com els botons negres?»). */
 .stat-card { border-radius: 0.5rem; }
+
+/* Mar (23/12/2026): fora les rodonetes dels plànols als llistats. */
+.llistat-element-pubs { display: none; }
+
+/* Mar (23/12/2026): «+ INFORMACIO» amb N majuscules, a sobre dels enllacos de la fitxa d arquitecte. */
+.arquitecte-links-titol {
+  font-size: var(--mida-n);
+  line-height: var(--interlineat-n);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-weight: 600;
+  color: var(--color-muted);
+  margin: var(--espai-a) 0 0.5rem;
+}
