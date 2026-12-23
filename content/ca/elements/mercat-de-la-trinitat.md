@@ -26,7 +26,7 @@ intervencions:
     autors:
       - JG Asociados
     any: '2001'
-    descripcio: 'Projecte original: 1977'
+    descripcio: ''
 premis: []
 web: ''
 lat: 41.4486415
