@@ -569,7 +569,14 @@
     }
 
     function pinta() {
-      document.getElementById("r-intro").textContent = DADES.intro;
+      // Separem per data i pintem cada entrada com un paragraf.
+      // El text ve en una sola cadena i amb separadors inconsistents.
+      var entrades = DADES.intro
+        .split(/\s*(?=\d{1,2}\/\d{1,2}\/\d{4})/)
+        .map(function (s) { return s.replace(/^·\s*/, "").trim(); })
+        .filter(Boolean);
+      var escapa = function (s) { var d = document.createElement("div"); d.textContent = s; return d.innerHTML; };
+      document.getElementById("r-intro").innerHTML = entrades.map(function (e) { return "<p>" + escapa(e) + "</p>"; }).join("");
       var act = document.getElementById("r-actualitzat");
       if (act) {
         act.textContent = DADES.actualitzat ? "Darrera actualització: " + dataLlegible(DADES.actualitzat) : "";
