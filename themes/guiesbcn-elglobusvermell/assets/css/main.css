@@ -2966,3 +2966,8 @@ main ul, main ol { margin: 0 0 var(--espai-a); }
   color: var(--color-muted);
   margin: var(--espai-a) 0 0.5rem;
 }
+
+/* Mapa: l'espai abans del primer enunciat (Publicacions) tambe es de 24 px, com
+   el dels altres (Joan, 23/12). El contenidor del mapa en té 48 per defecte; quan
+   el segueixen els filtres, es queda en 24. */
+.mapa-contenidor:has(+ #mapa-filtres) { margin-bottom: var(--espai-a); }
