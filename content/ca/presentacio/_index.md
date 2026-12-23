@@ -13,4 +13,6 @@ Però per entendre l'arquitectura i poder "llegir" aquesta història calen claus
 
 La web recull els continguts dels 13 plànols-guia de la col·lecció Guies d'Arquitectura i Urbanisme de Barcelona, amb més de 650 edificis i elements documentats. Anirem ampliant les temàtiques contínuament.
 
-Esperem que gaudiu!
+Podeu afegir la web a la [pantalla d’inici del mòbil](/instal-la-al-mobil/) i obrir-la amb un toc, com una app, sense descarregar res.
+
+Esperem que en gaudiu!
