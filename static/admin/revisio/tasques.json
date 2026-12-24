@@ -3866,6 +3866,17 @@
         {"label": "Plànol del GATCPAC", "url": "/publicacions/gatcpac/"},
         {"label": "Contacte", "url": "/contacte/"}
       ]
+    },
+    {
+      "id": "article-linuxbcn-publicat",
+      "ref": "24/12 · Article",
+      "estat": "fet",
+      "titol": "Article del projecte publicat a linuxbcn.com (en català i en anglès)",
+      "resultat": "Publicat: «Guies de Barcelona: de WordPress a Hugo Server», en català i en anglès. Explica el projecte, la conceptualització, el treball en equip amb El Globus, el repte tecnològic, el programari lliure i la migració final.",
+      "enllacos": [
+        {"label": "Article (català)", "url": "https://linuxbcn.com/ca/projectes/guies-barcelona/"},
+        {"label": "Article (anglès)", "url": "https://linuxbcn.com/en/projectes/guies-barcelona/"}
+      ]
     }
   ],
   "decisions_nostres": [

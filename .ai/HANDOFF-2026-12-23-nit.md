@@ -39,7 +39,7 @@ El web nou és **a producció**: `guiesbarcelona.elglobusvermell.org` serveix Hu
 - Esborrar l'enllaç temporal del WordPress (`/entrega-wp-7f3k9q2m/`) i el WordPress del servidor, quan El Globus confirmi que ho ha desat.
 - Decidir amb El Globus el futur del servidor (Debian 11 sense suport, 2 GB de RAM) i el correu. Proposta: servidor nou (opció recomanada) o només estàtic + formulari.
 - Repassar amb lupa els punts oberts del tauler (9 decisions, 11 cognoms dubtosos, 119 noms orfe...).
-- Article per a linuxbcn.com: esborrany a `.ai/ARTICLES/2026-12-guies-de-barcelona-article.md`.
+- Article per a linuxbcn.com: **publicat** el 24/12 — «Guies de Barcelona: de WordPress a Hugo Server», en català (https://linuxbcn.com/ca/projectes/guies-barcelona/) i en anglès (https://linuxbcn.com/en/projectes/guies-barcelona/). L'esborrany és a `.ai/ARTICLES/2026-12-guies-de-barcelona-article.md`.
 
 ## Fitxers importants d'avui
 
