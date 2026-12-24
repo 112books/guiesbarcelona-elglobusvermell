@@ -1678,5 +1678,20 @@
    "arquitectes": 336,
    "anys": "1928–2026"
   }
+ },
+ {
+  "data": "2026-12-24",
+  "publicat": {
+   "guies": 13,
+   "edificis": 653,
+   "arquitectes": 336,
+   "anys": "1400–2026"
+  },
+  "repo": {
+   "edificis": 653,
+   "guies": 13,
+   "arquitectes": 336,
+   "anys": "1928–2026"
+  }
  }
 ]

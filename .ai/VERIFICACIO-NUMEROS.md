@@ -1,6 +1,6 @@
 # Verificació diària dels números del web
 
-**Execució:** 23/12/2026 14:09 UTC · **Font pública:** https://112books.github.io/guiesbarcelona-elglobusvermell/
+**Execució:** 24/12/2026 14:11 UTC · **Font pública:** https://112books.github.io/guiesbarcelona-elglobusvermell/
 
 ## Resultat: ⚠️ ALERTA
 
@@ -8,7 +8,7 @@
 
 | Xifra de portada | Publicat | Segons el repo | Estat |
 |---|---|---|---|
-| Edificis documentats | 654 | 654 | ✓ |
+| Edificis documentats | 653 | 653 | ✓ |
 | Guies de camp | 13 | 13 | ✓ |
 | Arquitectes i estudis | 336 | 336 | ✓ |
 | Anys d'arquitectura | 1400–2026 | 1928–2026 | ⚠️ |
@@ -22,23 +22,19 @@
 
 ## Referències del contingut
 
-- Fitxes d'element: **654** (amb publicacions: 654; esborranys: 4)
-- Amb coordenades: **654** — sense: 0 (cap)
+- Fitxes d'element: **653** (amb publicacions: 653; esborranys: 4)
+- Amb coordenades: **653** — sense: 0 (cap)
 - Noms d'arquitecte a les fitxes: **336** · pàgines de publicació creades: 13
 
 ## Canvis respecte l'última verificació
 
-- Edificis: la xifra publicada ha canviat (653 → 654) — confirmar que el canvi és intencionat.
-- Edificis: el contingut del repo ha canviat (653 → 654) des d'ahir.
-- Arquitectes: la xifra publicada ha canviat (298 → 336) — confirmar que el canvi és intencionat.
-- Arquitectes: el contingut del repo ha canviat (298 → 336) des d'ahir.
-- Anys: la xifra publicada ha canviat (1928–2026 → 1400–2026) — confirmar que el canvi és intencionat.
+- Edificis: la xifra publicada ha canviat (654 → 653) — confirmar que el canvi és intencionat.
+- Edificis: el contingut del repo ha canviat (654 → 653) des d'ahir.
 
 ## Històric (últims 14 dies)
 
 | Data | Edificis | Guies | Arquitectes | Anys |
 |---|---|---|---|---|
-| 2026-12-09 | 653 | 13 | 284 | 1928–2026 |
 | 2026-12-10 | 653 | 13 | 284 | 1928–2026 |
 | 2026-12-11 | 653 | 13 | 284 | 1928–2026 |
 | 2026-12-12 | 653 | 13 | 284 | 1928–2026 |
@@ -52,6 +48,7 @@
 | 2026-12-21 | 653 | 13 | 288 | 1928–2026 |
 | 2026-12-22 | 653 | 13 | 298 | 1928–2026 |
 | 2026-12-23 | 654 | 13 | 336 | 1400–2026 |
+| 2026-12-24 | 653 | 13 | 336 | 1400–2026 |
 
 ---
 
