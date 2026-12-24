@@ -3877,6 +3877,13 @@
         {"label": "Article (català)", "url": "https://linuxbcn.com/ca/projectes/guies-barcelona/"},
         {"label": "Article (anglès)", "url": "https://linuxbcn.com/en/projectes/guies-barcelona/"}
       ]
+    },
+    {
+      "id": "informe-projecte-pdf",
+      "ref": "24/12 · Informe",
+      "estat": "fet",
+      "titol": "Informe de projecte i de migració en PDF (amb la identitat de LinuxBCN)",
+      "resultat": "Fet (24/12): informe en PDF de 10 pàgines amb la identitat de LinuxBCN: resum del document, què és el projecte, la tecnologia (programari lliure de dalt a baix), què s'ha fet per ordre, les hores de feina, les estadístiques anonimitzades, l'accessibilitat (WCAG 2.1 AA), la seguretat, els cercadors (SEO), les redireccions de les adreces antigues, el treball en equip, la normativa (RGPD, LSSI i l'accessibilitat dels webs subvencionats: RD 1112/2018, disposició addicional primera) i què queda obert. Fitxers a .ai/informes/."
     }
   ],
   "decisions_nostres": [

@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guies de Barcelona d'El Globus Vermell — Informe de projecte i de migració (desembre 2026)</title>
+<style>
+:root{
+  --bg:#ffffff; --header-bg:#fdf6ef;
+  --ink:#111110; --ink-head:#262626; --ink2:#555550; --ink3:#6f6f6a;
+  --accent:#d4600a; --accent-text:#ad5209;
+  --accent-faint:#fef0e6;
+  --border:#ddddd8;
+  --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --display:"Helvetica Neue",Helvetica,Arial,sans-serif;
+  --max:740px;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16.5px;line-height:1.65;-webkit-font-smoothing:antialiased}
+header.site-header{background:var(--header-bg);border-bottom:1px solid var(--border);padding:1.6rem 1.5rem 1.3rem}
+.header-inner{max-width:1100px;margin:0 auto;display:flex;align-items:baseline;gap:1.4rem;flex-wrap:wrap}
+.brand-name{font-family:var(--display);font-weight:700;font-size:1.7rem;letter-spacing:-.025em;line-height:1;color:var(--ink)}
+.brand-name .bcn{color:var(--accent)}
+.brand-tagline{font-family:var(--mono);font-size:.65rem;color:var(--ink3);letter-spacing:.03em;line-height:1;border-left:1px solid var(--border);padding-left:1.4rem}
+main{max-width:var(--max);margin:0 auto;padding:2.4rem 1.4rem 5rem}
+.eyebrow{font-family:var(--mono);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-text);margin:0 0 .5rem}
+h1{font-family:var(--display);font-size:2.1rem;line-height:1.12;letter-spacing:-.02em;color:var(--ink-head);margin:0 0 .6rem}
+.meta{font-family:var(--mono);font-size:.78rem;color:var(--ink3);margin:0 0 2rem;padding-bottom:1.4rem;border-bottom:1px solid var(--border)}
+h2{font-family:var(--display);font-size:1.28rem;letter-spacing:-.01em;color:var(--ink-head);margin:2.5rem 0 .8rem;padding-top:1.2rem;border-top:1px solid var(--border)}
+h2:first-of-type{border-top:0;padding-top:0}
+h3{font-size:1rem;color:var(--ink-head);margin:1.4rem 0 .4rem}
+p{margin:0 0 1rem;color:var(--ink2)}
+strong{color:var(--ink)}
+ul{margin:0 0 1rem;padding-left:1.25rem;color:var(--ink2)}
+li{margin:.35rem 0}
+a{color:var(--accent-text)}
+.grid{display:flex;flex-wrap:wrap;gap:.9rem;margin:1.5rem 0 1.8rem}
+.card{flex:1 1 150px;border:1px solid var(--border);border-radius:6px;padding:1rem;background:#fff}
+.card .n{font-family:var(--display);font-size:1.7rem;font-weight:700;letter-spacing:-.02em;color:var(--accent);line-height:1;display:block}
+.card .l{font-family:var(--mono);font-size:.65rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink3);margin-top:.45rem;display:block}
+.card .s{font-size:.79rem;color:var(--ink2);margin-top:.35rem;display:block}
+table{width:100%;border-collapse:collapse;margin:1rem 0 1.4rem;font-size:.9rem}
+th{text-align:left;font-family:var(--mono);font-size:.65rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink3);border-bottom:1px solid var(--border);padding:.5rem .6rem;font-weight:400}
+td{padding:.5rem .6rem;border-bottom:1px solid var(--border);color:var(--ink2);vertical-align:top}
+td.num{font-family:var(--mono);white-space:nowrap;color:var(--ink)}
+.callout{background:var(--accent-faint);border-left:3px solid var(--accent);padding:.9rem 1rem;margin:1.2rem 0;font-size:.94rem}
+.callout p{margin:0;color:var(--ink2)}
+.callout p + p{margin-top:.55rem}
+.note{font-size:.86rem;color:var(--ink3);font-style:italic}
+footer.site-footer{margin-top:3rem;padding-top:1.4rem;border-top:1px solid var(--border);font-family:var(--mono);font-size:.72rem;color:var(--ink3)}
+footer.site-footer a{color:var(--accent-text);text-decoration:none}
+@media print{
+  body{font-size:10.5pt}
+  header.site-header{background:#fff;border-bottom:1px solid #ccc}
+  .card{border-color:#ccc}
+  h2{page-break-after:avoid}
+  table,.callout{page-break-inside:avoid}
+  a{color:#111}
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <span class="brand-name">Linux<span class="bcn">BCN</span></span>
+    <span class="brand-tagline">Solucions digitals a mida. Programari lliure, sense complicacions.</span>
+  </div>
+</header>
+
+<main>
+
+<p class="eyebrow">Informe de projecte i de migració</p>
+<h1>Guies de Barcelona d'El Globus Vermell</h1>
+<p class="meta">24 de desembre de 2026 · LinuxBCN · linuxbcn.com</p>
+
+<h2>Què explica aquest document</h2>
+<p>El web de les <strong>Guies d'Arquitectura i Urbanisme de Barcelona</strong> d'El Globus Vermell ha deixat de ser un WordPress antic i ara és una aplicació web feta amb <strong>Hugo</strong>, servida des del mateix domini de sempre i amb tot el contingut migrat. Aquest document recull què s'ha fet, amb quines eines, quanta feina hi ha, què en diuen les dades d'ús i les tres auditories (accessibilitat, seguretat i cercadors) que vam passar abans de posar-lo en producció.</p>
+<p>També hi trobareu la part legal que cal tenir present, el tema de les adreces antigues del WordPress i, al final, el que queda obert.</p>
+
+<div class="grid">
+  <div class="card"><span class="n">1.055</span><span class="l">adreces al web</span><span class="s">totes responen</span></div>
+  <div class="card"><span class="n">658</span><span class="l">fitxes d'edifici</span><span class="s">amb foto i mapa</span></div>
+  <div class="card"><span class="n">334</span><span class="l">fitxes d'arquitecte</span><span class="s">amb referències</span></div>
+  <div class="card"><span class="n">13</span><span class="l">plànols-guia</span><span class="s">en paper i al web</span></div>
+</div>
+
+<h2>Què és el projecte</h2>
+<p>El Globus Vermell és una associació cultural que publica <strong>guies d'arquitectura i urbanisme de Barcelona</strong>: tretze plànols-guia en paper, cadascun amb la seva selecció d'edificis, arquitectes i espais públics. La web havia de fer una cosa senzilla i difícil alhora: convertir aquestes guies de paper en una eina per <strong>llegir la ciutat des del carrer</strong>, amb el mòbil a la mà.</p>
+<p>El web té un <strong>mapa interactiu</strong> amb 653 punts, filtres per època, tipologia, barri i tema, cerca instantània, fitxes d'edifici i d'arquitecte, els tretze plànols-guia en paper, galeries de fotos, lectura en veu alta i un formulari de contacte. Tot en català, sense dependre de cap servei de Google i amb el mínim de serveis externs possible.</p>
+
+<h2>Tecnologia: programari lliure de dalt a baix</h2>
+<p>El web està fet amb eines lliures i amb una decisió clara: <strong>cap dependència de Google</strong> ni de cap plataforma que faci fora de lloc el contingut. Això és una opció, no una casualitat: és la mateixa que fa que el web estigui només en català.</p>
+
+<table>
+<thead><tr><th>Peça</th><th>Amb què està fet</th><th>Per què</th></tr></thead>
+<tbody>
+<tr><td>Generador</td><td class="num">Hugo</td><td>Pàgines estàtiques: ràpides, lleugeres i sense base de dades.</td></tr>
+<tr><td>Mapa</td><td class="num">Leaflet + OpenStreetMap + Stadia Maps</td><td>Cartografia lliure, sense Google Maps ni claus d'API pròpies.</td></tr>
+<tr><td>Editor de contingut</td><td class="num">Sveltia CMS</td><td>Edició sense tocar codi. N'hem fet la traducció al català i l'hem contribuïda al projecte original.</td></tr>
+<tr><td>Control de versions</td><td class="num">Git + GitHub</td><td>Historial complet, qui pot editar i entorn de proves abans de publicar.</td></tr>
+<tr><td>Lectura en veu alta</td><td class="num">Web Speech API</td><td>Veu del dispositiu: gratuïta, sense servidor i sense dades a fora.</td></tr>
+<tr><td>Estadístiques</td><td class="num">GoatCounter</td><td>Visites agregades i anònimes, sense galetes ni seguiment personal.</td></tr>
+<tr><td>Servidor</td><td class="num">VPS Hetzner (Debian + YunoHost)</td><td>El mateix servidor que ja tenia l'entitat; ara hi viu el web nou.</td></tr>
+</tbody>
+</table>
+
+<h2>Què s'ha fet, per ordre</h2>
+<h3>Estudi i assessorament</h3>
+<p>Vam començar mirant què hi havia: el WordPress antic amb dades de 2006 ençà, un mapa fet amb una eina propietària i un munt de contingut de qualitat sense una estructura que el fes servir. Vam analitzar el projecte, vam proposar com enfocar-lo i vam decidir que la millor via era migrar a un web estàtic amb un generador i mantenir el contingut obert.</p>
+
+<h3>Decisió d'implementació i canvi de model</h3>
+<p>El que abans era una web amb un panell d'administració ha passat a ser un <strong>repositori de contingut</strong> que es construeix sol: cada canvi es desa a GitHub i el web es publica tot sol en uns dos minuts. Els editors continuen tenint el seu editor web (Sveltia) amb compte i permisos, i es pot treballar sense tocar codi ni entrar al servidor.</p>
+
+<h3>Replantejament del projecte</h3>
+<p>Amb l'equip d'El Globus (Xavi Ruiz, Mar Balcells i Joan Vitoria) s'ha repensat què havia de ser el web: la portada en tres blocs, el mapa com a centre de l'experiència, les guies en paper com a eix del contingut, la tipografia, els colors dels tretze plànols, el peu de pàgina, els crèdits. Bona part d'aquestes decisions són seves i estan aplicades.</p>
+
+<h3>Contingut</h3>
+<ul>
+<li><strong>658 fitxes d'edifici</strong> amb adreça, any, arquitectes, intervencions, fotos i coordenades, revisades amb l'equip (la tasca de revisió del client continua, és feina de contingut).</li>
+<li><strong>334 fitxes d'arquitecte o estudi</strong> amb les seves obres, biografia i enllaços a Arquitectura Catalana i a la Viquipèdia.</li>
+<li><strong>13 plànols-guia</strong> amb les seves portades, els seus textos i els seus índexs.</li>
+<li>La <strong>guia d'arquitectes</strong> amb les referències de cada professional, i el mapa amb els 653 punts.</li>
+</ul>
+
+<h3>Migració del WordPress</h3>
+<p>El divendres 23 de desembre, a les 22:04, el domini <strong>guiesbarcelona.elglobusvermell.org</strong> va passar a servir el web nou. Abans de tocar res vam fer una còpia de seguretat del WordPress (fitxers i base de dades, 782 MB) i una segona còpia de la base de dades a part. El WordPress no s'ha esborrat: queda desactivat al servidor per si calgués. El formulari de contacte és nou i està provat de debò: el missatge arriba a la bústia del projecte.</p>
+
+<h2>Les hores de feina</h2>
+<p>La feina d'aquest projecte ha anat de l'estiu fins al desembre. Pel que fa a les xifres, aquestes són les que es poden comptar:</p>
+
+<table>
+<thead><tr><th>Concepte</th><th>Xifra</th></tr></thead>
+<tbody>
+<tr><td>Commits al repositori del web</td><td class="num">2.444</td></tr>
+<tr><td>Sessions de treball amb registre horari</td><td class="num">20 dies</td></tr>
+<tr><td>Tasques registrades</td><td class="num">84</td></tr>
+<tr><td>Temps amb registre (des del setembre)</td><td class="num">44 h 48 min</td></tr>
+<tr><td>Correus de treball documentats</td><td class="num">23</td></tr>
+<tr><td>Fitxes i contingut revisat amb el client</td><td class="num">1.000+</td></tr>
+</tbody>
+</table>
+
+<p>Les 44 hores i 48 minuts són només el que ha quedat anotat al registre horari des del setembre; la feina de juliol i agost, que és on hi va haver la importació grossa del WordPress i les primeres versions, no hi té registre. També hi ha hagut molta feina de coordinació per correu, que es fa a base de missatges breus i no queda comptada enlloc.</p>
+
+<h2>Estadístiques: què en diuen les dades</h2>
+<p>El web fa servir <strong>GoatCounter</strong>, una eina d'estadístiques que <strong>no fa servir galetes</strong> i que només compta pàgines vistes de manera agregada: no es guarda cap adreça IP ni cap identificador personal. Les xifres que es poden consultar a la pàgina interna <em>/admin/estadistiques/</em>.</p>
+
+<div class="grid">
+  <div class="card"><span class="n">3.607</span><span class="l">pàgines vistes</span><span class="s">des del juliol de 2026</span></div>
+  <div class="card"><span class="n">77 %</span><span class="l">Chrome</span><span class="s">Safari, 23 %</span></div>
+  <div class="card"><span class="n">74 %</span><span class="l">escriptori</span><span class="s">mòbil, 10 %</span></div>
+  <div class="card"><span class="n">0</span><span class="l">galetes</span><span class="s">i cap seguiment personal</span></div>
+</div>
+
+<p>Les pàgines més visitades són la portada, el mapa, la pàgina «En paper» i el llistat d'arquitectes: és exactament el recorregut que fa qui arriba des d'un cercador o des de la guia. Les estadístiques es poden mirar per dia, setmana, mes, trimestre, any o tot el període, i el compte es pot consultar també a <em>guiesbarcelona.goatcounter.com</em>.</p>
+
+<h2>Accessibilitat (WCAG 2.1 AA)</h2>
+<p>Vam passar una auditoria completa del web abans de publicar-lo, amb eines automàtiques i revisió de codi, mirant-lo tal com es publicaria: <strong>1.018 pàgines</strong>. Tot el web té l'idioma declarat (<em>lang=ca</em>), una sola capçalera per pàgina, cap imatge sense text alternatiu i cap enllaç del tipus «aquí». El control d'accessibilitat automàtic (<em>pa11y-ci</em>, amb axe-core) passa les 15 pàgines de mostra a cada canvi.</p>
+<p>Queden <strong>dos punts oberts</strong> que no són automàtics i que cal mirar amb l'equip:</p>
+<ul>
+<li><strong>El contrast del text blanc sobre el color de cada plànol</strong> no arriba al mínim (4,5:1) en 9 dels 17 colors de la paleta oficial. Afecta les etiquetes i els botons del filtre del mapa quan estan actius. Els colors són la paleta oficial que van triar l'equip: per això no els hem tocat sense el seu OK.</li>
+<li><strong>Els marcadors del mapa del mapa de la portada i del mapa de les fitxes</strong> no es poden recórrer amb el teclat, mentre que el mapa general sí. S'ha d'igualar o ajustar la declaració d'accessibilitat.</li>
+</ul>
+<p>El web té una <strong>declaració d'accessibilitat</strong> pública a <em>/accessibilitat/</em> i un botó de <strong>lectura en veu alta</strong> a les fitxes i als plànols-guia.</p>
+
+<h2>Seguretat</h2>
+<p>L'auditoria de seguretat va mirar el repositori sencer, el web publicat i el formulari de contacte. Les conclusions:</p>
+<ul>
+<li><strong>Cap clau ni contrasenya viva</strong> al repositori ni a l'historial: es van escanejar 10.116 blobs amb els patrons de tokens i claus privades, amb zero coincidències.</li>
+<li>El web <strong>no té cap galeta</strong> pròpia ni de tercers, i els recursos de fora són mínims i controlats.</li>
+<li>El formulari de contacte <strong>neteja i valida</strong> el que s'hi envia (cap injecció de capçaleres) i no desa cap dada al web.</li>
+<li>Les eines internes (estadístiques, galeries, guies de treball) ja no són públiques: s'han tret de la part del web que veu tothom.</li>
+<li>L'<strong>accés del servidor</strong> és només amb clau SSH, sense contrasenya i sense accés de root directe.</li>
+</ul>
+<div class="callout">
+<p><strong>Pendent de fer al servidor nou:</strong> les capçaleres de seguretat (CSP, X-Frame-Options, Referrer-Policy…) i limitar la freqüència d'enviaments del formulari. Són mesures de servidor que es poden posar quan es faci la migració.</p>
+</div>
+
+<h2>Cercadors (SEO)</h2>
+<p>Abans de publicar vam corregir el que més pesava per als cercadors:</p>
+<ul>
+<li><strong>Cada pàgina té la seva pròpia descripció.</strong> Abans 976 de 1.007 pàgines compartien la mateixa frase genèrica; ara cada fitxa porta la seva.</li>
+<li><strong>Sitemap</strong> amb 1.011 adreces, totes existents, i <strong>canonicals</strong> correctes a tot el web.</li>
+<li><strong>Dades estructurades</strong> (Schema.org) a les fitxes, als perfils i a les pàgines principals.</li>
+<li>La <strong>pàgina 404</strong> és en català i no s'indexa; el <strong>robots.txt</strong> de producció deixa entrar els cercadors i bloqueja només l'administració.</li>
+<li>El web és <strong>només en català</strong> per decisió pròpia: la versió en anglès i en castellà està prevista però desactivada.</li>
+</ul>
+
+<h2>Redireccions de les adreces antigues</h2>
+<p>El web antic tenia <strong>906 adreces</strong> que havien estat indexades o compartides. Totes tenen el seu destí al web nou: les que tenen una pàgina equivalent hi porten amb una redirecció, i les que no en tenen porten a la portada. La comprovació va incloure les 1.011 adreces del mapa del lloc i <strong>35.568 enllaços i recursos</strong>, sense cap de trencat.</p>
+<p>Això vol dir que qui arribi des d'un cercador, d'un enllaç vell o d'una guia impresa al web nou hi arriba igual que abans.</p>
+
+<h2>Treball en equip</h2>
+<p>Aquest projecte no s'hagués pogut fer sense l'equip d'El Globus. S'ha treballat de tres maneres alhora:</p>
+<ul>
+<li><strong>Amb en Xavi Ruiz</strong>, que ha revisat fitxa a fitxa, ha trobat errors que les eines no veuen (fitxes duplicades, anys repetits, noms d'arquitecte escrits de maneres diferents) i ha defensat el criteri de contingut.</li>
+<li><strong>Amb la Mar Balcells</strong>, que ha definit l'aspecte del web: tipografia, colors, espaiats, el peu, els crèdits, els títols. Els seus retocs, aplicats un a un, són el que fa que el web es vegi com es veu.</li>
+<li><strong>Amb en Joan Vitoria</strong>, que ha fet d'enllaç entre l'entitat, el disseny i nosaltres, i que ha aportat les portades i els textos institucionals.</li>
+<li><strong>Amb nosaltres</strong>, LinuxBCN, que hem posat la part tècnica, l'estudi del projecte, l'assessorament i la implementació.</li>
+</ul>
+<p>Per coordinar-nos hem fet servir un <strong>tauler de revisió intern</strong> (<em>/admin/revisio/</em>) on hi ha totes les tasques fetes i totes les decisions obertes, amb la cita literal del que ha demanat el client i un enllaç per verificar cada canvi. És l'eina que ens ha permès treballar amb un ritme molt alt sense perdre's: quan algú pregunta «això ja està?», la resposta és un enllaç.</p>
+
+<h2>Normativa i aspectes legals</h2>
+<p>Repassant el web amb ulls de normativa, aquest és l'estat i el que cal tenir present. <strong>No és un dictamen legal</strong>: les qüestions jurídiques les ha de valorar l'assessoria de l'entitat; aquí només constatem què hi ha i què hi falta.</p>
+
+<h3>Protecció de dades (RGPD i LOPDGDD)</h3>
+<ul>
+<li>El web té <strong>pàgines legals</strong>: Avís legal, Privacitat, Cookies i Accessibilitat.</li>
+<li>El formulari de contacte demana consentiment explícit (casella de la política de privacitat) i les dades només s'usen per respondre la consulta.</li>
+<li><strong>No hi ha galetes</strong> pròpies ni de tercers i l'analítica és agregada i anònima (GoatCounter): per això no cal cap bàner de galetes.</li>
+<li>No hi ha cap servei extern que rebi dades personals dels visitants.</li>
+</ul>
+
+<h3>Accessibilitat: la llei que obliga els webs subvencionats</h3>
+<p>El <strong>Reial decret 1112/2018</strong>, sobre accessibilitat dels llocs web i aplicacions mòbils del sector públic, s'aplica a les administracions. Però la seva <strong>disposició addicional primera</strong> va més enllà: diu que les administracions públiques <strong>exigiran</strong> que s'apliquin els criteris d'accessibilitat (els articles 5 i 6: la norma UNE-EN 301549, equivalent a WCAG 2.1 AA) a:</p>
+<ul>
+<li><strong>els llocs web que rebin finançament públic per al seu disseny o manteniment;</strong></li>
+<li>els llocs web lligats a la prestació de serveis públics que gestionin empreses per concessió o contracte;</li>
+<li>els llocs web de centres educatius o universitaris privats sostinguts, totalment o parcialment, amb fons públics.</li>
+</ul>
+<div class="callout">
+<p><strong>Què vol dir per a El Globus Vermell.</strong> El web porta el suport de l'Ajuntament de Barcelona i, si el projecte rep subvenció pública per al seu disseny o manteniment, queda dins d'aquest supòsit: els criteris d'accessibilitat WCAG 2.1 AA són exigibles. És el motiu pel qual hi dediquem atenció especial: hi ha la declaració d'accessibilitat, el control automàtic a cada canvi, i hi ha dos punts oberts (contrast dels colors i teclat als marcadors) que convé tancar.</p>
+<p>Convé que l'assessoria de l'entitat confirmi si la subvenció o el conveni vigent hi fa referència expressa i si cal algún tràmit més.</p>
+</div>
+<p>També és aplicable, a Catalunya, la <strong>Llei 13/2014, del 30 de juliol, d'accessibilitat</strong>, que demana plans i condicions d'accessibilitat als serveis i activitats, incloses les que reben ajuts públics.</p>
+
+<h3>Serveis de la societat de la informació (LSSI-CE)</h3>
+<p>La Llei 34/2002 obliga els webs a tenir la informació d'identificació del prestador (es té a l'Avís legal) i a informar de l'ús de galetes si n'hi hagués (no n'hi ha).</p>
+
+<h3>Sobre els mapes i l'enllaç a Google Maps</h3>
+<p>Els mapes del web són Leaflet amb OpenStreetMap. L'<strong>única</strong> cosa que porta a Google és l'enllaç de l'adreça de cada fitxa, que obre Google Maps: és una decisió presa amb l'equip i queda anotada com a qüestió oberta al tauler de revisió.</p>
+
+<h2>Què queda obert</h2>
+<ul>
+<li><strong>El contrast dels colors de la paleta</strong> (9 de 17): és una decisió de l'equip, perquè són els colors oficials dels plànols.</li>
+<li><strong>El teclat als marcadors</strong> dels mapes de portada i de fitxa: ajust tècnic pendent.</li>
+<li><strong>Contingut</strong>: cognoms d'arquitectes (39 es poden omplir sols i 11 cal mirar-los), 119 noms d'arquitecte escrits de manera que no casen amb cap fitxa, algunes fitxes amb camps buits.</li>
+<li><strong>Les capçaleres de seguretat</strong> al servidor, quan es faci la renovació del servidor.</li>
+<li><strong>El futur del servidor</strong>: el VPS actual té Debian 11 (fora de suport) i 2 GB de memòria. S'ha de decidir a la tornada (servidor nou actualitzat o allotjament estàtic), juntament amb el correu.</li>
+</ul>
+
+<p class="note">Aquest document descriu la feina tècnica feta. Les qüestions jurídiques que s'hi mencionen les ha de valorar l'assessoria legal del client.</p>
+
+<footer class="site-footer">
+  <p>LinuxBCN · Assessoria tecnològica · Barcelona<br>
+  <a href="https://linuxbcn.com">linuxbcn.com</a></p>
+</footer>
+
+</main>
+</body>
+</html>
