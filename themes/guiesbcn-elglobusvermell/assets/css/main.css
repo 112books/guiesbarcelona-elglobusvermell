@@ -1163,7 +1163,8 @@ main {
 /* Mar (24/12/2026): els títols de secció del plànol-guia (els que surten al
    menú lateral) van en H2, no en H3, perquè no es confonguin amb els apartats. */
 .llistat-grup--seccio { margin-top: var(--espai-a-doble); }
-.llistat-grup--seccio .llistat-grup-any { font-size: var(--mida-h2); line-height: var(--interlineat-h); }
+/* Tres classes perquè guanyi a «.pub2c .llistat-grup-any» (que és a més avall). */
+.llistat-grup.llistat-grup--seccio .llistat-grup-any { font-size: var(--mida-h2); line-height: var(--interlineat-h); }
 
 .llistat-grup-any {
   font-size: 1.625rem;
