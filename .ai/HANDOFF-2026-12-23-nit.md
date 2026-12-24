@@ -27,6 +27,12 @@ El web nou és **a producció**: `guiesbarcelona.elglobusvermell.org` serveix Hu
 3. **Xavi (àudio a la Presentació):** preguntat al mateix correu de resposta a la Mar.
 4. **Jorge:** resposta enviada.
 
+## Pendent (afegit el 24/12)
+
+- **Pregunta per a El Globus després de les festes (anotada al tauler, decisió oberta):** l'enllaç de l'adreça de les fitxes obre Google Maps (`maps.google.com`), tot i que la resta dels mapes del web no són de Google (Leaflet + OpenStreetMap + Stadia Maps). En Xavi va triar Google Maps el 28/8 i va trobar bé tenir dos botons, però ho volem confirmar amb el personal. També hi ha un bug: l'enllaç fa servir el text de l'adreça i es pot resoldre malament des de fora de Barcelona (s'hauria de fer servir `lat,long`).
+- Fet el 24/12: fora la nota del setembre de /instal-la-al-mobil/ (deia que el web vivia a 112books.github.io); peu «Tornar al web» i pàgina indexable.
+- Fet el 24/12: els retocs de la Mar (crèdits, presentació, mapa, plànols-guia, arquitectes, contacte) i el peu responsiu; estadístiques per any i amb títols.
+
 ## Pendent
 
 - Enviar el correu de migració (queda per a quan ho hàgim acabat tot).
