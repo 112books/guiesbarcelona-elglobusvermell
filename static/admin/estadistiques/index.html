@@ -28,6 +28,8 @@
   .pestanyes button{font:inherit;font-size:var(--mida-n);padding:.45rem .9rem;border:1px solid var(--border);background:#fff;color:var(--muted);cursor:pointer;border-radius:999px}
   .pestanyes button:hover{border-color:var(--muted);color:var(--text)}
   .pestanyes button.actiu{background:var(--accent);border-color:var(--accent);color:#fff}
+  .pestanyes.anys{margin-top:-1rem}
+  .etiqueta-anys{font-size:var(--mida-n);color:var(--muted);align-self:center}
   .resum{border:1px solid var(--border);border-radius:.5rem;padding:1.25rem 1.4rem;margin-bottom:2rem;font-size:1rem;line-height:1.55}
   .resum h2{font-size:var(--mida-h3);margin:0 0 .6rem;font-weight:600}
   .resum ul{margin:0;padding-left:1.1rem}
@@ -46,6 +48,11 @@
   .llista li{display:flex;gap:.75rem;align-items:baseline;justify-content:space-between;padding:.4rem 0;border-bottom:1px solid var(--border)}
   .llista li small{color:var(--muted);font-size:var(--mida-n)}
   .llista .n{font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap}
+  /* El filet de sota cada fila fa el percentatge de l'opció (Joan, 24/12) */
+  .llista-pct li{position:relative;padding-bottom:.7rem}
+  .llista-pct li::after{content:"";position:absolute;left:0;bottom:0;height:3px;background:var(--border);width:100%;border-radius:2px}
+  .llista-pct li .pct{position:absolute;left:0;bottom:0;height:3px;background:var(--accent);border-radius:2px;opacity:.85}
+  .llista-pct li .pc{font-size:var(--mida-n);color:var(--muted);font-variant-numeric:tabular-nums}
   .blocs{display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:2rem}
   .nota{font-size:var(--mida-n);color:var(--muted);margin-top:1.5rem}
   @media (max-width:32rem){ .kpi dd{font-size:1.4rem} }
@@ -66,8 +73,11 @@
     <button type="button" data-periode="setmana" role="tab" class="actiu">Setmana</button>
     <button type="button" data-periode="mes" role="tab">Mes</button>
     <button type="button" data-periode="trimestre" role="tab">Trimestre</button>
-    <button type="button" data-periode="any" role="tab">Any</button>
+    <button type="button" data-periode="any" role="tab">Últims 365 dies</button>
     <button type="button" data-periode="tot" role="tab">Tot</button>
+  </div>
+  <div class="pestanyes anys" id="anys" role="tablist" aria-label="Per any">
+    <span class="etiqueta-anys">Per any:</span>
   </div>
 
   <section class="resum" id="resum" aria-live="polite">
@@ -97,12 +107,15 @@
   <div class="blocs">
     <div>
       <h2 class="bloc">Dispositius</h2>
-      <ol class="llista" id="dispositius"></ol>
+      <ol class="llista llista-pct" id="dispositius"></ol>
     </div>
     <div>
-      <h2 class="bloc">Navegadors i sistemes</h2>
-      <ol class="llista" id="navegadors"></ol>
-      <ol class="llista" id="sistemes"></ol>
+      <h2 class="bloc">Navegadors</h2>
+      <ol class="llista llista-pct" id="navegadors"></ol>
+    </div>
+    <div>
+      <h2 class="bloc">Sistemes operatius</h2>
+      <ol class="llista llista-pct" id="sistemes"></ol>
     </div>
   </div>
 
@@ -137,9 +150,17 @@
   function dataISO(d) { return d.toISOString().slice(0, 10); }
   function suma(obj) { var s = 0; Object.keys(obj || {}).forEach(function (k) { s += obj[k] || 0; }); return s; }
 
+  function totsDies() { return (D.hits_by_day || []).map(function (x) { return x.date; }).sort(); }
+  function esAny(clau) { return clau.indexOf('any-') === 0; }
+  function anyDeClau(clau) { return parseInt(clau.slice(4), 10); }
+
   function diesPeriode(clau) {
-    var dies = (D.hits_by_day || []).map(function (x) { return x.date; }).sort();
+    var dies = totsDies();
     if (!dies.length) return [];
+    if (esAny(clau)) {
+      var y = anyDeClau(clau);
+      return dies.filter(function (d) { return d.slice(0, 4) === String(y); });
+    }
     var ultim = dies[dies.length - 1];
     var n = DIES[clau];
     if (n === null) return dies;
@@ -151,12 +172,19 @@
   function diesAnteriors(clau) {
     var dies = diesPeriode(clau);
     if (!dies.length) return [];
+    if (esAny(clau)) {
+      var y = anyDeClau(clau) - 1;
+      return totsDies().filter(function (d) { return d.slice(0, 4) === String(y); });
+    }
     var n = dies.length;
     var inici = new Date(dies[0] + 'T00:00:00Z');
     var fi = new Date(inici.getTime() - 86400000);
     var ini2 = new Date(fi.getTime() - (n - 1) * 86400000);
     var a = dataISO(ini2), b = dataISO(fi);
-    return (D.hits_by_day || []).map(function (x) { return x.date; }).filter(function (d) { return d >= a && d <= b; }).sort();
+    return totsDies().filter(function (d) { return d >= a && d <= b; });
+  }
+  function nomPeriode(clau) {
+    return esAny(clau) ? 'Any ' + anyDeClau(clau) : PERIODES[clau];
   }
   function agrega(dies, perDies) {
     var per = {};
@@ -174,11 +202,12 @@
       .sort(function (a, b) { return b[1] - a[1]; }).slice(0, n || 10)
       .map(function (p) { return [mapeja ? mapeja(p[0]) : p[0], p[1]]; });
   }
-  function pinta(llistaId, files, sufix) {
+  function pinta(llistaId, files, sufix, ambPct) {
     var ol = document.getElementById(llistaId);
     ol.innerHTML = '';
     if (!files.length) { ol.innerHTML = '<li><small>Sense dades</small></li>'; return; }
     var maxim = files[0][1] || 1;
+    var total = files.reduce(function (s, f) { return s + f[1]; }, 0) || 1;
     files.forEach(function (f) {
       var li = document.createElement('li');
       var esq = document.createElement('span');
@@ -187,6 +216,17 @@
       var dreta = document.createElement('span');
       dreta.className = 'n';
       dreta.textContent = num(f[1]);
+      if (ambPct) {
+        var pct = Math.round(f[1] / total * 100);
+        var pc = document.createElement('span');
+        pc.className = 'pc';
+        pc.textContent = ' · ' + pct + '%';
+        dreta.appendChild(pc);
+        var barra = document.createElement('span');
+        barra.className = 'pct';
+        barra.style.width = Math.max(1, Math.round(f[1] / total * 100)) + '%';
+        li.appendChild(barra);
+      }
       li.appendChild(esq); li.appendChild(dreta);
       ol.appendChild(li);
     });
@@ -202,7 +242,7 @@
 
     document.getElementById('sub').textContent =
       (dies.length ? dies[0] + ' → ' + dies[dies.length - 1] : 'sense dades') +
-      ' · ' + PERIODES[periode] + ' · actualitzat ' + (D.generated || '').slice(0, 16).replace('T', ' ');
+      ' · ' + nomPeriode(periode) + ' · actualitzat ' + (D.generated || '').slice(0, 16).replace('T', ' ');
 
     // KPIs
     var mitjana = dies.length ? total / dies.length : 0;
@@ -247,9 +287,9 @@
 
     // dimensions sense desglossament diari: tot el període
     pinta('refs', (D.refs || []).slice(0, 8).map(function (r) { return [r.name, r.count]; }));
-    pinta('dispositius', (D.sizes || []).map(function (x) { return [x.name, x.count]; }));
-    pinta('navegadors', (D.browsers || []).map(function (x) { return [x.name, x.count]; }));
-    pinta('sistemes', (D.systems || []).map(function (x) { return [x.name, x.count]; }));
+    pinta('dispositius', (D.sizes || []).map(function (x) { return [x.name, x.count]; }), null, true);
+    pinta('navegadors', (D.browsers || []).map(function (x) { return [x.name, x.count]; }), null, true);
+    pinta('sistemes', (D.systems || []).map(function (x) { return [x.name, x.count]; }), null, true);
     pinta('llocs', (D.locations || []).map(function (x) { return [x.name, x.count]; }));
 
     // resum interpretat
@@ -257,7 +297,7 @@
     if (!dies.length) {
       resum.push('No hi ha dades per a aquest període.');
     } else {
-      resum.push('Al període ' + PERIODES[periode].toLowerCase() + ' hi ha hagut <strong>' + num(total) +
+      resum.push('Al període ' + nomPeriode(periode).toLowerCase() + ' hi ha hagut <strong>' + num(total) +
         '</strong> pàgines vistes, ' + Math.round(mitjana) + ' al dia de mitjana.');
       if (varia !== null) {
         resum.push('Respecte al període anterior (' + num(totalAnterior) + ' visites) això és un <strong>' +
@@ -314,13 +354,41 @@
       ': GoatCounter no les dona desglossades per dia en aquest informe.';
   }
 
+  function marcaActiu(contenidor, boto) {
+    Array.prototype.forEach.call(document.querySelectorAll(contenidor + ' button[data-periode]'), function (x) {
+      x.classList.toggle('actiu', x === boto);
+    });
+  }
+
   document.getElementById('pestanyes').addEventListener('click', function (e) {
     var b = e.target.closest('button');
     if (!b) return;
     periode = b.dataset.periode;
-    Array.prototype.forEach.call(document.querySelectorAll('#pestanyes button'), function (x) {
-      x.classList.toggle('actiu', x === b);
+    marcaActiu('#pestanyes', b);
+    pintaTot();
+  });
+
+  // Botons d'any (un per cada any amb dades, del més nou al més vell)
+  function posaAnys() {
+    var anys = {};
+    totsDies().forEach(function (d) { anys[d.slice(0, 4)] = true; });
+    var llista = Object.keys(anys).sort().reverse();
+    var contenidor = document.getElementById('anys');
+    llista.forEach(function (a) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.dataset.periode = 'any-' + a;
+      b.textContent = a;
+      b.setAttribute('role', 'tab');
+      contenidor.appendChild(b);
     });
+  }
+  document.getElementById('anys').addEventListener('click', function (e) {
+    var b = e.target.closest('button');
+    if (!b) return;
+    periode = b.dataset.periode;
+    marcaActiu('#pestanyes', null);
+    marcaActiu('#anys', b);
     pintaTot();
   });
 
@@ -330,6 +398,7 @@
       fetch('titols.json?t=' + Date.now()).then(function (r) { return r.json(); }).catch(function () { return {}; })
     ]).then(function (res) {
       D = res[0]; titols = res[1] || {};
+      posaAnys();
       pintaTot();
     }).catch(function () {
       document.getElementById('sub').textContent = "No s'han pogut carregar les dades.";

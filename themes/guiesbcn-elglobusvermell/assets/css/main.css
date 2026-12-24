@@ -372,8 +372,9 @@ main {
   gap: 0.2rem 0.75rem;
   /* Joan (23/12, vespre): 3 px menys entre «Crèdits del projecte» i «Avís legal»
      (de 14,4 px a 11,4 px). El marge del <p> és més petit i queda absorbit per
-     la fusió de marges, així que el forat real és exactament aquest. */
-  margin-top: calc(0.9rem - 3px);
+     la fusió de marges, així que el forat real és exactament aquest.
+     Joan (24/12): 2 px més (queda en 9,4 px). */
+  margin-top: calc(0.9rem - 5px);
 }
 .footer-legal-links a { white-space: nowrap; }
 
@@ -418,24 +419,44 @@ main {
   opacity: 1;
 }
 
-@media (max-width: 60rem) {
+/* Tauleta i escriptori estret (fins a 1000 px): les columnes 1 i 2 en una
+   fila (la 1 a l'esquerra, la 2 a la dreta) i la 3 en una segona fila
+   centrada (Joan, 24/12/2026). */
+@media (max-width: 62.5rem) {
   .footer-columnes {
-    grid-template-columns: minmax(0, 1fr);
-    gap: var(--space-md);
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: var(--space-md);
+    row-gap: var(--space-md);
   }
-  .footer-col-entitat {
-    grid-template-columns: minmax(0, 1fr);
-    gap: var(--space-sm);
-  }
-  /* A telèfons, les tres columnes una sota l'altra; la 1 i la 2 a l'esquerra,
-     la 3 centrada (Joan, 23/12/2026). */
-  .footer-col-guies { justify-self: start; }
+  .footer-col-entitat { grid-column: 1; justify-self: start; }
+  .footer-col-guies { grid-column: 2; justify-self: end; }
   .footer-col-suport {
+    grid-column: 1 / -1;
     justify-self: center;
     text-align: center;
   }
   .footer-ajuntament { margin: 0 auto 0.9rem; }
   .footer-logo { height: 3.5rem; }
+}
+
+/* Telèfons: les tres columnes apilades i tot centrat, també els textos de
+   cada bloc (Joan, 24/12/2026). */
+@media (max-width: 40rem) {
+  .footer-columnes { grid-template-columns: minmax(0, 1fr); }
+  .footer-col-entitat {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-sm);
+    justify-items: center;
+    grid-column: 1;
+    justify-self: center;
+    text-align: center;
+  }
+  .footer-col-guies {
+    grid-column: 1;
+    justify-self: center;
+    text-align: center;
+  }
+  .footer-col-suport { grid-column: 1; }
 }
 
 .arquitecte-links {
