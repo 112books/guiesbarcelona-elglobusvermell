@@ -109,7 +109,10 @@ main h2:first-child { margin-top: 0; }
 /* Els títols que són enllaç (els noms dels arquitectes dins els plànols-guia) no
    van subratllats fins que s'hi passa el cursor (Mar, 22/12/2026: «que en
    posicionar el cursor a sobre es subratlli indicant que és un enllaç»). */
+main h2 a,
 main h3 a { text-decoration: none; }
+main h2 a:hover,
+main h2 a:focus-visible,
 main h3 a:hover,
 main h3 a:focus-visible { text-decoration: underline; }
 
@@ -1157,6 +1160,11 @@ main {
   width: 2rem;
 }
 
+/* Mar (24/12/2026): els títols de secció del plànol-guia (els que surten al
+   menú lateral) van en H2, no en H3, perquè no es confonguin amb els apartats. */
+.llistat-grup--seccio { margin-top: var(--espai-a-doble); }
+.llistat-grup--seccio .llistat-grup-any { font-size: var(--mida-h2); line-height: var(--interlineat-h); }
+
 .llistat-grup-any {
   font-size: 1.625rem;
   font-weight: 700;
@@ -2201,10 +2209,9 @@ html.tema-c #mapa-filtres .mapa-filtres { flex-direction: column; }
   color: var(--color-muted);
 }
 
+/* Mar (24/12/2026): fora la línia entre el correu directe i el formulari. */
 .contacte-seccio {
-  margin-top: var(--space-lg);
-  padding-top: var(--space-lg);
-  border-top: 1px solid var(--color-border);
+  margin-top: var(--espai-a-doble);
 }
 
 .contacte-seccio:first-of-type { border-top: none; margin-top: 0; padding-top: 0; }
@@ -2531,6 +2538,13 @@ html.tema-c #mapa-filtres .mapa-filtres { flex-direction: column; }
   text-decoration: none;
   font-size: 0.9rem;
   transition: color 0.15s;
+}
+/* Mar (24/12/2026): «TOTS ELS ARQUITECTES» en majúscules i estil N. */
+.publicacio-nav a.publicacio-nav-tornar {
+  font-size: var(--mida-n);
+  line-height: var(--interlineat-n);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
 }
 
 .publicacio-nav a:hover {
@@ -3013,4 +3027,6 @@ main ul, main ol { margin: 0 0 var(--espai-a); }
 /* Mapa: l'espai abans del primer enunciat (Publicacions) tambe es de 24 px, com
    el dels altres (Joan, 23/12). El contenidor del mapa en té 48 per defecte; quan
    el segueixen els filtres, es queda en 24. */
-.mapa-contenidor:has(+ #mapa-filtres) { margin-bottom: var(--espai-a); }
+/* Mar (24/12/2026): 48 px entre l'àrea del mapa i el bloc d'etiquetes, i 24 px
+   entre els grups d'etiquetes (a sota). Abans i després del bloc d'etiquetes, 48. */
+.mapa-contenidor:has(+ #mapa-filtres) { margin-bottom: var(--espai-a-doble); }

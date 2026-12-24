@@ -37,8 +37,7 @@ Després de la Guerra Civil, el debat i la investigació sobre l'arquitectura va
 
 ## Josep Lluís Sert i López
 
-(Barcelona, 1902 – Barcelona, 1983)
-
+(Barcelona, 1902 – Barcelona, 1983)  
 Arquitecte
 
 [Consultar fitxa](/arquitectes/josep-lluís-sert/)
@@ -103,9 +102,7 @@ Fill d'una família de l'alta burgesia catalana relacionada amb el món de l'art
 
 ### 
 
-### Josep Torres i Clavé
-
-[Josep Torres i Clavé](/arquitectes/josep-torres-clavé/)
+### [Josep Torres i Clavé](/arquitectes/josep-torres-clavé/)
 
 _(Barcelona, 1906 – Els Omellons, Lleida, 1939)_
 
@@ -127,9 +124,7 @@ Neix en el si d’una família benestant, fundadora del Foment d’Obres i Const
 
 **1938-1939** S’incorpora al front on mor en plena retirada de l’exèrcit republicà.
 
-### Joan Baptista Subirana
-
-[Joan Baptista Subirana](/arquitectes/joan-baptista-subirana/)
+### [Joan Baptista Subirana](/arquitectes/joan-baptista-subirana/)
 
 _(Rosario de Santa Fe, Argentina, 1904 – Barcelona, 1978)_
 
@@ -153,9 +148,7 @@ _Arquitecte_
 
 **1939** Després de la Guerra Civil es queda a Barcelona, acaba els projectes interromputs del GATCPAC i reprèn la seva carrera professional malgrat les dues ordres d’expulsió que pesen sobre ell per col·laboració amb el Govern de la República.
 
-### Luis Lacasa Navarro
-
-[Luis Lacasa Navarro](/arquitectes/luis-lacasa-navarro/)
+### [Luis Lacasa Navarro](/arquitectes/luis-lacasa-navarro/)
 
 _(Ribadesella, Astúries, 1899 – Moscou, Rússia, 1966)_
 
@@ -175,9 +168,7 @@ Tot i no ser membre del GATCPAC, contribueix en la introducció del moviment rac
 
 **1939** Amb la instauració del règim franquista, Lacasa és sancionat amb la suspensió total de l’exercici de la professió en tot el territori nacional i s’exilia a Moscou, on viu fins a la seva mort.
 
-### Sixte Illescas i Mirosa
-
-[Sixte Illescas i Mirosa](/arquitectes/sixte-illescas/)
+### [Sixte Illescas i Mirosa](/arquitectes/sixte-illescas/)
 
 _(Barcelona, 1903 – 1986)_
 
@@ -195,9 +186,7 @@ _Arquitecte_
 
 Després de la Guerra Civil, la seva activitat professional minva dràsticament.
 
-### Germà Rodríguez Arias
-
-[Germà Rodríguez Arias](/arquitectes/germà-rodríguez-arias/)
+### [Germà Rodríguez Arias](/arquitectes/germà-rodríguez-arias/)
 
 _(Barcelona, 1902 – 1987)_
 
@@ -217,12 +206,9 @@ _Arquitecte_
 
 Passa els últims anys a Barcelona.
 
-### Ricard de Churruca
+### [Ricard de Churruca](/arquitectes/ricard-de-churruca-dotres/)
 
-[Ricard de Churruca](/arquitectes/ricard-de-churruca-dotres/)
-
-(Manila, Filipines, 1900 – Barcelona, 1963)
-
+(Manila, Filipines, 1900 – Barcelona, 1963)  
 Arquitecte
 
 Projecta el Gran Hotel Atlántico de Cadis.
@@ -239,12 +225,9 @@ Projecta el Gran Hotel Atlántico de Cadis.
 
 Després de la Guerra Civil es dedica a activitats empresarials.
 
-### Raimon Duran i Reynals
+### [Raimon Duran i Reynals](/arquitectes/raimon-duran-i-reynals/)
 
-[Raimon Duran i Reynals](/arquitectes/raimon-duran-i-reynals/)
-
-(Barcelona, 1895 – 1966)
-
+(Barcelona, 1895 – 1966)  
 Arquitecte
 
 Les seves primeres obres com arquitecte són d’estil noucentista.
@@ -257,12 +240,9 @@ Seguint criteris racionalistes dissenya la Casa Espona (1934-1935), la Casa Card
 
 Després de la Guerra Civil torna a fer arquitectura d’influència renaixentista.
 
-### Ricar Ribas i Seva
+### [Ricard Ribas i Seva](/arquitectes/ricard-ribas/)
 
-[Ricard Ribas i Seva](/arquitectes/ricard-ribas/)
-
-(Barcelona, 1907 – 2000)
-
+(Barcelona, 1907 – 2000)  
 Arquitecte
 
 **1933** S’afilia al GATCPAC. Amb Francesc Perales, dissenya un prototip de parada de flors per a la Rambla
@@ -279,12 +259,9 @@ Quan s’apropa la Guerra Civil, les definicions polítiques s’accentuen i es 
 
 **1952** Torna a Espanya
 
-### Antoni Bonet i Castellana
+### [Antoni Bonet Castellana](/arquitectes/antoni-bonet-castellana/)
 
-[Antoni Bonet Castellana](/arquitectes/antoni-bonet-castellana/)
-
-(Barcelona, 1913 – 1989)
-
+(Barcelona, 1913 – 1989)  
 Arquitecte
 
 De molt jove ja col·labora en projectes com el Pla Macià i la Ciutat de Repòs i de Vacances de Castelldefels.

@@ -85,6 +85,10 @@ defaultContentLanguageInSubdir = false
   [markup.goldmark]
     [markup.goldmark.renderer]
       unsafe = false
+      # Shift+Intro dins d'un paràgraf = salt de línia (<br>). Mar i Xavi,
+      # 24/12/2026: per escriure fileres seguides (p. ex. la llista d'acrònims)
+      # sense que cada fila sigui un títol o un paràgraf a part.
+      hardWraps = true
 
 [minify]
   disableCSS  = false

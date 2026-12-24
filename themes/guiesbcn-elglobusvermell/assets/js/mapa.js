@@ -1431,7 +1431,9 @@
 
     h2s.forEach(function (h2, i) {
       var grup = document.createElement('div');
-      grup.className = 'llistat-grup';
+      // llistat-grup--seccio: els títols de secció del plànol-guia van en H2
+      // (Mar, 24/12/2026), no al tamany dels grups interiors del llistat.
+      grup.className = 'llistat-grup llistat-grup--seccio';
 
       var cosId = 'desc-cos-' + i;
 
