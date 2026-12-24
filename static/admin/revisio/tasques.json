@@ -3829,6 +3829,18 @@
       "titol": "Estadístiques per any i filets de percentatge",
       "resultat": "Fet (24/12): botons per any (2026, 2025…) per mirar els resultats anuals, pensant en informes i memòries. Navegadors i Sistemes operatius ara són dos blocs separats, i a Dispositius, Navegadors i Sistemes el filet de sota cada fila fa el percentatge de l'opció, amb el % al costat del número.",
       "enllacos": [{"label": "Estadístiques", "url": "/admin/estadistiques/"}]
+    },
+    {
+      "id": "retocs-mar-24-12",
+      "ref": "24/12 · Retocs",
+      "estat": "fet",
+      "titol": "Els retocs de la Mar del 24/12 (crèdits, presentació, mapa, plànols, arquitectes, contacte)",
+      "resultat": "Fet (24/12): a Crèdits les frases van amb espai simple i sense pics ni sagnat a «Fonts de dades» i «Tecnologia»; «El projecte en xifres» passa a H2; al mapa 48 px entre l'àrea i les etiquetes, 24 px entre grups i 48 px abans de la cerca; als plànols-guia els títols de secció (els del menú lateral) van en H2 i no en H3, abans de cada H2 hi ha 48 px, els arquitectes amb fitxa són un enllaç dins del títol amb subratllat en passar-hi el cursor i a sota el lloc i l'any i «Arquitecte» van amb espai simple; Shift+Intro ja fa salt de línia dins d'un paràgraf; «← TOTS ELS ARQUITECTES» en majúscules i estil N; fora la línia entre el correu directe i el formulari de contacte.",
+      "enllacos": [
+        {"label": "Crèdits", "url": "/credits/"},
+        {"label": "Plànol del GATCPAC", "url": "/publicacions/gatcpac/"},
+        {"label": "Contacte", "url": "/contacte/"}
+      ]
     }
   ],
   "decisions_nostres": [
