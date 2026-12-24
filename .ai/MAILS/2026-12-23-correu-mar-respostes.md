@@ -3,7 +3,7 @@
 **Còpia:** Xavi Ruiz, Joan Vitoria
 **Assumpte:** Re: colors, app al mòbil, portades, carrusel i peu
 **Data esborrany:** 2026-12-23 (nit)
-**Enviat:** pendent OK Joan
+**Enviat:** 2026-12-23 (nit), amb còpia a l'equip (Xavi i Joan Vitoria)
 
 ---
 

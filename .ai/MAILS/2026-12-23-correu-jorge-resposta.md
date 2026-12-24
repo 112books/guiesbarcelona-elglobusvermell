@@ -3,7 +3,7 @@
 **Còpia:** Joan Vitoria
 **Assumpte:** Re: Guies de Barcelona — producció imminent i web general
 **Data esborrany:** 2026-12-23 (nit)
-**Enviat:** pendent OK Joan
+**Enviat:** 2026-12-23 (nit), amb còpia a Joan Vitoria
 
 ---
 
