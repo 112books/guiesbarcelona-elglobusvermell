@@ -3884,6 +3884,17 @@
       "estat": "fet",
       "titol": "Informe de projecte i de migració en PDF (amb la identitat de LinuxBCN)",
       "resultat": "Fet (24/12): informe en PDF de 10 pàgines amb la identitat de LinuxBCN: resum del document, què és el projecte, la tecnologia (programari lliure de dalt a baix), què s'ha fet per ordre, les hores de feina, les estadístiques anonimitzades, l'accessibilitat (WCAG 2.1 AA), la seguretat, els cercadors (SEO), les redireccions de les adreces antigues, el treball en equip, la normativa (RGPD, LSSI i l'accessibilitat dels webs subvencionats: RD 1112/2018, disposició addicional primera) i què queda obert. Fitxers a .ai/informes/."
+    },
+    {
+      "id": "icones-app",
+      "ref": "24/12 · Icones",
+      "estat": "fet",
+      "titol": "Icona del web en instal·lar-lo com a app (iPhone, Android)",
+      "resultat": "Fet (24/12): només hi havia el favicon SVG i l'iPhone ensenyava una «M» grisa en afegir el web a la pantalla d'inici. Ara hi ha apple-touch-icon de 180 px (fons blanc, la marca centrada), icon-192 i icon-512 amb site.webmanifest (Android/Chrome), favicon-32, favicon-16 i favicon.ico. També s'ha posat el link al manifest, theme-color i el nom de l'app.",
+      "enllacos": [
+        {"label": "Icona per a iOS", "url": "/img/icons/apple-touch-icon.png"},
+        {"label": "Manifest", "url": "/site.webmanifest"}
+      ]
     }
   ],
   "decisions_nostres": [
