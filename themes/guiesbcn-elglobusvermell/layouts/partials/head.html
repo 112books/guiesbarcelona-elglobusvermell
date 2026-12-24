@@ -30,6 +30,17 @@
 {{ range .AllTranslations }}<link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">
 {{ end }}<link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">
 <link rel="icon" type="image/svg+xml" href="{{ "img/Arquitectura-i-urbanisme-de-barcelona-quadrat.svg" | relURL }}">
+{{/* Icones: SVG per als navegadors, PNG per als antics, favicon.ico, i el
+     «touch icon» de 180 px que és el que fa servir l'iPhone quan s'afegeix el
+     web a la pantalla d'inici (Joan, 24/12/2026: sortia una «M» grisa). */}}
+<link rel="icon" type="image/png" sizes="32x32" href="{{ "img/icons/favicon-32.png" | relURL }}">
+<link rel="icon" type="image/png" sizes="16x16" href="{{ "img/icons/favicon-16.png" | relURL }}">
+<link rel="icon" href="{{ "img/icons/favicon.ico" | relURL }}" sizes="any">
+<link rel="apple-touch-icon" sizes="180x180" href="{{ "img/icons/apple-touch-icon.png" | relURL }}">
+<link rel="manifest" href="{{ "site.webmanifest" | relURL }}">
+<meta name="theme-color" content="#ffffff">
+<meta name="apple-mobile-web-app-title" content="Guies BCN">
+<meta name="mobile-web-app-capable" content="yes">
 {{/* Open Graph + Twitter Cards — només a producció */}}
 {{ if ne site.Params.env "staging" }}
 {{ $ogTitle := cond .IsHome site.Title (printf "%s — %s" .Title site.Title) }}
