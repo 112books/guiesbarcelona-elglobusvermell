@@ -7,7 +7,7 @@ Les xifres que veu tothom a la portada:
   - «edificis documentats»   → fitxes d'element amb coordenades (camp `lat`)
   - «guies de camp»          → entrades de data/publicacions.yaml
   - «arquitectes i estudis»  → termes de la taxonomia (noms de les fitxes)
-  - «anys d'arquitectura»    → 1928 (valor editorial) – any en curs
+  - «anys d'arquitectura»    → 1400 (valor editorial) – any en curs
 
 La portada les calcula sola al build (index.html), així que mai queden
 antigues; el risc és que canviin sense que ningú se n'adoni (una fitxa
@@ -37,7 +37,11 @@ LIVE_URL = os.environ.get(
     "https://112books.github.io/guiesbarcelona-elglobusvermell/")
 REPORT = os.path.join(ROOT, ".ai", "VERIFICACIO-NUMEROS.md")
 HISTORIC = os.path.join(ROOT, ".ai", "numeros-web-history.json")
-ANY_MIN = 1928            # valor editorial del projecte (index.html)
+# Valor editorial del projecte. El 22/12/2026 en Joan Vitoria va demanar
+# que les xifres diguessin «1400–2026» (abans 1928–2026): hi ha masies
+# anteriors. El que es publica i el que espera aquesta comprovació han
+# d'anar junts.
+ANY_MIN = 1400
 DIES_HISTORIC = 120       # entrades que es guarden a l'històric
 DIES_INFORME = 14         # dies que es mostren a l'informe
 
