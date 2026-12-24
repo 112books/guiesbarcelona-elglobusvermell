@@ -1454,6 +1454,31 @@
           "detall": "Es queda una pagina publica pero no s'enllaca des de cap menu."
         }
       ]
+    },
+    {
+      "id": "enllac-adreca-google-maps-24-12",
+      "ref": "24/12 · Enllaços",
+      "titol": "L'enllaç de l'adreça de les fitxes obre Google Maps: ho deixem així o ho passem a OpenStreetMap?",
+      "context": "A la fitxa de cada edifici, l'adreça és un enllaç que, en clicar-lo, obre maps.google.com (per exemple, a la fitxa del Palau Sant Jordi, «Pg. Olímpic, 5»). Els mapes del web no són de Google: són Leaflet amb OpenStreetMap i Stadia Maps. Aquest enllaç de sortida és l'única cosa que porta a Google. Ho vam parlar amb en Xavi el 28/8 i li va semblar bé Google Maps per familiaritat; també va donar per bo tenir-hi dos botons (Google Maps i OpenStreetMap). Ho deixem anotat per decidir-ho amb calma després de les festes: és una decisió de vosaltres, no nostra.",
+      "descripcio": "Ho deixem com està o ho canviem? Només afecta l'enllaç de sortida: el mapa de la fitxa ja és OpenStreetMap. A banda, hi ha un error tècnic que es pot arreglar igualment: l'enllaç fa servir el text de l'adreça, i des de fora de Barcelona es pot resoldre malament (amb les coordenades, no).",
+      "opcions": [
+        {
+          "id": "deixar",
+          "label": "Deixar Google Maps (el que es va decidir el 28/8)",
+          "detall": "Un sol botó. És el que la majoria de la gent fa servir des del mòbil, i obre l'app de navegació."
+        },
+        {
+          "id": "osm",
+          "label": "Passar-ho a OpenStreetMap",
+          "detall": "Coherent amb la resta del web, que no fa servir Google ni cap servei amb clau d'API."
+        },
+        {
+          "id": "totsdos",
+          "label": "Posar els dos botons (Google Maps i OpenStreetMap)",
+          "detall": "Un al costat de l'altre, a la mateixa fila de l'adreça."
+        }
+      ],
+      "estat": "pendent"
     }
   ],
   "canvis": [
