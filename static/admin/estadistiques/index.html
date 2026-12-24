@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Estadístiques d'ús — Guies de Barcelona</title>
+<link rel="icon" type="image/svg+xml" href="/img/Arquitectura-i-urbanisme-de-barcelona-quadrat.svg">
+<style>
+  @font-face {
+    font-family: 'Public Sans'; font-style: normal; font-weight: 300 800; font-display: swap;
+    src: url('/fonts/public-sans/public-sans-latin.woff2') format('woff2');
+  }
+  :root{
+    --bg:#fff; --text:#111; --muted:#555; --border:#e5e5e5; --accent:#222;
+    --mida-p:1.125rem; --mida-n:.8125rem; --mida-h2:1.75rem; --mida-h3:1.25rem;
+    --font:"Public Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);font-size:var(--mida-p);line-height:1.5}
+  .contenidor{max-width:64rem;margin:0 auto;padding:2rem 1.5rem 4rem}
+  .cap{display:flex;flex-wrap:wrap;gap:1rem;align-items:baseline;justify-content:space-between;border-bottom:1px solid var(--border);padding-bottom:1rem;margin-bottom:1.5rem}
+  h1{font-size:var(--mida-h2);line-height:1.15;margin:0;font-weight:600}
+  a{color:inherit}
+  .tornar{font-size:var(--mida-n);color:var(--muted)}
+  .subtitol{font-size:var(--mida-n);color:var(--muted);margin:.25rem 0 0}
+  .pestanyes{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.5rem}
+  .pestanyes button{font:inherit;font-size:var(--mida-n);padding:.45rem .9rem;border:1px solid var(--border);background:#fff;color:var(--muted);cursor:pointer;border-radius:999px}
+  .pestanyes button:hover{border-color:var(--muted);color:var(--text)}
+  .pestanyes button.actiu{background:var(--accent);border-color:var(--accent);color:#fff}
+  .resum{border:1px solid var(--border);border-radius:.5rem;padding:1.25rem 1.4rem;margin-bottom:2rem;font-size:1rem;line-height:1.55}
+  .resum h2{font-size:var(--mida-h3);margin:0 0 .6rem;font-weight:600}
+  .resum ul{margin:0;padding-left:1.1rem}
+  .resum li{margin-bottom:.35rem}
+  .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:.9rem;margin-bottom:2rem}
+  .kpi{border:1px solid var(--border);border-radius:.5rem;padding:.9rem 1rem}
+  .kpi dt{font-size:var(--mida-n);color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+  .kpi dd{margin:.2rem 0 0;font-size:1.8rem;font-weight:700;line-height:1.1}
+  .kpi .sub{font-size:var(--mida-n);color:var(--muted);font-weight:400;display:block;margin-top:.15rem}
+  h2.bloc{font-size:var(--mida-h3);margin:2rem 0 .75rem;font-weight:600}
+  .graf{display:flex;align-items:flex-end;gap:2px;height:9rem;border-bottom:1px solid var(--border);padding-bottom:.2rem;overflow-x:auto}
+  .graf .barra{flex:1 0 3px;background:var(--accent);opacity:.75;border-radius:2px 2px 0 0;min-height:1px}
+  .graf .barra:hover{opacity:1}
+  .graf-eixos{display:flex;justify-content:space-between;font-size:var(--mida-n);color:var(--muted);margin-top:.3rem}
+  .llista{list-style:none;margin:0;padding:0;font-size:1rem}
+  .llista li{display:flex;gap:.75rem;align-items:baseline;justify-content:space-between;padding:.4rem 0;border-bottom:1px solid var(--border)}
+  .llista li small{color:var(--muted);font-size:var(--mida-n)}
+  .llista .n{font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap}
+  .blocs{display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:2rem}
+  .nota{font-size:var(--mida-n);color:var(--muted);margin-top:1.5rem}
+  @media (max-width:32rem){ .kpi dd{font-size:1.4rem} }
+</style>
+</head>
+<body>
+<div class="contenidor">
+  <div class="cap">
+    <div>
+      <h1>Estadístiques d'ús</h1>
+      <p class="subtitol" id="sub">Carregant…</p>
+    </div>
+    <a class="tornar" href="../">← Tornar a l'administració</a>
+  </div>
+
+  <div class="pestanyes" id="pestanyes" role="tablist" aria-label="Període">
+    <button type="button" data-periode="dia" role="tab">Dia</button>
+    <button type="button" data-periode="setmana" role="tab" class="actiu">Setmana</button>
+    <button type="button" data-periode="mes" role="tab">Mes</button>
+    <button type="button" data-periode="trimestre" role="tab">Trimestre</button>
+    <button type="button" data-periode="any" role="tab">Any</button>
+    <button type="button" data-periode="tot" role="tab">Tot</button>
+  </div>
+
+  <section class="resum" id="resum" aria-live="polite">
+    <h2>Què diuen les dades</h2>
+    <ul id="resum-llista"><li>Carregant…</li></ul>
+  </section>
+
+  <dl class="kpis" id="kpis"></dl>
+
+  <h2 class="bloc">Visites per dia</h2>
+  <div class="graf" id="graf"></div>
+  <div class="graf-eixos"><span id="eix-inici"></span><span id="eix-final"></span></div>
+
+  <div class="blocs">
+    <div>
+      <h2 class="bloc">Pàgines més visitades</h2>
+      <ol class="llista" id="pagines"></ol>
+    </div>
+    <div>
+      <h2 class="bloc">Per secció</h2>
+      <ol class="llista" id="seccions"></ol>
+      <h2 class="bloc">D'on venen</h2>
+      <ol class="llista" id="refs"></ol>
+    </div>
+  </div>
+
+  <div class="blocs">
+    <div>
+      <h2 class="bloc">Dispositius</h2>
+      <ol class="llista" id="dispositius"></ol>
+    </div>
+    <div>
+      <h2 class="bloc">Navegadors i sistemes</h2>
+      <ol class="llista" id="navegadors"></ol>
+      <ol class="llista" id="sistemes"></ol>
+    </div>
+  </div>
+
+  <h2 class="bloc">Països</h2>
+  <ol class="llista" id="llocs"></ol>
+
+  <p class="nota" id="nota"></p>
+</div>
+
+<script>
+(function () {
+  var D = null, titols = {}, periode = 'setmana';
+  var DIES = { dia: 1, setmana: 7, mes: 30, trimestre: 90, any: 365, tot: null };
+  var PERIODES = { dia: 'Dia', setmana: 'Setmana', mes: 'Mes', trimestre: 'Trimestre', any: 'Any', tot: 'Tot' };
+  var NOMS_DIA = ['diumenge', 'dilluns', 'dimarts', 'dimecres', 'dijous', 'divendres', 'dissabte'];
+  var PREFIXOS = ['/guiesbarcelona-elglobusvermell'];
+
+  function netejaPath(p) {
+    var r = p || '';
+    PREFIXOS.forEach(function (pre) { if (r.indexOf(pre) === 0) r = r.slice(pre.length); });
+    if (r === '') r = '/';
+    if (r.length > 1 && r.slice(-1) === '/') r = r.slice(0, -1);
+    return r;
+  }
+  function titol(p) {
+    var q = netejaPath(p);
+    if (titols[q]) return titols[q];
+    if (titols[q + '/']) return titols[q + '/'];
+    return q;
+  }
+  function num(n) { return (n || 0).toLocaleString('ca-ES'); }
+  function dataISO(d) { return d.toISOString().slice(0, 10); }
+  function suma(obj) { var s = 0; Object.keys(obj || {}).forEach(function (k) { s += obj[k] || 0; }); return s; }
+
+  function diesPeriode(clau) {
+    var dies = (D.hits_by_day || []).map(function (x) { return x.date; }).sort();
+    if (!dies.length) return [];
+    var ultim = dies[dies.length - 1];
+    var n = DIES[clau];
+    if (n === null) return dies;
+    var fi = new Date(ultim + 'T00:00:00Z');
+    var inici = new Date(fi.getTime() - (n - 1) * 86400000);
+    var ini = dataISO(inici);
+    return dies.filter(function (d) { return d >= ini && d <= ultim; });
+  }
+  function diesAnteriors(clau) {
+    var dies = diesPeriode(clau);
+    if (!dies.length) return [];
+    var n = dies.length;
+    var inici = new Date(dies[0] + 'T00:00:00Z');
+    var fi = new Date(inici.getTime() - 86400000);
+    var ini2 = new Date(fi.getTime() - (n - 1) * 86400000);
+    var a = dataISO(ini2), b = dataISO(fi);
+    return (D.hits_by_day || []).map(function (x) { return x.date; }).filter(function (d) { return d >= a && d <= b; }).sort();
+  }
+  function agrega(dies, perDies) {
+    var per = {};
+    dies.forEach(function (d) { per[d] = true; });
+    var out = {};
+    Object.keys(perDies || {}).forEach(function (k) {
+      var t = 0;
+      dies.forEach(function (d) { t += (perDies[k] || {})[d] || 0; });
+      if (t > 0) out[k] = t;
+    });
+    return out;
+  }
+  function top(obj, n, mapeja) {
+    return Object.keys(obj).map(function (k) { return [k, obj[k]]; })
+      .sort(function (a, b) { return b[1] - a[1]; }).slice(0, n || 10)
+      .map(function (p) { return [mapeja ? mapeja(p[0]) : p[0], p[1]]; });
+  }
+  function pinta(llistaId, files, sufix) {
+    var ol = document.getElementById(llistaId);
+    ol.innerHTML = '';
+    if (!files.length) { ol.innerHTML = '<li><small>Sense dades</small></li>'; return; }
+    var maxim = files[0][1] || 1;
+    files.forEach(function (f) {
+      var li = document.createElement('li');
+      var esq = document.createElement('span');
+      esq.textContent = f[0];
+      if (sufix) { var sm = document.createElement('small'); sm.textContent = ' ' + sufix(f[1], maxim); esq.appendChild(sm); }
+      var dreta = document.createElement('span');
+      dreta.className = 'n';
+      dreta.textContent = num(f[1]);
+      li.appendChild(esq); li.appendChild(dreta);
+      ol.appendChild(li);
+    });
+  }
+
+  function pintaTot() {
+    var dies = diesPeriode(periode);
+    var hitsDia = {};
+    (D.hits_by_day || []).forEach(function (x) { hitsDia[x.date] = x.count; });
+    var total = dies.reduce(function (s, d) { return s + (hitsDia[d] || 0); }, 0);
+    var diesAnterior = diesAnteriors(periode);
+    var totalAnterior = diesAnterior.reduce(function (s, d) { return s + (hitsDia[d] || 0); }, 0);
+
+    document.getElementById('sub').textContent =
+      (dies.length ? dies[0] + ' → ' + dies[dies.length - 1] : 'sense dades') +
+      ' · ' + PERIODES[periode] + ' · actualitzat ' + (D.generated || '').slice(0, 16).replace('T', ' ');
+
+    // KPIs
+    var mitjana = dies.length ? total / dies.length : 0;
+    var millor = { d: null, c: 0 };
+    dies.forEach(function (d) { if ((hitsDia[d] || 0) > millor.c) millor = { d: d, c: hitsDia[d] || 0 }; });
+    var varia = totalAnterior ? Math.round((total - totalAnterior) / totalAnterior * 100) : null;
+    var kpis = [
+      ['Pàgines vistes', num(total), 'al període'],
+      ['Mitjana diària', num(Math.round(mitjana)), dies.length + ' dies'],
+      ['Millor dia', millor.d ? num(millor.c) : '—', millor.d || ''],
+      ['Respecte al període anterior', varia === null ? '—' : (varia > 0 ? '+' : '') + varia + '%', num(totalAnterior) + ' visites']
+    ];
+    var dl = document.getElementById('kpis');
+    dl.innerHTML = '';
+    kpis.forEach(function (k) {
+      var d = document.createElement('div'); d.className = 'kpi';
+      var dt = document.createElement('dt'); dt.textContent = k[0];
+      var dd = document.createElement('dd'); dd.textContent = k[1];
+      var sub = document.createElement('span'); sub.className = 'sub'; sub.textContent = k[2];
+      dd.appendChild(sub); d.appendChild(dt); d.appendChild(dd); dl.appendChild(d);
+    });
+
+    // gràfic
+    var graf = document.getElementById('graf');
+    graf.innerHTML = '';
+    var maxim = Math.max.apply(null, dies.map(function (d) { return hitsDia[d] || 0; }).concat([1]));
+    dies.forEach(function (d) {
+      var b = document.createElement('div');
+      b.className = 'barra';
+      b.style.height = Math.max(1, Math.round((hitsDia[d] || 0) / maxim * 100)) + '%';
+      b.title = d + ': ' + num(hitsDia[d] || 0) + ' visites';
+      graf.appendChild(b);
+    });
+    document.getElementById('eix-inici').textContent = dies[0] || '';
+    document.getElementById('eix-final').textContent = dies[dies.length - 1] || '';
+
+    // llistes per període
+    var perPagines = agrega(dies, D.pages_daily || {});
+    pinta('pagines', top(perPagines, 15, titol));
+    var perSeccions = agrega(dies, D.sections_daily || {});
+    pinta('seccions', top(perSeccions, 8));
+
+    // dimensions sense desglossament diari: tot el període
+    pinta('refs', (D.refs || []).slice(0, 8).map(function (r) { return [r.name, r.count]; }));
+    pinta('dispositius', (D.sizes || []).map(function (x) { return [x.name, x.count]; }));
+    pinta('navegadors', (D.browsers || []).map(function (x) { return [x.name, x.count]; }));
+    pinta('sistemes', (D.systems || []).map(function (x) { return [x.name, x.count]; }));
+    pinta('llocs', (D.locations || []).map(function (x) { return [x.name, x.count]; }));
+
+    // resum interpretat
+    var resum = [];
+    if (!dies.length) {
+      resum.push('No hi ha dades per a aquest període.');
+    } else {
+      resum.push('Al període ' + PERIODES[periode].toLowerCase() + ' hi ha hagut <strong>' + num(total) +
+        '</strong> pàgines vistes, ' + Math.round(mitjana) + ' al dia de mitjana.');
+      if (varia !== null) {
+        resum.push('Respecte al període anterior (' + num(totalAnterior) + ' visites) això és un <strong>' +
+          (varia > 0 ? '+' : '') + varia + '%</strong>.');
+      }
+      // dia de la setmana
+      var perDiaSetmana = {}, comptadorDies = {};
+      dies.forEach(function (d) {
+        var k = new Date(d + 'T00:00:00Z').getUTCDay();
+        perDiaSetmana[k] = (perDiaSetmana[k] || 0) + (hitsDia[d] || 0);
+        comptadorDies[k] = (comptadorDies[k] || 0) + 1;
+      });
+      var mitjanes = Object.keys(perDiaSetmana).map(function (k) {
+        return [NOMS_DIA[k], perDiaSetmana[k] / comptadorDies[k]];
+      }).sort(function (a, b) { return b[1] - a[1]; });
+      if (mitjanes.length > 1) {
+        resum.push('El dia amb més visites de la setmana és <strong>' + mitjanes[0][0] + '</strong> (' +
+          Math.round(mitjanes[0][1]) + ' de mitjana) i el que en té menys, ' + mitjanes[mitjanes.length - 1][0] +
+          ' (' + Math.round(mitjanes[mitjanes.length - 1][1]) + ').');
+      }
+      if (millor.d) resum.push('El millor dia ha estat el <strong>' + millor.d + '</strong>, amb ' + num(millor.c) + ' visites.');
+      var primer = top(perPagines, 3, titol);
+      if (primer.length) {
+        var pct = Math.round(primer[0][1] / (total || 1) * 100);
+        resum.push('La pàgina més visitada és «<strong>' + primer[0][0] + '</strong>» (' + num(primer[0][1]) +
+          ' visites, el ' + pct + '% del total).');
+        if (primer.length > 1) {
+          resum.push('Li segueixen «' + primer[1][0] + '» (' + num(primer[1][1]) + ')' +
+            (primer[2] ? ' i «' + primer[2][0] + '» (' + num(primer[2][1]) + ')' : '') + '.');
+        }
+      }
+      var mida = {};
+      (D.sizes || []).forEach(function (x) { mida[x.id] = x.count; });
+      var totalMides = suma(mida);
+      if (totalMides) {
+        var mobil = (mida.phone || 0) + (mida.tablet || 0);
+        resum.push('El <strong>' + Math.round(mobil / totalMides * 100) + '%</strong> de les visites són des del mòbil o la tauleta.');
+      }
+      if ((D.refs || []).length) {
+        resum.push('La principal font de visites és <strong>' + D.refs[0].name + '</strong> (' + num(D.refs[0].count) + ').');
+      }
+    }
+    var ul = document.getElementById('resum-llista');
+    ul.innerHTML = '';
+    resum.forEach(function (t) {
+      var li = document.createElement('li');
+      li.innerHTML = t;
+      ul.appendChild(li);
+    });
+
+    document.getElementById('nota').textContent =
+      'Les dades de navegador, sistema, dispositiu, país i procedència són de tot el període ' +
+      (D.period ? '(' + D.period.start + ' → ' + D.period.end + ')' : '') +
+      ': GoatCounter no les dona desglossades per dia en aquest informe.';
+  }
+
+  document.getElementById('pestanyes').addEventListener('click', function (e) {
+    var b = e.target.closest('button');
+    if (!b) return;
+    periode = b.dataset.periode;
+    Array.prototype.forEach.call(document.querySelectorAll('#pestanyes button'), function (x) {
+      x.classList.toggle('actiu', x === b);
+    });
+    pintaTot();
+  });
+
+  function carrega() {
+    Promise.all([
+      fetch('analytics.json?t=' + Date.now()).then(function (r) { return r.json(); }),
+      fetch('titols.json?t=' + Date.now()).then(function (r) { return r.json(); }).catch(function () { return {}; })
+    ]).then(function (res) {
+      D = res[0]; titols = res[1] || {};
+      pintaTot();
+    }).catch(function () {
+      document.getElementById('sub').textContent = "No s'han pogut carregar les dades.";
+      document.getElementById('resum-llista').innerHTML = '<li>No s\'han pogut carregar les dades de GoatCounter.</li>';
+    });
+  }
+  carrega();
+})();
+</script>
+</body>
+</html>

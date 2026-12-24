@@ -138,6 +138,16 @@ jobs:
           install -d public-prod/contacte
           cp servidor/contacte/envia.php public-prod/contacte/envia.php
 
+      # La pàgina /admin/estadistiques/ llegeix aquests dos fitxers del costat:
+      # les dades de GoatCounter i el mapa camí → títol (per ensenyar títols i
+      # no URL). analytics.json no es versiona aquí: es copia fresc cada vegada.
+      - name: Dades de les estadístiques al build de producció
+        if: steps.servidor.outputs.disponible == 'true'
+        run: |
+          install -d public-prod/admin/estadistiques
+          cp admin-intern/stats/analytics.json public-prod/admin/estadistiques/analytics.json
+          python3 scripts/genera-titols-estadistiques.py public-prod
+
       - name: Desplega al servidor de producció
         if: steps.servidor.outputs.disponible == 'true'
         env:

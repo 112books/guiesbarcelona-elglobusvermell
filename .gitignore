@@ -57,3 +57,8 @@ Fotografies de les biblioteques/
 # HTML generat de l'informe d'auditoria (es regenera amb scripts/informe-pdf.py;
 # el PDF sí que es guarda, que és el document que es comparteix)
 /.ai/informe-auditoria-*.html
+
+# Dades de GoatCounter per a la pàgina /admin/estadistiques/: les copia fresques
+# el desplegament (no s'han de versionar aquí; la font és admin-intern/stats/)
+static/admin/estadistiques/analytics.json
+static/admin/estadistiques/titols.json
