@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-25T22:26:37.709664Z",
+  "generated": "2026-12-26T04:28:30.895245Z",
   "period": {
-    "start": "2025-12-25",
-    "end": "2026-12-25"
+    "start": "2025-12-26",
+    "end": "2026-12-26"
   },
-  "total": 3867,
+  "total": 3872,
   "total_unique": 0,
   "hits_by_day": [
     {
@@ -645,7 +645,11 @@
     },
     {
       "date": "2026-12-25",
-      "count": 0
+      "count": 4
+    },
+    {
+      "date": "2026-12-26",
+      "count": 1
     }
   ],
   "hits": [
@@ -655,7 +659,7 @@
     },
     {
       "path": "/guiesbarcelona-elglobusvermell/mapa",
-      "count": 152
+      "count": 153
     },
     {
       "path": "/guiesbarcelona-elglobusvermell/en-paper",
@@ -771,11 +775,11 @@
     }
   ],
   "by_section": {
-    "guiesbarcelona-elglobusvermell": 1441,
+    "guiesbarcelona-elglobusvermell": 1443,
     "mapa-filtre-pub": 362,
     "mapa-info-pub": 70,
     "mapa-filtre-tema": 66,
-    "mapa": 10,
+    "mapa": 11,
     "mapa-clickhttps:": 64
   },
   "pages_daily": {
@@ -943,7 +947,8 @@
       "2026-12-21": 9,
       "2026-12-22": 3,
       "2026-12-23": 5,
-      "2026-12-24": 1
+      "2026-12-24": 1,
+      "2026-12-25": 1
     },
     "/guiesbarcelona-elglobusvermell/en-paper": {
       "2026-07-19": 2,
@@ -1921,6 +1926,10 @@
       "2026-10-21": 1,
       "2026-11-06": 1
     },
+    "/mapa": {
+      "2026-12-24": 10,
+      "2026-12-25": 1
+    },
     "/guiesbarcelona-elglobusvermell/portada-test": {
       "2026-10-14": 6,
       "2026-10-15": 2,
@@ -1935,9 +1944,6 @@
       "2026-11-16": 1,
       "2026-12-21": 3,
       "2026-12-23": 2
-    },
-    "/mapa": {
-      "2026-12-24": 10
     },
     "/guiesbarcelona-elglobusvermell/elements/ca-lalier": {
       "2026-08-31": 2,
@@ -2038,6 +2044,16 @@
       "2026-09-01": 1,
       "2026-09-29": 1
     },
+    "/guiesbarcelona-elglobusvermell/elements/biblioteca-joan-miro": {
+      "2026-07-24": 1,
+      "2026-09-01": 1,
+      "2026-10-23": 1,
+      "2026-10-26": 2,
+      "2026-10-30": 1,
+      "2026-11-05": 1,
+      "2026-11-06": 1,
+      "2026-12-25": 1
+    },
     "/guiesbarcelona-elglobusvermell/publicacions/tapies": {
       "2026-08-24": 1,
       "2026-08-28": 1,
@@ -2064,15 +2080,6 @@
       "2026-10-23": 2,
       "2026-11-16": 1,
       "2026-12-05": 1
-    },
-    "/guiesbarcelona-elglobusvermell/elements/biblioteca-joan-miro": {
-      "2026-07-24": 1,
-      "2026-09-01": 1,
-      "2026-10-23": 1,
-      "2026-10-26": 2,
-      "2026-10-30": 1,
-      "2026-11-05": 1,
-      "2026-11-06": 1
     },
     "/guiesbarcelona-elglobusvermell/elements/biblioteca-horta-can-mariner": {
       "2026-07-24": 1,
@@ -2485,7 +2492,8 @@
       "2026-12-21": 47,
       "2026-12-22": 28,
       "2026-12-23": 52,
-      "2026-12-24": 11
+      "2026-12-24": 11,
+      "2026-12-25": 2
     },
     "mapa-filtre-pub": {
       "2026-07-19": 14,
@@ -2627,7 +2635,8 @@
       "2026-12-23": 2
     },
     "mapa": {
-      "2026-12-24": 10
+      "2026-12-24": 10,
+      "2026-12-25": 1
     }
   },
   "by_lang": {},
@@ -2635,7 +2644,7 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 3004
+      "count": 3007
     },
     {
       "name": "Safari",
@@ -2652,7 +2661,7 @@
     {
       "name": "Windows",
       "id": "Windows",
-      "count": 1819
+      "count": 1821
     },
     {
       "name": "macOS",
@@ -2672,14 +2681,14 @@
     {
       "name": "Linux",
       "id": "Linux",
-      "count": 3
+      "count": 4
     }
   ],
   "sizes": [
     {
       "name": "desktop",
       "id": "desktop",
-      "count": 2826
+      "count": 2829
     },
     {
       "name": "desktophd",
@@ -2701,29 +2710,29 @@
     {
       "name": "Spain",
       "id": "ES",
-      "count": 3806
+      "count": 3808
     },
     {
       "name": "United States",
       "id": "US",
-      "count": 65
+      "count": 66
     }
   ],
   "refs": [
     {
       "name": "112books.github.io/guiesbarcelona-elglobusvermell",
       "id": "112books.github.io/guiesbarcelona-elglobusvermell",
-      "count": 743
+      "count": 744
     },
     {
       "name": "Desconegut",
       "id": "Desconegut",
-      "count": 661
+      "count": 662
     },
     {
       "name": "112books.github.io/guiesbarcelona-elglobusvermell/mapa",
       "id": "112books.github.io/guiesbarcelona-elglobusvermell/mapa",
-      "count": 456
+      "count": 457
     },
     {
       "name": "112books.github.io/guiesbarcelona-elglobusvermell/en-paper",
