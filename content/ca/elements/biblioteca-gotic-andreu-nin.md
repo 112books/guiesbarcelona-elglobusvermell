@@ -11,21 +11,32 @@ publicacions:
   - biblioteques
 temes_transversals: []
 adreca: Rbla. de Santa Mònica, 30-32 | Barri Gòtic
-any: ''
-arquitectes: []
+any: '2010'
+arquitectes:
+  - Juli Marial i Tey
+  - M1441 Arquitectura
 tipologia: ''
 proteccio: ''
 superficie: null
 intervencions:
+  - tipus: Projecte original
+    autors:
+      - Juli Marial i Tey
+    any: '1879'
+    descripcio: Gran Hotel Falcón
   - tipus: Remodelació
     autors:
       - M1441 Arquitectura
     any: '2010'
-    descripcio: 'Andreu Nin Polític marxista, escriptor i traductor. 1892-1937 Trasllat previst segons Pla 2030. Edifici del Borsí. Reforma: J. A. Martínez Lapeña i E. Torres'
+    descripcio: Transformació en biblioteca
 premis: []
+web: ''
 lat: 41.3788259
 long: 2.1760269
-descripcio: Polític marxista, escriptor i traductor. 1892-1937
+descripcio: |-
+  Sobre el nom de la biblioteca: Andreu Nin Polític marxista, escriptor i traductor. 1892-1937
+
+  Trasllat previst segons Pla 2030. Edifici del Borsí. Reforma: J. A. Martínez Lapeña i E. Torres
 descripcio_nomenclator: ''
 districte: Ciutat Vella
 edifici_original: Gran Hotel Falcón. Juli Marial. 1879
