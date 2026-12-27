@@ -2,7 +2,7 @@
 aliases:
   - /mercats/mercat-de-la-sagrada-familia/
 title: Mercat de la Sagrada Família
-draft: false
+draft: true
 foto: ''
 foto_autoria: El Globus Vermell
 foto_peu: ''
