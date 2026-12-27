@@ -25,7 +25,7 @@ intervencions:
   - tipus: Projecte
     autors: []
     any: '1993'
-    descripcio: El 1944, el mercat, originalment a l'aire lliure, es trasllada a unes antigues instal·lacions de General Motors. El 1993 es trasllada a la ubicació actual.
+    descripcio: Trasllat del mercat a la ubicació actual. El mercat, originalment a l'aire lliure, s'havia traslladat el 1944 a unes antigues instal·lacions de General Motors, pròximes a la ubicació actual.
   - tipus: Projecte
     autors:
       - Manuel Ruisánchez i Capelastegui
