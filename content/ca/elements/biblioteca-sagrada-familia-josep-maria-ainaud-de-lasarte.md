@@ -12,7 +12,7 @@ publicacions:
   - mercats
 temes_transversals:
   - dones-arquitectes
-adreca: C. Provença, 480
+adreca: C. Provença, 480 | Padilla, 255
 any: '2026'
 arquitectes:
   - Manuel Ruisánchez i Capelastegui
