@@ -34,12 +34,12 @@ intervencions:
   - tipus: Nom i ús actual
     autors: []
     any: '1997'
-    descripcio: Des de 1997, funcionament conjunt de la biblioteca de Sant Pau - Santa Creu.
+    descripcio: Funcionament conjunt de la biblioteca de Sant Pau - Santa Creu
 premis: []
 web: ''
 lat: 41.3815497
 long: 2.1692869
-descripcio: Ampliació prevista segons Pla 2030
+descripcio: Ampliació prevista segons Pla 2030.
 descripcio_nomenclator: ''
 districte: Ciutat Vella
 edifici_original: Hospital de la Santa Creu. Guillem Abiell. 1406.
