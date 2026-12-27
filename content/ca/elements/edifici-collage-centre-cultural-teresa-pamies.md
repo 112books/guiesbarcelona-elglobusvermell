@@ -1,7 +1,7 @@
 ---
 aliases:
   - /biblioteques/biblioteca-esquerra-de-leixample-agusti-centelles/
-title: Edifici Collage. Centre Cultural Teresa Pàmies
+title: Edifici Collage. Centre Cultural Teresa Pàmies i Jardins d'Ermessenda de Carcassona
 draft: false
 foto: /img/elements/edifici-collage-centre-cultural-teresa-pamies.jpg
 foto_autoria: El Globus Vermell
@@ -13,7 +13,10 @@ fotos_addicionals:
 publicacions:
   - 09-25
   - biblioteques
-temes_transversals: []
+  - interiors-illa
+temes_transversals:
+  - nomenclator-femeni
+  - espai-public
 adreca: C. Comte d’Urgell, 145-147 | Esquerra de l’Eixample
 any: '2011'
 arquitectes:
