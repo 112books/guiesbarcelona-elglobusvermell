@@ -3895,6 +3895,19 @@
         {"label": "Icona per a iOS", "url": "/img/icons/apple-touch-icon.png"},
         {"label": "Manifest", "url": "/site.webmanifest"}
       ]
+    },
+    {
+      "id": "duplicat-edifici-collage-27-12",
+      "ref": "27/12 · Publicació",
+      "estat": "fet",
+      "titol": "La publicació estava aturada per una fitxa duplicada de l'Edifici Collage",
+      "resultat": "Fet (27/12): s'havia tornat a crear la fitxa curta «Edifici Collage. Centre Cultural Teresa Pàmies» des d'una pestanya antiga de l'editor, i ocupava l'adreça que la fitxa bona té com a redirecció. S'ha esborrat la duplicada (era un esborrany amb el mateix contingut). Per evitar-ho: recarregar l'editor abans de tornar a tocar una fitxa a la qual s'ha canviat el títol.",
+      "enllacos": [
+        {
+          "label": "Fitxa",
+          "url": "/elements/edifici-collage-centre-cultural-teresa-pamies-i-jardins-dermessenda-de-carcassona/"
+        }
+      ]
     }
   ],
   "decisions_nostres": [
