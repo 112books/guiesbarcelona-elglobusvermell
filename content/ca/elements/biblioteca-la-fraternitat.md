@@ -11,7 +11,7 @@ publicacions:
   - barceloneta
   - biblioteques
 temes_transversals: []
-adreca: Comte de Santa Clara, 8-10 | Barceloneta
+adreca: Comte de Santa Clara, 8-10
 any: '2001'
 arquitectes:
   - Francesc Guàrdia i Vial
