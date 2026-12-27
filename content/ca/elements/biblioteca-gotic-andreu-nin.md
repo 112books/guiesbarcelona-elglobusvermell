@@ -10,7 +10,7 @@ fotos_addicionals: []
 publicacions:
   - biblioteques
 temes_transversals: []
-adreca: Rbla. de Santa Mònica, 30-32 | Barri Gòtic
+adreca: Rbla. de Santa Mònica, 30-32
 any: '2010'
 arquitectes:
   - Juli Marial i Tey
