@@ -12,8 +12,8 @@ publicacions:
 temes_transversals:
   - dones-arquitectes
   - nomenclator-femeni
-adreca: C. Girona, 64 | Dreta de l’Eixample
-any: ''
+adreca: C. Girona, 64
+any: '2000'
 arquitectes:
   - Judit Masana Padrós
   - Länk Arquitectes
@@ -21,11 +21,23 @@ arquitectes:
 tipologia: ''
 proteccio: ''
 superficie: null
-intervencions: []
+intervencions:
+  - tipus: Projecte
+    autors:
+      - Judit Masana Padrós
+    any: '2000'
+    descripcio: ''
+  - tipus: Nou edifici
+    autors:
+      - Länk Arquitectes
+      - DataAE
+    any: En projecte
+    descripcio: Trasllat previst segons Pla 2030
 premis: []
+web: ''
 lat: 41.3947186
 long: 2.1715339
-descripcio: 'Sofia Barat Religiosa. 1779-1865 Arquitecte: Judith Masana. 2000 Trasllat previst segons Pla 2030. Edifici Taller Masriera. Reforma: Länk Arquitectes i DataAE.'
+descripcio: 'Sobre el nom de la biblioteca: Sofia Barat, religiosa. 1779-1865.'
 descripcio_nomenclator: ''
 districte: Eixample
 ---
