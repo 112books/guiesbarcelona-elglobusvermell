@@ -18,7 +18,7 @@ publicacions:
 temes_transversals:
   - nomenclator-femeni
   - espai-public
-adreca: C. Comte d’Urgell, 145-147 | Esquerra de l’Eixample
+adreca: C. Comte d’Urgell, 145-147
 any: '2011'
 arquitectes:
   - Víctor Rahola i Aguadé
