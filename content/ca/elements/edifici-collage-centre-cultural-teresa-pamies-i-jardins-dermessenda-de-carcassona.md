@@ -1,6 +1,7 @@
 ---
 aliases:
   - /biblioteques/biblioteca-esquerra-de-leixample-agusti-centelles/
+  - /elements/edifici-collage-centre-cultural-teresa-pamies/
 title: Edifici Collage. Centre Cultural Teresa Pàmies i Jardins d'Ermessenda de Carcassona
 draft: false
 foto: /img/elements/edifici-collage-centre-cultural-teresa-pamies.jpg

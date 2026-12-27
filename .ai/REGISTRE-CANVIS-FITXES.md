@@ -671,3 +671,13 @@ l'espai de la foto abans que carregui (menys salts de pàgina) i en priorititzen
 - **Resultat:** aplicat
 - **Aprovació:** automàtic — regla aprovada per Joan 17/11/2026
 - **Commit del robot:** el commit `auto:` que porta aquesta mateixa entrada
+
+
+### 2026-12-27 19:58 — renom de fitxa «Edifici Collage. Centre Cultural Teresa Pàmies» → «Edifici Collage. Centre Cultural Teresa Pàmies i Jardins d'Ermessenda de Carcassona»
+
+- **Autor del desament:** xaviglobus (commit `660f4ae`)
+- **Tipus:** fitxa
+- **Adreça antiga → nova:** `/elements/edifici-collage-centre-cultural-teresa-pamies/` → `/elements/edifici-collage-centre-cultural-teresa-pamies-i-jardins-dermessenda-de-carcassona/`
+- **Resultat:** aplicat
+- **Aprovació:** automàtic — regla aprovada per Joan 17/11/2026
+- **Commit del robot:** el commit `auto:` que porta aquesta mateixa entrada
