@@ -15,6 +15,8 @@ any: '2010'
 arquitectes:
   - Juli Marial i Tey
   - M1441 Arquitectura
+  - José Antonio Martínez Lapeña
+  - Elías Torres Tur
 tipologia: ''
 proteccio: ''
 superficie: null
@@ -29,14 +31,17 @@ intervencions:
       - M1441 Arquitectura
     any: '2010'
     descripcio: Transformació en biblioteca
+  - tipus: Nou edifici
+    autors:
+      - José Antonio Martínez Lapeña
+      - Elías Torres Tur
+    any: En projecte
+    descripcio: Trasllat previst segons Pla 2030
 premis: []
 web: ''
 lat: 41.3788259
 long: 2.1760269
-descripcio: |-
-  Sobre el nom de la biblioteca: Andreu Nin Polític marxista, escriptor i traductor. 1892-1937
-
-  Trasllat previst segons Pla 2030. Edifici del Borsí. Reforma: J. A. Martínez Lapeña i E. Torres
+descripcio: 'Sobre el nom de la biblioteca: Andreu Nin Polític marxista, escriptor i traductor. 1892-1937.'
 descripcio_nomenclator: ''
 districte: Ciutat Vella
 edifici_original: Gran Hotel Falcón. Juli Marial. 1879
