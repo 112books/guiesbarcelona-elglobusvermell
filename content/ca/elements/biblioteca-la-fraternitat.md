@@ -29,7 +29,7 @@ intervencions:
     autors:
       - Josep Maria Rovira i Gimeno
     any: '2001'
-    descripcio: ''
+    descripcio: Transformació en biblioteca
 premis: []
 web: ''
 lat: 41.379292
