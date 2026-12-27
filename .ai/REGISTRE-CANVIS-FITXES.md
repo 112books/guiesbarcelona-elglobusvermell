@@ -681,3 +681,13 @@ l'espai de la foto abans que carregui (menys salts de pàgina) i en priorititzen
 - **Resultat:** aplicat
 - **Aprovació:** automàtic — regla aprovada per Joan 17/11/2026
 - **Commit del robot:** el commit `auto:` que porta aquesta mateixa entrada
+
+
+### 2026-12-27 20:04 — conflicte detectat: cal revisar abans de publicar
+
+- **Clau del conflicte:** `383860d`
+- **Tipus:** conflicte (pestanya antiga de l'editor o noms duplicats)
+- **Detall:**
+  - L'adreça /elements/edifici-collage-centre-cultural-teresa-pamies/ és alhora una pàgina (content/ca/elements/edifici-collage-centre-cultural-teresa-pamies.md) i una redirecció de content/ca/elements/edifici-collage-centre-cultural-teresa-pamies-i-jardins-dermessenda-de-carcassona.md.
+- **Resultat:** build aturat abans de Hugo; no s'ha esborrat ni mogut res (es manté l'últim desplegament bo)
+- **Aprovació:** automàtic — regla aprovada per Joan 17/11/2026
