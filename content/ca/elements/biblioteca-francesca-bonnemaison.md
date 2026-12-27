@@ -33,7 +33,7 @@ intervencions:
     autors:
       - Jordi Campanillas Pinós
     any: '2005'
-    descripcio: Transforació en biblioteca
+    descripcio: Transformació en biblioteca
 premis: []
 web: ''
 lat: 41.3865712
