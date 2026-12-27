@@ -36,7 +36,7 @@ intervencions:
       - José Antonio Martínez Lapeña
       - Elías Torres Tur
     any: En projecte
-    descripcio: Trasllat previst segons Pla 2030
+    descripcio: Trasllat previst segons Pla 2030, a l'edifici del Borsí
 premis: []
 web: ''
 lat: 41.3788259
