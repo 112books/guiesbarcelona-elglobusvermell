@@ -12,18 +12,24 @@ publicacions:
   - masies
 temes_transversals: []
 adreca: C. del Vent, 1
-any: ''
-arquitectes: []
-tipologia: crugia perpendicular a la façana principal.
+any: '2008'
+arquitectes:
+  - Josep Vila Bayó
+tipologia: Crugia perpendicular a la façana principal
 proteccio: B
 superficie: null
 intervencions:
+  - tipus: Projecte original
+    autors: []
+    any: s. XI
+    descripcio: Masia de Can Mariner
   - tipus: Remodelació
     autors:
-      - Josep Vila i Bayó
+      - Josep Vila Bayó
     any: '2008'
-    descripcio: La primera referència d’aquesta masia és de 1516 i l’última gran reforma, de 1949. Actualment acull la Biblioteca Horta – Can Mariner.
+    descripcio: Transformació en biblioteca
 premis: []
+web: ''
 lat: 41.4312026
 long: 2.1604091
 descripcio: La primera referència d’aquesta masia és de 1516 i l’última gran reforma, de 1949. Actualment acull la Biblioteca Horta – Can Mariner.
