@@ -1483,6 +1483,20 @@
   ],
   "canvis": [
     {
+      "id": "aclariment-staging-28-12",
+      "ref": "28/12 · Proves",
+      "estat": "fet",
+      "titol": "Aclariment sobre la versió de proves (staging)",
+      "cita": "Ens serviria, per exemple, per treballar en un nou plànol-guia sense que es veiés a la web oficial, i després poder-lo publicar tot de cop?",
+      "resultat": "Aclarit per correu (28/12): proves i web públic surten del mateix contingut i tot el que es desa es publica als dos llocs; la versió de proves no serveix per preparar canvis a part. Per preparar contingut sense que es vegi hi ha la casella «Esborrany» de les fitxes. Els esborranys tampoc es veuen a proves. Una versió de proves realment separada seria feina a part, a valorar si interessa.",
+      "enllacos": [
+        {
+          "label": "Editor de continguts",
+          "url": "https://guiesbarcelona.elglobusvermell.org/admin/cms/"
+        }
+      ]
+    },
+    {
       "id": "textos-tallats-3",
       "ref": "18/11 · Fitxes",
       "estat": "fet",
@@ -3953,6 +3967,14 @@
     }
   ],
   "tasques": [
+    {
+      "id": "planol-nou-ocult",
+      "ref": "28/12 · Plànol nou",
+      "titol": "Preparar un plànol-guia nou sense que es vegi",
+      "cita": "",
+      "context": "Es pendent que ens digueu el nom del plànol. El crearem ocult i l'afegirem a l'editor.",
+      "descripcio": "Feu les fitxes noves amb la casella «Esborrany» marcada i ens aviseu quan tot estigui a punt per publicar-ho de cop. Les fitxes ja publicades, no les assigneu al plànol nou fins al final."
+    },
     {
       "id": "b2-pendent-revisa",
       "ref": "B2 · B4",
