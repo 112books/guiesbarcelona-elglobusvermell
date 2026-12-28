@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T04:37:17.473216Z",
+  "generated": "2026-12-28T15:29:44.142218Z",
   "period": {
     "start": "2025-12-28",
     "end": "2026-12-28"
@@ -2679,12 +2679,12 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 3052
+      "count": 3103
     },
     {
       "name": "Safari",
       "id": "Safari",
-      "count": 875
+      "count": 892
     },
     {
       "name": "Firefox",
@@ -2696,22 +2696,22 @@
     {
       "name": "Windows",
       "id": "Windows",
-      "count": 1823
+      "count": 1831
     },
     {
       "name": "macOS",
       "id": "macOS",
-      "count": 1674
+      "count": 1712
     },
     {
       "name": "Android",
       "id": "Android",
-      "count": 325
+      "count": 330
     },
     {
       "name": "iOS",
       "id": "iOS",
-      "count": 101
+      "count": 118
     },
     {
       "name": "Linux",
@@ -2723,7 +2723,7 @@
     {
       "name": "desktop",
       "id": "desktop",
-      "count": 2869
+      "count": 2908
     },
     {
       "name": "desktophd",
@@ -2733,29 +2733,39 @@
     {
       "name": "phone",
       "id": "phone",
-      "count": 423
+      "count": 445
     },
     {
       "name": "tablet",
       "id": "tablet",
-      "count": 7
+      "count": 14
     }
   ],
   "locations": [
     {
       "name": "Spain",
       "id": "ES",
-      "count": 3856
+      "count": 3916
     },
     {
       "name": "United States",
       "id": "US",
-      "count": 67
+      "count": 71
     },
     {
       "name": "Serbia",
       "id": "RS",
       "count": 3
+    },
+    {
+      "name": "Bangladesh",
+      "id": "BD",
+      "count": 1
+    },
+    {
+      "name": "Botswana",
+      "id": "BW",
+      "count": 1
     },
     {
       "name": "Egypt",
@@ -2765,6 +2775,16 @@
     {
       "name": "Honduras",
       "id": "HN",
+      "count": 1
+    },
+    {
+      "name": "Peru",
+      "id": "PE",
+      "count": 1
+    },
+    {
+      "name": "Pakistan",
+      "id": "PK",
       "count": 1
     }
   ],
