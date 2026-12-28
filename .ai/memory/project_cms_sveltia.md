@@ -34,3 +34,5 @@ Script: `scripts/toml-to-yaml.py`
 1. Convidar el seu compte GitHub al repo (rol Write)
 2. Fer-los crear un PAT fine-grained (Contents R/W + Metadata R)
 3. Enviar-los la URL: `.../admin-editor/`
+
+**Actualitzacions del bundle (2026-12-28):** el bundle, els chunks i l'`index.html` del panell els governa el repo `112books/sveltia-catala` (privat), que porta la versió de referència i la còpia del català; `./scripts/rollout.sh` ho reparteix als projectes. Aquí no es toquen a mà. El 28/12 s'ha passat de carregar Sveltia des d'unpkg (0.224.0) a bundle local amb chunks a `static/admin/cms/`.
