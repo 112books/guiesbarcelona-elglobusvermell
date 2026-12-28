@@ -12,17 +12,23 @@ publicacions:
 temes_transversals:
   - nomenclator-femeni
 adreca: C. Camèlies, 76-80
-any: ''
+any: '1999'
 arquitectes:
   - Màrius Quintana i Creus
 tipologia: ''
 proteccio: ''
 superficie: null
-intervencions: []
+intervencions:
+  - tipus: Projecte
+    autors:
+      - Màrius Quintana i Creus
+    any: '1999'
+    descripcio: ''
 premis: []
+web: ''
 lat: 41.4142427
 long: 2.1652694
-descripcio: 'Mercè Rodoreda Escriptora. 1908-1983 Guinardó Arquitecte: Màrius Quintana. 1999'
+descripcio: 'Sobre el nom de la biblioteca: Mercè Rodoreda, escriptora. 1908-1983.'
 descripcio_nomenclator: ''
 districte: Gràcia
 ---
