@@ -158,6 +158,12 @@ Detall complet: `.ai/FEEDBACK-XAVI-2026-09-30.md`
 - 🔴 **~50 arquitectes sense fitxa** — Xavi en revisa 80; n'ha creat ~30; els restants poden generar pàgines "fantasma"
 - 🔴 **Imatge logo elglobusvermell.org** — espera servidor Jorge
 
+## Sessió 2026-12-28
+
+- ✅ Rectificació a Xavi sobre proves/producció enviada i anotada al tauler
+- ⏳ Plànol-guia nou ocult: espera que Xavi en digui el nom ([[xavi-planol-ocult]])
+- ⏳ Proves realment separades: només si Xavi ho demana (a pressupostar)
+
 ## Why / How to apply
 
 **Why:** El web està a GitHub Pages (staging). Totes les millores aplicables sense domini propi estan fetes (incloses accessibilitat + pa11y CI el 10/9). El desbloqueig és el tall del domini a Dinahosting (~16 set, tornada Xavi). Fins llavors, les úniques tasques pendents sense blocant extern són invitar els comptes GitHub i esperar resposta de Xavi als punts de consens.
