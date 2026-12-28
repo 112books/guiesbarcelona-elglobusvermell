@@ -20,16 +20,24 @@ tipologia: ''
 proteccio: ''
 superficie: null
 intervencions:
+  - tipus: Projecte original
+    autors:
+      - Antoni Grau Palés
+    any: '1954'
+    descripcio: Fàbrica Lámparas Z - Philips
   - tipus: Remodelació
     autors:
-      - Josep Lluís Canosa
+      - Josep Lluís Canosa Magret
     any: '2006'
-    descripcio: Francesc Candel Escriptor i periodista. 1925-2007 Ocupa part d’un dels antics edificis que componen l’espai conegut popularment com a “illa Philips”, concretament el de la fàbrica de llums i bombetes elèctriques d’aquesta marca construïda el 1954.
+    descripcio: Transformació en biblioteca
 premis: []
 web: ''
 lat: 41.3616447
 long: 2.1360628
-descripcio: Ocupa part d’un dels antics edificis que componen l’espai conegut popularment com a “illa Philips”, concretament el de la fàbrica de llums i bombetes elèctriques d’aquesta marca construïda el 1954.
+descripcio: |-
+  Ocupa part d’un dels antics edificis que componen l’espai conegut popularment com a “illa Philips”, concretament el de la fàbrica de llums i bombetes elèctriques d’aquesta marca construïda el 1954.
+
+  Sobre el nom de la biblioteca: Francesc Candel, escriptor i periodista. 1925-2007.
 descripcio_nomenclator: ''
 barri: La Marina del Port
 districte: Sants-Montjuïc
