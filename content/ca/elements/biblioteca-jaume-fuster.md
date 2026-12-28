@@ -15,18 +15,26 @@ publicacions:
   - biblioteques
 temes_transversals: []
 adreca: Pl. Lesseps, 20-22
-any: ''
+any: '2005'
 arquitectes:
   - Josep Llinàs i Carmona
   - Joan Vera i Garcia
 tipologia: ''
 proteccio: ''
 superficie: null
-intervencions: []
-premis: []
+intervencions:
+  - tipus: Projecte
+    autors:
+      - Joan Vera i Garcia
+      - Josep Llinàs i Carmona
+    any: '2005'
+    descripcio: ''
+premis:
+  - FAD d'Arquitectura
+web: ''
 lat: 41.407367
 long: 2.1491764
-descripcio: 'Jaume Fuster Escriptor, guionista i traductor. 1945-1998 Vallcarca i els Penitents Arquitecte: Josep Llinàs – Joan Vera. 2005 Premi FAD Arquitectura'
+descripcio: 'Sobre el nom de la biblioteca: Jaume Fuster, escriptor, guionista i traductor. 1945-1998.'
 descripcio_nomenclator: ''
 districte: Gràcia
 ---
