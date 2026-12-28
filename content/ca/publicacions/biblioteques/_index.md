@@ -2,7 +2,7 @@
 aliases:
   - /text/biblioteques/
 title: Biblioteques de Barcelona
-edicio: '2025'
+edicio: '2026'
 fotos_paper:
   - url: /img/publicacions/paper/PG-biblio-01-q.jpg
     peu: ''
