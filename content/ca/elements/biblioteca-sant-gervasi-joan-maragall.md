@@ -13,17 +13,32 @@ publicacions:
 temes_transversals:
   - dones-arquitectes
 adreca: C. Sant Gervasi de Cassoles, 85
-any: ''
+any: '2014'
 arquitectes:
   - BCQ Arquitectes
+  - David Baena i Asencio
+  - Manel Peribáñez Bertrán
+  - Jordi Sánchez Martínez
+  - Maria Taltavull
 tipologia: ''
 proteccio: ''
 superficie: null
-intervencions: []
-premis: []
+intervencions:
+  - tipus: Projecte
+    autors:
+      - BCQ Arquitectes
+      - David Baena i Asencio
+      - Manel Peribáñez Bertrán
+      - Jordi Sánchez Martínez
+      - Maria Taltavull
+    any: '2014'
+    descripcio: ''
+premis:
+  - Ciutat de Barcelona
+web: ''
 lat: 41.4057709
 long: 2.1358012
-descripcio: 'Joan Maragall Poeta i escriptor. 1860-1911 Sant Gervasi – La Bonanova Arquitecte: BCQ Arquitectes. 2014 Premi Ciutat de Barcelona'
+descripcio: 'Sobre el nom de la biblioteca: Joan Maragall, poeta i escriptor. 1860-1911.'
 descripcio_nomenclator: ''
 districte: Sarrià-Sant Gervasi
 ---
