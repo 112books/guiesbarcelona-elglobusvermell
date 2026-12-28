@@ -35,3 +35,4 @@ Tasques accionables (sense blocants externs):
 1. **SEO** — aplicar pendents de `.ai/informe-seo-geo-aeo-2026-09-01.md`
 2. **GoatCounter** — integrar al Hugo (layout stats, script fetch, workflow horari)
 3. **Guia editor** — afegir captures reals dels passos
+- [Plànol ocult per a Xavi](project_xavi_planol_ocult.md) — compromís 28/12: draft, publicar de cop; proves separades a valorar
