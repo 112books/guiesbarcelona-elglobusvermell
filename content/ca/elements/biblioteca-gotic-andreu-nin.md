@@ -41,7 +41,7 @@ premis: []
 web: ''
 lat: 41.3788259
 long: 2.1760269
-descripcio: 'Sobre el nom de la biblioteca: Andreu Nin Polític marxista, escriptor i traductor. 1892-1937.'
+descripcio: 'Sobre el nom de la biblioteca: Andreu Nin, polític marxista, escriptor i traductor. 1892-1937.'
 descripcio_nomenclator: ''
 districte: Ciutat Vella
 edifici_original: Gran Hotel Falcón. Juli Marial. 1879
