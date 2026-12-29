@@ -3,10 +3,13 @@ aliases:
   - /biblioteques/biblioteca-camp-de-larpa-caterina-albert/
 title: Illa d’equipaments Alchemika
 draft: false
-foto: /img/elements/illa-dequipaments-alchemika.jpg
+foto: /img/elements/039 IMG_20251011_164041.jpg
 foto_autoria: El Globus Vermell
 foto_peu: ''
-fotos_addicionals: []
+fotos_addicionals:
+  - url: /img/elements/illa-dequipaments-alchemika.jpg
+    autoria: El Globus Vermell
+    peu: ''
 publicacions:
   - 09-25
   - biblioteques
