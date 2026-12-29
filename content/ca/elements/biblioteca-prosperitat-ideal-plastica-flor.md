@@ -12,15 +12,24 @@ publicacions:
 temes_transversals: []
 adreca: ''
 any: ''
-arquitectes: []
+arquitectes:
+  - HArquitectes
+  - AR47
 tipologia: ''
 proteccio: ''
 superficie: null
-intervencions: []
+intervencions:
+  - tipus: Projecte
+    autors:
+      - HArquitectes
+      - AR47
+    any: En projecte
+    descripcio: ''
 premis: []
+web: ''
 lat: 41.4390754
 long: 2.1774745
-descripcio: 'Pg. Valldaura / Font d’en Canyelles | Prosperitat Futura biblioteca segons Pla 2030. Projecte: H Arquitectes i AR47'
+descripcio: Futura biblioteca segons Pla 2030.
 descripcio_nomenclator: ''
 districte: Nou Barris
 ---
