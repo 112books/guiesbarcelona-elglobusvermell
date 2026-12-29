@@ -18,9 +18,10 @@ proteccio: ''
 superficie: null
 intervencions: []
 premis: []
+web: ''
 lat: 41.3977592
 long: 2.1422079
-descripcio: Sant Gervasi – Galvany Futura biblioteca segons Pla 2030 – Pendent de localització
+descripcio: Futura biblioteca segons Pla 2030. Pendent d'ubicació.
 descripcio_nomenclator: ''
 districte: Sarrià-Sant Gervasi
 ---
