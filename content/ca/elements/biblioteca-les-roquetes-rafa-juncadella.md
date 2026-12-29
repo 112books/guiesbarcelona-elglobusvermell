@@ -17,15 +17,24 @@ arquitectes:
   - Alfons Soldevila Barbosa
   - Alfons Soldevila i Riera
   - David Soldevila Riera
+  - Marcià Codinachs
 tipologia: ''
 proteccio: ''
 superficie: null
 intervencions:
+  - tipus: Projecte original
+    autors:
+      - Marcià Codinachs
+    any: '1992'
+    descripcio: Centre cívic
   - tipus: Remodelació
     autors:
       - Soldevila Soldevila Soldevila Arquitectes
+      - Alfons Soldevila Barbosa
+      - Alfons Soldevila i Riera
+      - David Soldevila Riera
     any: '2008'
-    descripcio: ''
+    descripcio: Transformació en biblioteca
 premis: []
 web: ''
 lat: 41.4452356
