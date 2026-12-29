@@ -11,22 +11,23 @@ publicacions:
   - biblioteques
 temes_transversals: []
 adreca: Pg. de Sant Joan, 26
-any: ''
+any: '1895'
 arquitectes:
   - Bonaventura Bassegoda i Amigó
 tipologia: ''
 proteccio: ''
 superficie: null
-intervencions: []
+intervencions:
+  - tipus: Projecte
+    autors:
+      - Bonaventura Bassegoda i Amigó
+    any: '1895'
+    descripcio: ''
 premis: []
+web: ''
 lat: 41.392963
 long: 2.1785947
-descripcio: |-
-  Fort Pienc | Eixample
-
-  Arquitecte: Bonaventura Bassegoda i Amigó. 1895
-
-  Aquesta biblioteca no pertany a la Xarxa de Biblioteques Municipals.
+descripcio: Aquesta biblioteca no pertany a la Xarxa de Biblioteques Municipals.
 descripcio_nomenclator: ''
 anys_reforma: []
 districte: Eixample
