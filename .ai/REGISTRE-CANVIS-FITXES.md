@@ -701,3 +701,13 @@ l'espai de la foto abans que carregui (menys salts de pàgina) i en priorititzen
 - **Resultat:** aplicat
 - **Aprovació:** automàtic — regla aprovada per Joan 17/11/2026
 - **Commit del robot:** el commit `auto:` que porta aquesta mateixa entrada
+
+
+### 2026-12-29 08:46 — renom de fitxa «Biblioteca / CRAI de la Ciutadella. Dipòsit de les Aigües – Universitat Pompeu Fabra» → «Biblioteca CRAI de la Ciutadella UPF - Dipòsit de les Aigües»
+
+- **Autor del desament:** xaviglobus (commit `e41ac35`)
+- **Tipus:** fitxa
+- **Adreça antiga → nova:** `/elements/biblioteca-crai-de-la-ciutadella-diposit-de-les-aigues-universitat-pompeu-fabra/` → `/elements/biblioteca-crai-de-la-ciutadella-upf-diposit-de-les-aigues/`
+- **Resultat:** aplicat
+- **Aprovació:** automàtic — regla aprovada per Joan 17/11/2026
+- **Commit del robot:** el commit `auto:` que porta aquesta mateixa entrada

@@ -1,6 +1,7 @@
 ---
 aliases:
   - /biblioteques/biblioteca-crai-de-la-ciutadella-diposit-de-les-aigues-universitat-pompeu-fabra/
+  - /elements/biblioteca-crai-de-la-ciutadella-diposit-de-les-aigues-universitat-pompeu-fabra/
 title: Biblioteca CRAI de la Ciutadella UPF - Dipòsit de les Aigües
 draft: false
 foto: /img/elements/biblioteca-crai-de-la-ciutadella-diposit-de-les-aigues-universitat-pompeu-fabra.jpg
