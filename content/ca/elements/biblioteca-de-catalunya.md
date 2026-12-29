@@ -31,7 +31,10 @@ premis: []
 web: ''
 lat: 41.3806314
 long: 2.1694721
-descripcio: Aquesta biblioteca no pertany a la Xarxa de Biblioteques Municipals.
+descripcio: |-
+  La Biblioteca de Catalunya està ubicada en una part de l’antic Hospital de la Santa Creu, un dels millors exemples de gòtic civil català de la ciutat.
+
+  Aquesta biblioteca no pertany a la Xarxa de Biblioteques Municipals.
 descripcio_nomenclator: ''
 districte: Ciutat Vella
 edifici_original: Hospital de la Santa Creu. Guillem Abiell. 1406.
