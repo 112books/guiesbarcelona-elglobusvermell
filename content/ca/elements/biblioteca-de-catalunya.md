@@ -3,7 +3,7 @@ aliases:
   - /biblioteques/biblioteca-de-catalunya/
 title: Biblioteca de Catalunya
 draft: false
-foto: /img/elements/biblioteca-de-catalunya.jpg
+foto: ''
 foto_autoria: El Globus Vermell
 foto_peu: ''
 fotos_addicionals: []
