@@ -1,7 +1,7 @@
 ---
 aliases:
   - /biblioteques/biblioteca-poble-sec-francesc-boix/
-title: Biblioteca Poble Sec – Francesc Boix
+title: Biblioteca Poble-sec – Francesc Boix
 draft: false
 foto: ''
 foto_autoria: El Globus Vermell
