@@ -39,7 +39,7 @@ intervencions:
     any: '1999'
     descripcio: Transformació en biblioteca
 premis: []
-web: ''
+web: https://crai.ub.edu/ca/coneix-el-crai/biblioteques/biblioteca-pavello-republica
 lat: 41.3904801
 long: 2.1889472
 descripcio: Aquesta biblioteca no pertany a la Xarxa de Biblioteques Municipals.
