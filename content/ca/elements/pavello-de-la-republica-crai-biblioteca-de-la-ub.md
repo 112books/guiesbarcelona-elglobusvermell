@@ -3,6 +3,7 @@ aliases:
   - /avantguarda-1928-1938/pavello-de-la-republica-de-1937/
   - /elements/pavello-de-la-republica-biblioteca-crai-ub/
   - /avantguarda-1928-1938/pavello-de-la-republica-biblioteca-crai-ub/
+  - /elements/pavello-de-la-republica-de-1937-replica/
 title: Pavelló de la República - CRAI Biblioteca de la UB
 draft: false
 foto: /img/elements/pavello-de-la-republica-de-1937-replica.jpg

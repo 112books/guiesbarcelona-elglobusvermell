@@ -691,3 +691,13 @@ l'espai de la foto abans que carregui (menys salts de pàgina) i en priorititzen
   - L'adreça /elements/edifici-collage-centre-cultural-teresa-pamies/ és alhora una pàgina (content/ca/elements/edifici-collage-centre-cultural-teresa-pamies.md) i una redirecció de content/ca/elements/edifici-collage-centre-cultural-teresa-pamies-i-jardins-dermessenda-de-carcassona.md.
 - **Resultat:** build aturat abans de Hugo; no s'ha esborrat ni mogut res (es manté l'últim desplegament bo)
 - **Aprovació:** automàtic — regla aprovada per Joan 17/11/2026
+
+
+### 2026-12-29 08:41 — renom de fitxa «Pavelló de la República» → «Pavelló de la República - CRAI Biblioteca de la UB»
+
+- **Autor del desament:** xaviglobus (commit `64d2b8b`)
+- **Tipus:** fitxa
+- **Adreça antiga → nova:** `/elements/pavello-de-la-republica-de-1937-replica/` → `/elements/pavello-de-la-republica-crai-biblioteca-de-la-ub/`
+- **Resultat:** aplicat
+- **Aprovació:** automàtic — regla aprovada per Joan 17/11/2026
+- **Commit del robot:** el commit `auto:` que porta aquesta mateixa entrada
