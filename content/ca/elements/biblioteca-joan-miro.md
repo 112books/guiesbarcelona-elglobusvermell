@@ -15,7 +15,8 @@ fotos_addicionals:
     peu: ''
 publicacions:
   - biblioteques
-temes_transversals: []
+temes_transversals:
+  - dones-arquitectes
 adreca: C. Vilamarí, 61 / Parc Joan Miró
 any: '1990'
 arquitectes:
