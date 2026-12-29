@@ -4,7 +4,7 @@ aliases:
   - /elements/pavello-de-la-republica-biblioteca-crai-ub/
   - /avantguarda-1928-1938/pavello-de-la-republica-biblioteca-crai-ub/
   - /elements/pavello-de-la-republica-de-1937-replica/
-title: Pavelló de la República - CRAI Biblioteca de la UB
+title: Pavelló de la República - Biblioteca CRAI de la UB
 draft: false
 foto: /img/elements/pavello-de-la-republica-de-1937-replica.jpg
 foto_autoria: El Globus Vermell
@@ -52,6 +52,8 @@ descripcio: |-
   L'edifici respon a la combinació dels principis funcionalistes i del caràcter mediterrani que caracteritza l'obra de Sert. Cal destacar la influència de Le Corbusier i les seves promenades architecturales en el disseny del recorregut del pavelló proposat per Sert i Lacasa.
 
   Mentre que altres pavellons com l'alemany o el de la URSS competeixen per veure qui fa el pavelló més gran i espectacular, el pavelló de la República espanyola fa ús del talent únic i la força desbordant dels seus artistes.
+
+  Aquesta biblioteca no pertany a la Xarxa de Biblioteques Municipals.
 descripcio_nomenclator: ''
 anys_reforma: []
 districte: Horta-Guinardó
