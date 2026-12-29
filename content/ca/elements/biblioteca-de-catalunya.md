@@ -10,7 +10,7 @@ fotos_addicionals: []
 publicacions:
   - biblioteques
 temes_transversals: []
-adreca: Carrer de l’Hospital, 56 | Raval | Ciutat Vella
+adreca: Carrer de l’Hospital, 56
 any: '1931'
 arquitectes:
   - Guillem Abiell
