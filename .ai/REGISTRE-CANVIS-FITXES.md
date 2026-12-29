@@ -721,3 +721,13 @@ l'espai de la foto abans que carregui (menys salts de pàgina) i en priorititzen
 - **Resultat:** aplicat
 - **Aprovació:** automàtic — regla aprovada per Joan 17/11/2026
 - **Commit del robot:** el commit `auto:` que porta aquesta mateixa entrada
+
+
+### 2026-12-29 20:10 — renom de fitxa «Biblioteca Poble Sec – Francesc Boix» → «Biblioteca Poble-sec – Francesc Boix»
+
+- **Autor del desament:** xaviglobus (commit `1be0342`)
+- **Tipus:** fitxa
+- **Adreça antiga → nova:** `/elements/biblioteca-poble-sec-francesc-boix/` → `/elements/biblioteca-poble-sec-francesc-boix/`
+- **Resultat:** sense canvi d'adreça (el títol nou dóna la mateixa adreça)
+- **Aprovació:** automàtic — regla aprovada per Joan 17/11/2026
+- **Commit del robot:** el commit `auto:` que porta aquesta mateixa entrada
