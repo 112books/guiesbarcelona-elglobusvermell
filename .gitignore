@@ -62,3 +62,6 @@ Fotografies de les biblioteques/
 # el desplegament (no s'han de versionar aquí; la font és admin-intern/stats/)
 static/admin/estadistiques/analytics.json
 static/admin/estadistiques/titols.json
+
+# Copies de seguretat dels scripts del CMS (rollout.sh, sync.sh)
+*.bak-*
