@@ -37,7 +37,7 @@ premis: []
 web: ''
 lat: 41.3787762
 long: 2.1489949
-descripcio: 'Sobre el nom de la biblioteca: Joan Miró, artista. 1893-1983'
+descripcio: 'Sobre el nom de la biblioteca: Joan Miró, artista. 1893-1983.'
 descripcio_nomenclator: ''
 anys_reforma: []
 districte: Eixample
