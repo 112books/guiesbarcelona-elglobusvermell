@@ -11,24 +11,31 @@ publicacions:
   - biblioteques
 temes_transversals: []
 adreca: Rbla. Prim, 87-89
-any: ''
+any: '2027'
 arquitectes:
+  - Jorge Vidal Tomás
   - Eduard Valencaso
   - A. Espejo
 tipologia: ''
 proteccio: ''
 superficie: null
 intervencions:
-  - tipus: Projecte
+  - tipus: Projecte original
     autors:
       - Eduard Valencaso
       - A. Espejo
-    any: ''
+    any: '1995'
     descripcio: ''
+  - tipus: Nou edifici
+    autors:
+      - Jorge Vidal Tomás
+    any: '2027'
+    descripcio: Canvi d'ubicació
 premis: []
+web: ''
 lat: 41.4164757
 long: 2.2117915
-descripcio: 'Ramon d’Alòs-Moner Erudit i bibliotecari. 1885-1939 Sant Martí de Provençals Arquitecte: Eduard Valencaso i A. Espejo. 1994 Trasllat previst segons Pla 2030. Alfons el Magnànim, 59. Projecte: Jorge Vidal'
+descripcio: 'Sobre el nom de la biblioteca: Ramon d’Alòs-Moner, erudit i bibliotecari. 1885-1939.'
 descripcio_nomenclator: ''
 anys_reforma: []
 districte: Sant Martí
