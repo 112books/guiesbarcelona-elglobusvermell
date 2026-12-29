@@ -711,3 +711,13 @@ l'espai de la foto abans que carregui (menys salts de pàgina) i en priorititzen
 - **Resultat:** aplicat
 - **Aprovació:** automàtic — regla aprovada per Joan 17/11/2026
 - **Commit del robot:** el commit `auto:` que porta aquesta mateixa entrada
+
+
+### 2026-12-29 08:51 — renom de fitxa «Pavelló de la República - CRAI Biblioteca de la UB» → «Pavelló de la República - Biblioteca CRAI de la UB»
+
+- **Autor del desament:** xaviglobus (commit `34b45f2`)
+- **Tipus:** fitxa
+- **Adreça antiga → nova:** `/elements/pavello-de-la-republica-crai-biblioteca-de-la-ub/` → `/elements/pavello-de-la-republica-biblioteca-crai-de-la-ub/`
+- **Resultat:** aplicat
+- **Aprovació:** automàtic — regla aprovada per Joan 17/11/2026
+- **Commit del robot:** el commit `auto:` que porta aquesta mateixa entrada
