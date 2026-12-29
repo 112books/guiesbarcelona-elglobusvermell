@@ -30,7 +30,7 @@ intervencions:
     autors:
       - Elies Rogent Amat
     any: '1862'
-    descripcio: Del palau
+    descripcio: Ampliació del palau
   - tipus: Remodelació
     autors:
       - Josep Maria Jujol Gibert
