@@ -1,5 +1,6 @@
 # Esborrany · 30/12/2026 · resposta a en Xavi (dins el mateix fil)
 
+**No enviar fins que el push estigui fet i les dues Actions en verd:** el text dona els canvis per publicats.
 **Per:** xavirg@elglobusvermell.org
 **Assumpte:** respondre al seu correu de les 17:58 (Re:, sense obrir fil nou)
 
