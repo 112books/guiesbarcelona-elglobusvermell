@@ -25,7 +25,7 @@ La seva diversitat arquitectònica reflecteix la història de la ciutat, i el se
 
 Per tot això, aquesta publicació en proposa una mirada històrica, arquitectònica, urbanística i social.
 
-*Història de les biblioteques i origen de l’actual model a Catalunya*
+## Història de les biblioteques i origen de l’actual model a Catalunya
 
 Les biblioteques públiques de Barcelona són una de les grans infraestructures culturals de la ciutat: una extensa xarxa distribuïda de manera homogènia que garanteix l’accés al coneixement i a la cultura a tota la ciutadania. La seva arquitectura mostra una rica diversitat estilística, marcada per la història de la ciutat, i els edificis, nous o reformats, més enllà de custodiar llibres, són espais oberts, lluminosos i plenament integrats en la vida quotidiana dels barris. Tanmateix, aquest model no s’entén sense una història que comença molt abans, amb les primeres formes de custòdia i transmissió del saber, i que evoluciona fins a arribar al sistema actual.
 
@@ -79,7 +79,7 @@ En tots aquests edificis, el resultat mai no és neutre: els espais, la llum nat
 
 La xarxa de biblioteques és, doncs, una mostra excepcional d’arquitectura que acull un dels serveis públics més ben valorats per la ciutadania.
 
-*Els noms de les biblioteques. Memòria i identitat*
+_Els noms de les biblioteques. Memòria i identitat_
 
 La manera d’anomenar les biblioteques explica també l’evolució del servei. En una primera etapa predominaven les denominacions toponímiques: el nom del barri, del districte o d’un lloc reconeixible servia per assenyalar la biblioteca com a equipament de proximitat i vinculat al territori. Amb el temps, guanya pes la voluntat d’associar els centres amb figures de la cultura i de la història, sobretot literàries. Aquesta opció no només aporta un referent simbòlic, sinó que es tradueix en la creació de fons especialitzats i en l’organització d’activitats que mantenen viva la memòria de l’autor o autora.
 
