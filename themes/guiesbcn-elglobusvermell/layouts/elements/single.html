@@ -263,7 +263,7 @@
              intervenció només porta descripció, sense el <br> el text queda
              alineat amb el tipus (Xavi, 19/11). */}}
         {{ $teCapDada := or $autors (ne (printf "%v" (.any | default "")) "") }}
-        <dd>{{ with $autorsHTML }}{{ . | safeHTML }}{{ end }}{{ with .any }}{{ if $autors }}, {{ end }}{{ . }}{{ end }}{{ with .descripcio }}{{ if $teCapDada }}<br>{{ end }}{{ . }}{{ end }}</dd>
+        <dd>{{ with $autorsHTML }}{{ . | safeHTML }}{{ end }}{{ with .any }}{{ if $autors }}, {{ end }}{{ . }}{{ end }}{{ with .descripcio }}{{ if $teCapDada }}<br>{{ end }}{{ . | markdownify }}{{ end }}</dd>
       </div>
       {{ end }}
       {{ end }}
