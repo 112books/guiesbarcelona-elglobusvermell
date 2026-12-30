@@ -1,4 +1,4 @@
-# Esborrany · 30/12/2026 · resposta a en Xavi (dins el mateix fil)
+# Enviat · 30/12/2026 · resposta a en Xavi (dins el mateix fil)
 
 **Per:** xavirg@elglobusvermell.org
 **Assumpte:** respondre al seu segon correu, el de les 18:15 (Re:)
