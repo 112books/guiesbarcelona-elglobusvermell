@@ -11,16 +11,25 @@ publicacions:
   - biblioteques
 temes_transversals: []
 adreca: Av. del Bogatell, 17
-any: ''
-arquitectes: []
+any: '1995'
+arquitectes:
+  - Moisés Gallego Olmos
+  - Franc Fernández
 tipologia: ''
 proteccio: ''
 superficie: null
-intervencions: []
+intervencions:
+  - tipus: Projecte
+    autors:
+      - Moisés Gallego Olmos
+      - Franc Fernández
+    any: '1995'
+    descripcio: ''
 premis: []
+web: ''
 lat: 41.3925447
 long: 2.1976297
-descripcio: 'Xavier Benguerel Escriptor. 1905-1990 Vila Olímpica Arquitecte: Moises Gállego i Franc Fernández. 1995'
+descripcio: 'Sobre el nom de la biblioteca: Xavier Benguerel, escriptor. 1905-1990.'
 descripcio_nomenclator: ''
 districte: Sant Martí
 ---
