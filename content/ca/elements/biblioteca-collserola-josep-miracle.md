@@ -14,7 +14,6 @@ adreca: C. Reis Catòlics, 16-34
 any: '2002'
 arquitectes:
   - Josep Manel Melo i Cabrera
-  - Cabrera
 tipologia: ''
 proteccio: ''
 superficie: null
