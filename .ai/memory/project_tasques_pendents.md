@@ -164,6 +164,16 @@ Detall complet: `.ai/FEEDBACK-XAVI-2026-09-30.md`
 - ⏳ Plànol-guia nou ocult: espera que Xavi en digui el nom ([[xavi-planol-ocult]])
 - ⏳ Proves realment separades: només si Xavi ho demana (a pressupostar)
 
+## Sessió 2026-12-30
+
+Resposta a Xavi enviada (`.ai/MAILS/2026-12-30-correu-xavi-biblioteques-canvis.md`). Esperem resposta a:
+
+- ⏳ Proposta de cognoms (49 sense cognom ni etiqueta)
+- ⏳ Camp «altres noms o equipaments» al cercador (cas Alchemika)
+- ⏳ Sagrada Família: una fitxa o dues (proposem dues)
+- ⏳ PDF 1950-1975 en català i castellà (només va arribar l'anglès)
+- 🟡 L'editor no té camp de districte (no promès a Xavi; convindria afegir-lo)
+
 ## Why / How to apply
 
 **Why:** El web està a GitHub Pages (staging). Totes les millores aplicables sense domini propi estan fetes (incloses accessibilitat + pa11y CI el 10/9). El desbloqueig és el tall del domini a Dinahosting (~16 set, tornada Xavi). Fins llavors, les úniques tasques pendents sense blocant extern són invitar els comptes GitHub i esperar resposta de Xavi als punts de consens.
