@@ -731,3 +731,13 @@ l'espai de la foto abans que carregui (menys salts de pàgina) i en priorititzen
 - **Resultat:** sense canvi d'adreça (el títol nou dóna la mateixa adreça)
 - **Aprovació:** automàtic — regla aprovada per Joan 17/11/2026
 - **Commit del robot:** el commit `auto:` que porta aquesta mateixa entrada
+
+
+### 2026-12-30 16:43 — renom de fitxa «Recircular l'Eixample (Mercat i Biblioteca Sagrada Família)» → «Biblioteca Sagrada Família - Josep Maria Ainaud de Lasarte»
+
+- **Autor del desament:** xaviglobus (commit `5e35633`)
+- **Tipus:** fitxa
+- **Adreça antiga → nova:** `/elements/biblioteca-sagrada-familia-josep-maria-ainaud-de-lasarte/` → `/elements/biblioteca-sagrada-familia-josep-maria-ainaud-de-lasarte/`
+- **Resultat:** sense canvi d'adreça (el títol nou dóna la mateixa adreça)
+- **Aprovació:** automàtic — regla aprovada per Joan 17/11/2026
+- **Commit del robot:** el commit `auto:` que porta aquesta mateixa entrada
