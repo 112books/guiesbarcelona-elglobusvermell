@@ -16,6 +16,7 @@ any: '2000'
 arquitectes:
   - Pere Joan Ravetllat i Mira
   - Carme Ribas i Seix
+  - Ravetllat-Ribas Arquitectes
 tipologia: ''
 proteccio: ''
 superficie: null
