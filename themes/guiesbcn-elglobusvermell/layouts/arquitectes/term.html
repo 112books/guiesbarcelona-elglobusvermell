@@ -23,11 +23,13 @@
 {{ range index hugo.Data "arquitectes-bio-extra" }}
   {{ if eq .terme $.Title }}{{ $bioExtra = . }}{{ end }}
 {{ end }}
-{{ $tipus := .Params.tipus | default $bioExtra.tipus }}
-{{ $descripcio := .Params.descripcio | default $bioExtra.descripcio }}
-{{ $linkCoac := .Params.link_coac | default $bioExtra.link_coac }}
-{{ $linkWikipedia := .Params.link_wikipedia | default $bioExtra.link_wikipedia }}
-{{ $linkWeb := .Params.link_web | default $bioExtra.link_web }}
+{{ $fitxes := partialCached "arquitectes-fitxes.html" . "arquitectes-fitxes" }}
+{{ $fitxa := index $fitxes .Title | default dict }}
+{{ $tipus := .Params.tipus | default $fitxa.tipus | default $bioExtra.tipus }}
+{{ $descripcio := .Params.descripcio | default $fitxa.descripcio | default $bioExtra.descripcio }}
+{{ $linkCoac := .Params.link_coac | default $fitxa.link_coac | default $bioExtra.link_coac }}
+{{ $linkWikipedia := .Params.link_wikipedia | default $fitxa.link_wikipedia | default $bioExtra.link_wikipedia }}
+{{ $linkWeb := .Params.link_web | default $fitxa.link_web | default $bioExtra.link_web }}
 
 <article class="publicacio">
 

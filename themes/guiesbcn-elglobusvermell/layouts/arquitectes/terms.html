@@ -13,23 +13,22 @@
   {{ end }}
   {{/* Plegat d'accents perquè "Ítalo" agrupi amb "I", no en un grup propi després de la Z */}}
   {{ $plegaAccents := dict "À" "A" "Á" "A" "Â" "A" "Ã" "A" "Ä" "A" "Å" "A" "È" "E" "É" "E" "Ê" "E" "Ë" "E" "Ì" "I" "Í" "I" "Î" "I" "Ï" "I" "Ò" "O" "Ó" "O" "Ô" "O" "Õ" "O" "Ö" "O" "Ù" "U" "Ú" "U" "Û" "U" "Ü" "U" "Ç" "C" "Ñ" "N" "Ý" "Y" }}
-  {{/* Una sola entrada per adreça: quan la fitxa curada (tipus: estudi/artista)
-       conviu amb el terme de la taxonomia, Hugo en dona dues amb la mateixa URL
-       i el mateix nom (A&EB, Arriola & Fiol, OAB, Prince Smith & Son, SV60…).
-       Es queda la que té fitxes associades i el tipus es recupera a part. */}}
-  {{ $perUrl := dict }}
-  {{ $tipusPerUrl := dict }}
+  {{/* Una sola entrada per nom: la fitxa (carpeta sense accents) i el terme de
+       la taxonomia poden ser dues pàgines amb el mateix nom (Juli Laviña,
+       A&EB, Arriola & Fiol, SV60…). Es queda la que té edificis associats i les
+       dades de la fitxa es recuperen pel nom (Xavi, 30/12/2026). */}}
+  {{ $fitxes := partialCached "arquitectes-fitxes.html" . "arquitectes-fitxes" }}
+  {{ $perNom := dict }}
   {{ range .Pages }}
-    {{ $u := .RelPermalink }}
-    {{ with .Params.tipus }}{{ $tipusPerUrl = merge (dict $u .) $tipusPerUrl }}{{ end }}
-    {{ $prev := index $perUrl $u }}
+    {{ $prev := index $perNom .Title }}
     {{ if or (not $prev) (gt (len .Pages) (len $prev.Pages)) }}
-      {{ $perUrl = merge (dict $u .) $perUrl }}
+      {{ $perNom = merge $perNom (dict .Title .) }}
     {{ end }}
   {{ end }}
 
-  {{ range $u, $p := $perUrl }}
-    {{ $clau := $p.Params.cognom | default $p.Title }}
+  {{ range $nom, $p := $perNom }}
+    {{ $fitxa := index $fitxes $p.Title | default dict }}
+    {{ $clau := $p.Params.cognom | default $fitxa.cognom | default $p.Title }}
     {{ $lletra := upper (substr $clau 0 1) }}
     {{ with index $plegaAccents $lletra }}{{ $lletra = . }}{{ end }}
     {{ if not (isset $grups $lletra) }}
@@ -56,18 +55,20 @@
         <ul class="terms-llista">
           {{ $entrades := slice }}
           {{ range $pagines }}
-            {{ $clau := .Params.cognom | default .Title }}
+            {{ $fitxa := index $fitxes .Title | default dict }}
+            {{ $clau := .Params.cognom | default $fitxa.cognom | default .Title }}
             {{ $entrades = $entrades | append (dict "page" . "clau" (lower $clau)) }}
           {{ end }}
           {{ range sort $entrades "clau" "asc" }}
           {{ $p := .page }}
           <li data-nom="{{ $p.Title | lower }}">
             <a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a>
-            {{ $tipusEntrada := index $tipusPerUrl $p.RelPermalink }}
+            {{ $fitxa := index $fitxes $p.Title | default dict }}
+            {{ $tipusEntrada := $p.Params.tipus | default $fitxa.tipus }}
             {{ if or (eq $tipusEntrada "estudi") (eq $tipusEntrada "artista") }}
             <span class="arquitecte-tipus arquitecte-tipus--{{ $tipusEntrada }}">{{ if eq $tipusEntrada "estudi" }}Estudi{{ else }}Artista{{ end }}</span>
             {{ end }}
-            <span class="terms-count">({{ len $p.Pages }} {{ if eq $p.Params.tipus "artista" }}{{ if eq (len $p.Pages) 1 }}obra{{ else }}obres{{ end }}{{ else }}edifici{{ if ne (len $p.Pages) 1 }}s{{ end }}{{ end }})</span>
+            <span class="terms-count">({{ len $p.Pages }} {{ if eq $tipusEntrada "artista" }}{{ if eq (len $p.Pages) 1 }}obra{{ else }}obres{{ end }}{{ else }}edifici{{ if ne (len $p.Pages) 1 }}s{{ end }}{{ end }})</span>
           </li>
           {{ end }}
         </ul>

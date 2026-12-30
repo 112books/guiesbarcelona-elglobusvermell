@@ -1,0 +1,15 @@
+{{/* Mapa «nom de l'arquitecte → dades de la seva fitxa».
+     La carpeta de la fitxa no porta accents («juli-lavina-batalle») i l'adreça
+     del terme sí («juli-laviña-batallé»): Hugo en fa dues pàgines i les dades
+     es queden a la que ningú no enllaça. Es recuperen pel nom (Xavi, 30/12/2026). */}}
+{{ $mapa := dict }}
+{{ range where site.Pages "Section" "arquitectes" }}
+  {{ $dades := dict }}
+  {{ $p := . }}
+  {{ range slice "cognom" "tipus" "descripcio" "link_coac" "link_wikipedia" "link_web" }}
+    {{ $k := . }}
+    {{ with index $p.Params $k }}{{ $dades = merge $dades (dict $k .) }}{{ end }}
+  {{ end }}
+  {{ if $dades }}{{ $mapa = merge $mapa (dict .Title $dades) }}{{ end }}
+{{ end }}
+{{ return $mapa }}
