@@ -16,9 +16,10 @@ proteccio: ''
 superficie: null
 intervencions: []
 premis: []
+web: ''
 lat: 41.431429
 long: 2.15062
-descripcio: Futura biblioteca
+descripcio: Futura biblioteca.
 descripcio_nomenclator: ''
 anys_reforma: []
 ---
