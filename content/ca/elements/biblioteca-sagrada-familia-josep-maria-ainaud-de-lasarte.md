@@ -9,7 +9,6 @@ foto_peu: ''
 fotos_addicionals: []
 publicacions:
   - biblioteques
-  - mercats
 temes_transversals:
   - dones-arquitectes
 adreca: C. Provença, 480
