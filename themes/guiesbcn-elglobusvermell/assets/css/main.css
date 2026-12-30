@@ -2505,6 +2505,12 @@ html.tema-c #mapa-filtres .mapa-filtres { flex-direction: column; }
   max-width: none;
 }
 
+/* El llistat d'edificis s'insereix dins del text del plànol i n'heretava el
+   sagnat de les llistes: va arranat a l'esquerra (Xavi, 30/12/2026). */
+.publicacio-descripcio ul.llistat-grup-elements {
+  padding-left: 0;
+}
+
 .publicacio-descripcio li {
   margin-bottom: 0.25rem;
   line-height: var(--interlineat-p);
