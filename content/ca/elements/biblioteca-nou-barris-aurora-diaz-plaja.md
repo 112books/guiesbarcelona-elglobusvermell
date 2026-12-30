@@ -11,6 +11,7 @@ publicacions:
   - biblioteques
 temes_transversals:
   - nomenclator-femeni
+  - dones-arquitectes
 adreca: Pl. Major de Nou Barris, 2
 any: '1997'
 arquitectes:
