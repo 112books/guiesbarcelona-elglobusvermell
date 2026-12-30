@@ -3,7 +3,7 @@ aliases:
   - /biblioteques/biblioteca-francesc-candel/
 title: Biblioteca Francesc Candel
 draft: false
-foto: /img/elements/biblioteca-francesc-candel.jpg
+foto: ''
 foto_autoria: El Globus Vermell
 foto_peu: ''
 fotos_addicionals: []
