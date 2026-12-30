@@ -48,6 +48,6 @@ descripcio: |-
 
   Sobre el nom de la biblioteca: Caterina Albert, escriptora i artista. 1869-1966.
 descripcio_nomenclator: ''
-districte: Eixample
+districte: Sant Martí
 edifici_original: Fàbrica tèxtil Bonaventura Costa i Font. Francesc Mitjans i Miró Miró. 1948
 ---

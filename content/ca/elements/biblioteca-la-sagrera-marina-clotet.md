@@ -30,5 +30,5 @@ lat: 41.4258919
 long: 2.1937296
 descripcio: 'Sobre el nom de la biblioteca: Marina Clotet, activista. 1941-2006.'
 descripcio_nomenclator: ''
-districte: Sant Martí
+districte: Sant Andreu
 ---

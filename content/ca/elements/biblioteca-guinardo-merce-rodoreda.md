@@ -30,5 +30,5 @@ lat: 41.4142427
 long: 2.1652694
 descripcio: 'Sobre el nom de la biblioteca: Mercè Rodoreda, escriptora. 1908-1983.'
 descripcio_nomenclator: ''
-districte: Gràcia
+districte: Horta-Guinardó
 ---

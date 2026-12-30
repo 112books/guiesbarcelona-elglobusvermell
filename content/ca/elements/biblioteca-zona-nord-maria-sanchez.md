@@ -30,5 +30,5 @@ lat: 41.461116
 long: 2.17988
 descripcio: 'Sobre el nom de la biblioteca: Mària Sánchez, periodista. 1963-2023.'
 descripcio_nomenclator: ''
-districte: Sant Andreu
+districte: Nou Barris
 ---

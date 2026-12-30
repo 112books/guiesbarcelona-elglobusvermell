@@ -22,4 +22,5 @@ long: 2.15062
 descripcio: Futura biblioteca.
 descripcio_nomenclator: ''
 anys_reforma: []
+districte: Horta-Guinardó
 ---
