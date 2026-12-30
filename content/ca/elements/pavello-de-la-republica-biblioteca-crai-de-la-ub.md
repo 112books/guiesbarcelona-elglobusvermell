@@ -58,4 +58,5 @@ descripcio: |-
 descripcio_nomenclator: ''
 anys_reforma: []
 districte: Horta-Guinardó
+fora_xarxa: true
 ---

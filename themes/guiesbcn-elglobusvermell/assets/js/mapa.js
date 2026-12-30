@@ -1021,7 +1021,9 @@
     } else if (grupPer === 'districte') {
       // Agrupar per districte, ordenat per ordre oficial de Barcelona
       totsElsElements.forEach(function (p) {
-        var clau = p.districte ? String(p.districte) : 'sense-districte';
+        // Biblioteques fora de la Xarxa: apartat propi al final (Xavi, 30/12/2026)
+        var clau = p.fora_xarxa ? 'Altres biblioteques'
+          : (p.districte ? String(p.districte) : 'sense-districte');
         if (!grups[clau]) { grups[clau] = []; ordreClaus.push(clau); }
         grups[clau].push(p);
       });

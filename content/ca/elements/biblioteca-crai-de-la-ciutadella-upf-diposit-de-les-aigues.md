@@ -45,4 +45,5 @@ long: 2.1889472
 descripcio: Aquesta biblioteca no pertany a la Xarxa de Biblioteques Municipals.
 descripcio_nomenclator: ''
 districte: Sant Martí
+fora_xarxa: true
 ---

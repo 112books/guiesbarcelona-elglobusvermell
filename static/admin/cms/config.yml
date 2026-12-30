@@ -198,6 +198,13 @@ collections:
           - label: "New Babylon Barcelona"
             value: new-babylon
 
+      - label: "Fora de la Xarxa de Biblioteques"
+        name: fora_xarxa
+        widget: boolean
+        default: false
+        required: false
+        hint: "Només per a biblioteques: al llistat del plànol surt a «Altres biblioteques» i no al seu districte."
+
       - label: Temes transversals
         name: temes_transversals
         widget: select

@@ -31,4 +31,5 @@ descripcio: Aquesta biblioteca no pertany a la Xarxa de Biblioteques Municipals.
 descripcio_nomenclator: ''
 anys_reforma: []
 districte: Eixample
+fora_xarxa: true
 ---
