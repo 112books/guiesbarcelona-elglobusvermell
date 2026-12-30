@@ -220,24 +220,33 @@
            igual: se separen i s'enllaça cada nom que tingui pàgina d'arquitecte.
            Abans, amb el text, només s'enllaçava si coincidia amb el camp
            «Arquitectes» i la resta quedava sense enllaç (Xavi, 6/11). */}}
-      {{ $brut := "" }}
+      {{ $arqs := partialCached "arquitectes-permalinks.html" . "arquitectes-permalinks" }}
+      {{ $entrades := slice }}
       {{ if reflect.IsSlice .autors }}
-        {{ $brut = delimit .autors "|" }}
+        {{ $entrades = .autors }}
       {{ else }}
-        {{ $brut = printf "%v" (.autors | default "") }}
+        {{ $entrades = slice (printf "%v" (.autors | default "")) }}
       {{ end }}
-      {{/* Dins de la llista també hi ha noms compostos («A + B + C»). */}}
-      {{ $brut = replace $brut " + " "|" }}
-      {{ $brut = replace $brut " – " "|" }}
-      {{ $brut = replace $brut ", " "|" }}
-      {{ $brut = replace $brut " / " "|" }}
       {{ $noms := slice }}
-      {{ range split $brut "|" }}
-        {{ with trim . " " }}{{ $noms = $noms | append . }}{{ end }}
+      {{ range $entrades }}
+        {{ $entrada := trim (printf "%v" .) " " }}
+        {{/* Un nom que ja té pàgina no es parteix encara que porti «,» o «/»
+             («Clotet, Paricio & Associats», «A+M / arquitectes»; Xavi, 30/12/2026). */}}
+        {{ if index $arqs $entrada }}
+          {{ $noms = $noms | append $entrada }}
+        {{ else }}
+          {{/* Text antic amb diversos noms («A + B + C»). */}}
+          {{ $brut := replace $entrada " + " "|" }}
+          {{ $brut = replace $brut " – " "|" }}
+          {{ $brut = replace $brut ", " "|" }}
+          {{ $brut = replace $brut " / " "|" }}
+          {{ range split $brut "|" }}
+            {{ with trim . " " }}{{ $noms = $noms | append . }}{{ end }}
+          {{ end }}
+        {{ end }}
       {{ end }}
       {{ $noms = uniq ($noms | default slice) }}
       {{ $links := slice }}
-      {{ $arqs := partialCached "arquitectes-permalinks.html" . "arquitectes-permalinks" }}
       {{ range $noms }}
         {{ $nom := . }}
         {{ with index $arqs $nom }}
