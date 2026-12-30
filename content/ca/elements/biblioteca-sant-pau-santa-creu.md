@@ -42,5 +42,4 @@ long: 2.1692869
 descripcio: Ampliació prevista segons Pla 2030.
 descripcio_nomenclator: ''
 districte: Ciutat Vella
-edifici_original: Hospital de la Santa Creu. Guillem Abiell. 1406.
 ---

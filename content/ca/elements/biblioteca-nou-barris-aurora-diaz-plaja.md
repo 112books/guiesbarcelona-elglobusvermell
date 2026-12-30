@@ -48,5 +48,4 @@ long: 2.1706424
 descripcio: 'Sobre el nom de la biblioteca: Aurora Díaz-Plaja Escriptora, traductora i bibliotecària. 1913-2003.'
 descripcio_nomenclator: ''
 districte: Nou Barris
-edifici_original: Institut Mental de la Santa Creu. Josep Oriol i Bernadet. 1889
 ---

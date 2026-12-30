@@ -40,5 +40,4 @@ long: 2.1354231
 descripcio: 'Sobre el nom de la biblioteca: Montserrat Abelló, poeta i traductora. 1918-2014.'
 descripcio_nomenclator: ''
 districte: Les Corts
-edifici_original: Fàbrica Benet Campabadal. Antoni Pons i Domínguez. 1924
 ---

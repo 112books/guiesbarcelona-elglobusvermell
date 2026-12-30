@@ -37,5 +37,4 @@ descripcio: |-
   Aquesta biblioteca no pertany a la Xarxa de Biblioteques Municipals.
 descripcio_nomenclator: ''
 districte: Ciutat Vella
-edifici_original: Hospital de la Santa Creu. Guillem Abiell. 1406.
 ---

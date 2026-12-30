@@ -37,5 +37,4 @@ long: 2.1888254
 descripcio: La Fraternitat era una cooperativa obrera fundada el 1879 que oferia productes de consum a baix preu i organitzava activitats culturals per als socis. Dissolta l’any 1974, l’edifici modernista, amb una treballada façana de totxo i una rica decoració exterior, es va preservar i ara acull la biblioteca del barri.
 descripcio_nomenclator: ''
 districte: Ciutat Vella
-edifici_original: Cooperativa Obrera La Fraternitat de la Barceloneta. Francesc Guàrdia i Vial. 1918
 ---

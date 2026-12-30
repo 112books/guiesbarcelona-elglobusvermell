@@ -35,5 +35,4 @@ long: 2.1604091
 descripcio: La primera referència d’aquesta masia és de 1516 i l’última gran reforma, de 1949. Actualment acull la Biblioteca Horta – Can Mariner.
 descripcio_nomenclator: ''
 districte: Horta-Guinardó
-edifici_original: Masia de Can Mariner. s. xi
 ---

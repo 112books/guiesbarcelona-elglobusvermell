@@ -34,5 +34,4 @@ long: 2.1343812
 descripcio: Trasllat previst segons Pla 2030
 descripcio_nomenclator: ''
 districte: Sants-Montjuïc
-edifici_original: Fàbrica tèxtil El Vapor Vell. 1846
 ---

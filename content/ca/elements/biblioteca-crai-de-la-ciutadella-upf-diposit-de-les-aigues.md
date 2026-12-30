@@ -45,5 +45,4 @@ long: 2.1889472
 descripcio: Aquesta biblioteca no pertany a la Xarxa de Biblioteques Municipals.
 descripcio_nomenclator: ''
 districte: Sant Martí
-edifici_original: Dipòsit d’aigües. Josep Fontserè i Mestre. 1880
 ---

@@ -39,5 +39,4 @@ long: 2.1420717
 descripcio: 'Sobre el nom de la biblioteca: Albert Pérez Baró, escriptor i sindicalista. 1902-1989.'
 descripcio_nomenclator: ''
 districte: Horta-Guinardó
-edifici_original: Escola Enric Borràs. Anys 60 del s. xx
 ---

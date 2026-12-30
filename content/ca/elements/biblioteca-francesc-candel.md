@@ -41,5 +41,4 @@ descripcio: |-
 descripcio_nomenclator: ''
 barri: La Marina del Port
 districte: Sants-Montjuïc
-edifici_original: Fàbrica Lámparas Z – Philips. Antoni Grau. 1954
 ---

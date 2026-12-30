@@ -36,5 +36,4 @@ long: 2.1297398
 descripcio: 'Sobre el nom de la biblioteca: Josep Clarà, escultor. 1878-1958.'
 descripcio_nomenclator: ''
 districte: Sarrià-Sant Gervasi
-edifici_original: Habitatge i taller-estudi de Josep Clarà. Raimon Duran i Reynals. 1920
 ---

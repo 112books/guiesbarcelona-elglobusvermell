@@ -44,5 +44,4 @@ long: 2.1716774
 descripcio: Aquesta biblioteca no pertany a la Xarxa de Biblioteques Municipals.
 descripcio_nomenclator: ''
 districte: Ciutat Vella
-edifici_original: Palau Savassona. Francesc Ferrer de Llupià. 1796
 ---

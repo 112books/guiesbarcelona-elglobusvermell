@@ -40,5 +40,4 @@ long: 2.1912643
 descripcio: 'Sobre el nom de la biblioteca: Ignasi Iglésias, dramaturg i poeta. 1871-1928.'
 descripcio_nomenclator: ''
 districte: Sant Andreu
-edifici_original: Filatura Fabra i Coats. 1880
 ---

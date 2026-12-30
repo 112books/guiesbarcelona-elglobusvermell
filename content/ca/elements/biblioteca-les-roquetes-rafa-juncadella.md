@@ -42,5 +42,4 @@ long: 2.1767322
 descripcio: 'Sobre el nom de la biblioteca: Rafa Juncadella, sacerdot i activista. 1931-2019.'
 descripcio_nomenclator: ''
 districte: Nou Barris
-edifici_original: Centre Cívic. Marcià Codinachs. 1992
 ---

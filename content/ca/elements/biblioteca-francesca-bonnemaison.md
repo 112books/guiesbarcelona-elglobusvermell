@@ -41,5 +41,4 @@ long: 2.1762656
 descripcio: 'Sobre el nom de la biblioteca: Francesca Bonnemaison, pedagoga, escriptora i feminista. 1872-1949.'
 descripcio_nomenclator: ''
 districte: Ciutat Vella
-edifici_original: Casa senyorial. s. xvi-xvii
 ---

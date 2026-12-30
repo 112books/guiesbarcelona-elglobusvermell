@@ -37,5 +37,4 @@ descripcio: |-
   Trasllat previst segons Pla 2030.
 descripcio_nomenclator: ''
 districte: Sants-Montjuïc
-edifici_original: Escola construïda per la societat benèfica Juntas de Señoras de Salas de Asilos. 1889.
 ---

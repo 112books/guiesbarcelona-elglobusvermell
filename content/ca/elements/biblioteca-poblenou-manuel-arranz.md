@@ -42,5 +42,4 @@ long: 2.2044142
 descripcio: 'Sobre el nom de la biblioteca: Manuel Arranz, professor, historiador i arxivista. 1946-1990.'
 descripcio_nomenclator: ''
 districte: Sant Martí
-edifici_original: Fàbrica tèxtil de Can Saladrigas. Francisco Pascual. 1884
 ---
