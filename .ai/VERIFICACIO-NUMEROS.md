@@ -1,12 +1,12 @@
 # Verificació diària dels números del web
 
-**Execució:** 30/12/2026 14:36 UTC · **Font pública:** https://112books.github.io/guiesbarcelona-elglobusvermell/
+**Execució:** 31/12/2026 14:47 UTC · **Font pública:** https://112books.github.io/guiesbarcelona-elglobusvermell/
 
 ## Resultat: ✅ tot coincideix
 
 | Xifra de portada | Publicat | Segons el repo | Estat |
 |---|---|---|---|
-| Edificis documentats | 651 | 651 | ✓ |
+| Edificis documentats | 652 | 652 | ✓ |
 | Guies de camp | 13 | 13 | ✓ |
 | Arquitectes i estudis | 380 | 380 | ✓ |
 | Anys d'arquitectura | 1400–2026 | 1400–2026 | ✓ |
@@ -20,15 +20,19 @@
 
 ## Referències del contingut
 
-- Fitxes d'element: **651** (amb publicacions: 651; esborranys: 6)
-- Amb coordenades: **651** — sense: 0 (cap)
+- Fitxes d'element: **652** (amb publicacions: 652; esborranys: 5)
+- Amb coordenades: **652** — sense: 0 (cap)
 - Noms d'arquitecte a les fitxes: **380** · pàgines de publicació creades: 13
+
+## Canvis respecte l'última verificació
+
+- Edificis: la xifra publicada ha canviat (651 → 652) — confirmar que el canvi és intencionat.
+- Edificis: el contingut del repo ha canviat (651 → 652) des d'ahir.
 
 ## Històric (últims 14 dies)
 
 | Data | Edificis | Guies | Arquitectes | Anys |
 |---|---|---|---|---|
-| 2026-12-17 | 653 | 13 | 288 | 1928–2026 |
 | 2026-12-18 | 653 | 13 | 288 | 1928–2026 |
 | 2026-12-19 | 653 | 13 | 288 | 1928–2026 |
 | 2026-12-20 | 653 | 13 | 288 | 1928–2026 |
@@ -42,6 +46,7 @@
 | 2026-12-28 | 651 | 13 | 348 | 1400–2026 |
 | 2026-12-29 | 651 | 13 | 380 | 1400–2026 |
 | 2026-12-30 | 651 | 13 | 380 | 1400–2026 |
+| 2026-12-31 | 652 | 13 | 380 | 1400–2026 |
 
 ---
 
