@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T14:27:48.347120Z",
+  "generated": "2027-01-01T23:13:55.983930Z",
   "period": {
     "start": "2026-01-01",
     "end": "2027-01-01"
@@ -2786,12 +2786,12 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 3402
+      "count": 3410
     },
     {
       "name": "Safari",
       "id": "Safari",
-      "count": 939
+      "count": 941
     },
     {
       "name": "Firefox",
@@ -2803,22 +2803,22 @@
     {
       "name": "macOS",
       "id": "macOS",
-      "count": 1933
+      "count": 1934
     },
     {
       "name": "Windows",
       "id": "Windows",
-      "count": 1932
+      "count": 1934
     },
     {
       "name": "Android",
       "id": "Android",
-      "count": 336
+      "count": 342
     },
     {
       "name": "iOS",
       "id": "iOS",
-      "count": 155
+      "count": 156
     },
     {
       "name": "Linux",
@@ -2830,7 +2830,7 @@
     {
       "name": "desktop",
       "id": "desktop",
-      "count": 3224
+      "count": 3227
     },
     {
       "name": "desktophd",
@@ -2840,7 +2840,7 @@
     {
       "name": "phone",
       "id": "phone",
-      "count": 488
+      "count": 495
     },
     {
       "name": "tablet",
@@ -2852,7 +2852,7 @@
     {
       "name": "Spain",
       "id": "ES",
-      "count": 4260
+      "count": 4268
     },
     {
       "name": "United States",
@@ -2875,6 +2875,11 @@
       "count": 1
     },
     {
+      "name": "Brazil",
+      "id": "BR",
+      "count": 1
+    },
+    {
       "name": "Botswana",
       "id": "BW",
       "count": 1
@@ -2892,6 +2897,11 @@
     {
       "name": "Honduras",
       "id": "HN",
+      "count": 1
+    },
+    {
+      "name": "Italy",
+      "id": "IT",
       "count": 1
     },
     {
