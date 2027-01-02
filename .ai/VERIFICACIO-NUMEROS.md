@@ -1,6 +1,6 @@
 # Verificació diària dels números del web
 
-**Execució:** 01/01/2027 15:13 UTC · **Font pública:** https://112books.github.io/guiesbarcelona-elglobusvermell/
+**Execució:** 02/01/2027 13:57 UTC · **Font pública:** https://112books.github.io/guiesbarcelona-elglobusvermell/
 
 ## Resultat: ✅ tot coincideix
 
@@ -24,16 +24,10 @@
 - Amb coordenades: **652** — sense: 0 (cap)
 - Noms d'arquitecte a les fitxes: **380** · pàgines de publicació creades: 13
 
-## Canvis respecte l'última verificació
-
-- Anys: la xifra publicada ha canviat (1400–2026 → 1400–2027) — confirmar que el canvi és intencionat.
-- Anys: el contingut del repo ha canviat (1400–2026 → 1400–2027) des d'ahir.
-
 ## Històric (últims 14 dies)
 
 | Data | Edificis | Guies | Arquitectes | Anys |
 |---|---|---|---|---|
-| 2026-12-19 | 653 | 13 | 288 | 1928–2026 |
 | 2026-12-20 | 653 | 13 | 288 | 1928–2026 |
 | 2026-12-21 | 653 | 13 | 288 | 1928–2026 |
 | 2026-12-22 | 653 | 13 | 298 | 1928–2026 |
@@ -47,6 +41,7 @@
 | 2026-12-30 | 651 | 13 | 380 | 1400–2026 |
 | 2026-12-31 | 652 | 13 | 380 | 1400–2026 |
 | 2027-01-01 | 652 | 13 | 380 | 1400–2027 |
+| 2027-01-02 | 652 | 13 | 380 | 1400–2027 |
 
 ---
 
