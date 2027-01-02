@@ -1,10 +1,10 @@
 {
-  "generated": "2027-01-01T23:13:55.983930Z",
+  "generated": "2027-01-02T04:44:18.903549Z",
   "period": {
-    "start": "2026-01-01",
-    "end": "2027-01-01"
+    "start": "2026-01-02",
+    "end": "2027-01-02"
   },
-  "total": 4361,
+  "total": 4372,
   "total_unique": 0,
   "hits_by_day": [
     {
@@ -673,6 +673,10 @@
     },
     {
       "date": "2027-01-01",
+      "count": 11
+    },
+    {
+      "date": "2027-01-02",
       "count": 0
     }
   ],
@@ -722,12 +726,12 @@
       "count": 38
     },
     {
-      "path": "/guiesbarcelona-elglobusvermell/publicacions/poblenou",
+      "path": "/mapa",
       "count": 36
     },
     {
-      "path": "/mapa",
-      "count": 35
+      "path": "/guiesbarcelona-elglobusvermell/publicacions/poblenou",
+      "count": 36
     },
     {
       "path": "/mapa-filtre-pub/gatcpac",
@@ -779,7 +783,7 @@
     },
     {
       "path": "/",
-      "count": 24
+      "count": 25
     },
     {
       "path": "/mapa-filtre-pub/biblioteques",
@@ -801,8 +805,8 @@
   "by_section": {
     "guiesbarcelona-elglobusvermell": 1451,
     "mapa-filtre-pub": 377,
-    "mapa": 35,
-    "inici": 24,
+    "mapa": 36,
+    "inici": 25,
     "mapa-info-pub": 76,
     "mapa-filtre-tema": 68,
     "en-paper": 16,
@@ -1368,6 +1372,17 @@
       "2026-12-23": 2,
       "2026-12-27": 1
     },
+    "/mapa": {
+      "2026-12-24": 10,
+      "2026-12-25": 1,
+      "2026-12-26": 3,
+      "2026-12-27": 1,
+      "2026-12-28": 7,
+      "2026-12-29": 3,
+      "2026-12-30": 7,
+      "2026-12-31": 3,
+      "2027-01-01": 1
+    },
     "/guiesbarcelona-elglobusvermell/publicacions/poblenou": {
       "2026-08-05": 1,
       "2026-08-07": 1,
@@ -1398,16 +1413,6 @@
       "2026-12-18": 1,
       "2026-12-20": 1,
       "2026-12-21": 1
-    },
-    "/mapa": {
-      "2026-12-24": 10,
-      "2026-12-25": 1,
-      "2026-12-26": 3,
-      "2026-12-27": 1,
-      "2026-12-28": 7,
-      "2026-12-29": 3,
-      "2026-12-30": 7,
-      "2026-12-31": 3
     },
     "/mapa-filtre-pub/gatcpac": {
       "2026-07-19": 1,
@@ -1722,7 +1727,8 @@
       "2026-12-28": 12,
       "2026-12-29": 3,
       "2026-12-30": 3,
-      "2026-12-31": 1
+      "2026-12-31": 1,
+      "2027-01-01": 1
     },
     "/mapa-filtre-pub/biblioteques": {
       "2026-07-19": 1,
@@ -2748,7 +2754,8 @@
       "2026-12-28": 7,
       "2026-12-29": 3,
       "2026-12-30": 7,
-      "2026-12-31": 3
+      "2026-12-31": 3,
+      "2027-01-01": 1
     },
     "inici": {
       "2026-12-24": 2,
@@ -2756,7 +2763,8 @@
       "2026-12-28": 12,
       "2026-12-29": 3,
       "2026-12-30": 3,
-      "2026-12-31": 1
+      "2026-12-31": 1,
+      "2027-01-01": 1
     },
     "publicacions": {
       "2026-12-23": 1,
@@ -2924,7 +2932,7 @@
     {
       "name": "Desconegut",
       "id": "Desconegut",
-      "count": 693
+      "count": 696
     },
     {
       "name": "112books.github.io/guiesbarcelona-elglobusvermell/mapa",
